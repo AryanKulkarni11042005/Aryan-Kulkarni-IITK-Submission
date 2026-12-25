@@ -6,7 +6,11 @@ from scripts.build_rerank_pairs import FIELDS, LOG, PAIRS, REVIEW, documents_in,
 from scripts.rerank_exclusions import eligible_passages
 from vaidh.ingest.pdf_text import ROOT
 from vaidh.rerank.training_data import (
-    NegativePool, active_rows, assert_no_family_leak, leaked_rows, load_questions,
+    NegativePool,
+    active_rows,
+    assert_no_family_leak,
+    leaked_rows,
+    load_questions,
 )
 
 
@@ -31,7 +35,10 @@ def replacement(leaked: dict, rows: list[dict], question: dict, pool: NegativePo
     excluded = siblings | documents_in(pool, train_families)
     if leaked["role"] == "hard_negative":
         passage, rank, shared = pool.hard_negatives(question, excluded, count=1)[0]
-        reason = f"BM25 rank {rank} among eligible passages; shares key terms {', '.join(shared)}; other document: {passage['title'][:60]}"
+        reason = (
+            f"BM25 rank {rank} among eligible passages; shares key terms {', '.join(shared)}; "
+            f"other document: {passage['title'][:60]}"
+        )
     else:
         passage = pool.easy_negative(question, excluded)
         reason = f"random passage sharing no key terms: {passage['title'][:60]}"
@@ -60,7 +67,10 @@ def main() -> None:
     for leaked in leaks:
         new = replacement(leaked, active_rows(rows) + added, questions[leaked["question_id"]], pool)
         new["row_id"] = f"R{len(rows) + len(added) + 1:03d}"
-        log.info(f"{new['row_id']} replaces {leaked['row_id']} ({leaked['case_family_id']}): {new['passage_id']} {new['case_family_id']}")
+        log.info(
+            f"{new['row_id']} replaces {leaked['row_id']} ({leaked['case_family_id']}): "
+            f"{new['passage_id']} {new['case_family_id']}"
+        )
         added.append(new)
 
     rows += [{**r, "passage_text": " ".join(r["passage_text"].split())} for r in added]

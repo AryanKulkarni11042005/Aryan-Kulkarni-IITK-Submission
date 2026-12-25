@@ -41,7 +41,10 @@ def score(rows: list[dict]) -> dict:
 def print_rows(rows: list[dict]) -> None:
     print(f"{'id':<5}{'decision':<14}{'expected':<14}{'ok':<4}{'reference_status':<66}reason")
     for r in rows:
-        print(f"{r['claim_id']:<5}{r['decision']:<14}{r['expected']:<14}{'✓' if r['decision'] == r['expected'] else '✗':<4}{r['reference_status']:<66}{r['reason']}")
+        print(
+            f"{r['claim_id']:<5}{r['decision']:<14}{r['expected']:<14}"
+            f"{'✓' if r['decision'] == r['expected'] else '✗':<4}{r['reference_status']:<66}{r['reason']}"
+        )
 
 
 def print_counterfactual(rows: list[dict]) -> None:
@@ -63,11 +66,17 @@ def main() -> None:
     claims = load_claims()
     decisions = run_checker(claims)
     rows = [
-        {"claim_id": c["claim_id"], "matter_id": c["matter_id"], "claim": c["claim"],
-         "evidence_document": c["cited_evidence"]["document_id"],
-         "evidence_version": c["cited_evidence"].get("version_id"),
-         "evidence_text": evidence_text(c, d),
-         **d, "expected": coarse(c["reference_status"]), "reference_status": c["reference_status"]}
+        {
+            "claim_id": c["claim_id"],
+            "matter_id": c["matter_id"],
+            "claim": c["claim"],
+            "evidence_document": c["cited_evidence"]["document_id"],
+            "evidence_version": c["cited_evidence"].get("version_id"),
+            "evidence_text": evidence_text(c, d),
+            **d,
+            "expected": coarse(c["reference_status"]),
+            "reference_status": c["reference_status"],
+        }
         for c, d in zip(claims, decisions)
     ]
     metrics = score(rows)

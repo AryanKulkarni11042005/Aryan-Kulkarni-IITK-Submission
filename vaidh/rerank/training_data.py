@@ -45,7 +45,8 @@ class NegativePool:
 
     def easy_negative(self, question: dict, excluded_documents: set[str]) -> dict:
         candidates = [
-            p for i, p in enumerate(self.passages)
+            p
+            for i, p in enumerate(self.passages)
             if p["document_id"] not in excluded_documents and not self.shared_terms(question["key_terms"], i)
         ]
         return random.Random(f"{SEED}-{question['question_id']}").choice(candidates)

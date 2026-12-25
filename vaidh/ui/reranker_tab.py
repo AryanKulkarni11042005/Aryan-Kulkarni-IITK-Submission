@@ -29,11 +29,32 @@ def render_pairs(matter_id: str) -> None:
         return missing("uv run python -m scripts.build_rerank_pairs")
     rows = list(csv.DictReader(io.StringIO(text)))
     used = [r for r in rows if r["verified"] == "yes"]
-    st.caption(f"{len(rows)} rows, {len(used)} verified = yes (only these are used for training). "
-               "Checking method: read each passage in its document context.")
-    st.dataframe([{k: r[k] for k in ("row_id", "question_id", "split", "role", "label", "verified", "replaces",
-                                     "passage_id", "case_family_id", "question")} for r in rows],
-                 hide_index=True, height=300)
+    st.caption(
+        f"{len(rows)} rows, {len(used)} verified = yes (only these are used for training). "
+        "Checking method: read each passage in its document context."
+    )
+    st.dataframe(
+        [
+            {
+                k: r[k]
+                for k in (
+                    "row_id",
+                    "question_id",
+                    "split",
+                    "role",
+                    "label",
+                    "verified",
+                    "replaces",
+                    "passage_id",
+                    "case_family_id",
+                    "question",
+                )
+            }
+            for r in rows
+        ],
+        hide_index=True,
+        height=300,
+    )
 
 
 def render_settings(matter_id: str) -> None:
@@ -41,11 +62,16 @@ def render_settings(matter_id: str) -> None:
     if not settings:
         return missing("uv run python -m scripts.train_reranker")
     chosen = settings["preferred"]
-    st.markdown(f"**Chosen:** {chosen['config']} settings, lr {chosen['lr']:g}, {chosen['epochs']} epochs "
-                f"(validation MRR@5 {chosen['val_mrr_at_5']}, validation loss {chosen['val_loss']}). "
-                f"Both final models trained with these settings on {settings['final_training']['pair_count']} pairs.")
-    st.caption(f"Selection: {settings['selection']}. Base model without fine-tuning: "
-               f"MRR@5 {settings['base_model_validation']['val_mrr_at_5']}, loss {settings['base_model_validation']['val_loss']}.")
+    st.markdown(
+        f"**Chosen:** {chosen['config']} settings, lr {chosen['lr']:g}, {chosen['epochs']} epochs "
+        f"(validation MRR@5 {chosen['val_mrr_at_5']}, validation loss {chosen['val_loss']}). "
+        f"Both final models trained with these settings on {settings['final_training']['pair_count']} pairs."
+    )
+    st.caption(
+        f"Selection: {settings['selection']}. Base model without fine-tuning: "
+        f"MRR@5 {settings['base_model_validation']['val_mrr_at_5']}, "
+        f"loss {settings['base_model_validation']['val_loss']}."
+    )
     st.markdown("**Validation grid**")
     st.dataframe(settings["grid"], hide_index=True)
     st.markdown("**Ablation**")
@@ -65,14 +91,18 @@ def render_eval_table(matter_id: str) -> None:
     st.caption(report["pool"])
     for view in ("passage", "document"):
         st.markdown(f"**{view.title()} view**")
-        rows = [{"query": q, **{f"{o} {m}": round(r[view][o][m], 2) for o in r[view] for m in ("recall_at_5", "mrr_at_5")}}
-                for q, r in [*report["queries"].items(), ("average", report["averages"])]]
+        rows = [
+            {"query": q, **{f"{o} {m}": round(r[view][o][m], 2) for o in r[view] for m in ("recall_at_5", "mrr_at_5")}}
+            for q, r in [*report["queries"].items(), ("average", report["averages"])]
+        ]
         st.dataframe(rows, hide_index=True)
 
 
 def order_rows(results: list[dict], score_field: str) -> list[dict]:
-    return [{"rank": r["rank"], "passage": r["passage_id"], "title": r["title"][:50],
-             "score": round(r[score_field], 4)} for r in results[:SHOWN]]
+    return [
+        {"rank": r["rank"], "passage": r["passage_id"], "title": r["title"][:50], "score": round(r[score_field], 4)}
+        for r in results[:SHOWN]
+    ]
 
 
 def render_stored_order(matter_id: str) -> None:
@@ -86,9 +116,18 @@ def render_stored_order(matter_id: str) -> None:
     for column, order in zip(columns, ("hybrid", "hardneg", "randneg")):
         ranked = sorted(rows, key=lambda s: s[f"{order}_rank"])[:SHOWN]
         column.markdown(f"**{order}**")
-        column.dataframe([{"rank": s[f"{order}_rank"], "passage": s["passage_id"],
-                           "title": by_id[s["passage_id"]]["title"][:40], "score": round(s[f"{order}_score"], 4)}
-                          for s in ranked], hide_index=True)
+        column.dataframe(
+            [
+                {
+                    "rank": s[f"{order}_rank"],
+                    "passage": s["passage_id"],
+                    "title": by_id[s["passage_id"]]["title"][:40],
+                    "score": round(s[f"{order}_score"], 4),
+                }
+                for s in ranked
+            ],
+            hide_index=True,
+        )
 
 
 def render_live(matter_id: str) -> None:

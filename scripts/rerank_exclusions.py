@@ -31,7 +31,7 @@ def reference_documents() -> set[str]:
 
 def word_ngrams(text: str) -> set[tuple[str, ...]]:
     words = text.lower().split()
-    return {tuple(words[i:i + NGRAM]) for i in range(len(words) - NGRAM + 1)}
+    return {tuple(words[i : i + NGRAM]) for i in range(len(words) - NGRAM + 1)}
 
 
 def train_families() -> dict[str, list[str]]:

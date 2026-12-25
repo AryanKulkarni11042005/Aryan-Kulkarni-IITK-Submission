@@ -70,12 +70,21 @@ def main() -> None:
     relations = {}
     for _, _, data in graph.edges(data=True):
         relations[data["relation"]] = relations.get(data["relation"], 0) + 1
-    RECORDS.write_text(json.dumps({
-        "queries": GRAPH_QUERIES,
-        "records": [{"document_id": d, "title": corpus_documents()[d]["title"], "why": why} for d, why in chosen.items()],
-        "acts_named_per_record": {d: sorted(acts_named(corpus_documents()[d]["text"])) for d in chosen},
-        "nodes": kinds, "edges": relations,
-    }, indent=2), encoding="utf-8")
+    RECORDS.write_text(
+        json.dumps(
+            {
+                "queries": GRAPH_QUERIES,
+                "records": [
+                    {"document_id": d, "title": corpus_documents()[d]["title"], "why": why} for d, why in chosen.items()
+                ],
+                "acts_named_per_record": {d: sorted(acts_named(corpus_documents()[d]["text"])) for d in chosen},
+                "nodes": kinds,
+                "edges": relations,
+            },
+            indent=2,
+        ),
+        encoding="utf-8",
+    )
     log.info(f"{len(chosen)} records; nodes {kinds}; edges {relations}; saved {GRAPH.relative_to(ROOT)}")
 
 

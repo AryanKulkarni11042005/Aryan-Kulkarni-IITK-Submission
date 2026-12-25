@@ -6,10 +6,10 @@ import random
 from collections import Counter
 
 import torch
-from transformers import AutoModelForSequenceClassification
 
 from scripts.build_rerank_pairs import REVIEW
 from scripts.rerank_exclusions import eligible_passages
+from vaidh.core.device import best_device
 from vaidh.ingest.pdf_text import ROOT
 from vaidh.rerank.reranker import BASE_MODEL, RERANKERS, Reranker
 from vaidh.rerank.training_data import SEED, used_rows
@@ -20,7 +20,7 @@ LEARNING_RATES = (1e-5, 3e-5)
 MAX_EPOCHS = 3
 BATCH_SIZE = 8
 K = 5
-DEVICE = "cpu"
+DEVICE = best_device()
 CONFIGS = ("hardneg", "randneg")
 CHECKING_METHOD = "read each passage in its document context"
 
@@ -48,8 +48,11 @@ def pair_counts(rows: list[dict]) -> dict:
     family_of = {r["question_id"]: r["case_family_id"] for r in rows if r["role"] == "relevant"}
     return {
         "per_question": {
-            q: {"split": s, "family": family_of[q],
-                **{role: by_question[(s, q, role)] for role in ("relevant", "hard_negative", "easy_negative")}}
+            q: {
+                "split": s,
+                "family": family_of[q],
+                **{role: by_question[(s, q, role)] for role in ("relevant", "hard_negative", "easy_negative")},
+            }
             for s, q in questions
         },
         "per_family": dict(Counter(f"{r['split']}:{family_of[r['question_id']]}" for r in rows)),
@@ -71,16 +74,23 @@ def random_negatives(rows: list[dict], log: logging.Logger) -> list[dict]:
         used = {r["document_id"] for r in rows if r["question_id"] == row["question_id"]}
         candidates = [p for p in pool if p["document_id"] not in used and p["case_family_id"] not in blocked]
         passage = random.Random(f"{SEED}-{row['row_id']}").choice(candidates)
-        replaced.append({**row, "role": "random_negative", "passage_id": passage["passage_id"],
-                         "passage_text": passage["text"], "document_id": passage["document_id"],
-                         "case_family_id": passage["case_family_id"]})
+        replaced.append(
+            {
+                **row,
+                "role": "random_negative",
+                "passage_id": passage["passage_id"],
+                "passage_text": passage["text"],
+                "document_id": passage["document_id"],
+                "case_family_id": passage["case_family_id"],
+            }
+        )
     return replaced
 
 
 def batches(rows: list[dict], epoch_seed: int) -> list[list[dict]]:
     order = rows[:]
     random.Random(epoch_seed).shuffle(order)
-    return [order[i:i + BATCH_SIZE] for i in range(0, len(order), BATCH_SIZE)]
+    return [order[i : i + BATCH_SIZE] for i in range(0, len(order), BATCH_SIZE)]
 
 
 def train_epoch(reranker: Reranker, rows: list[dict], optimizer, epoch_seed: int) -> float:
@@ -136,9 +146,19 @@ def run_grid(config: str, train: list[dict], val: list[dict], log: logging.Logge
         for epoch in range(1, MAX_EPOCHS + 1):
             loss = train_epoch(reranker, train, optimizer, SEED + epoch)
             mrr, val_loss = validate(reranker, val)
-            log.info(f"{config} lr={lr:g} epoch={epoch} train_loss={loss:.4f} val_mrr@5={mrr:.4f} val_loss={val_loss:.4f}")
-            grid.append({"config": config, "lr": lr, "epochs": epoch, "train_loss": round(loss, 4),
-                         "val_mrr_at_5": round(mrr, 4), "val_loss": round(val_loss, 4)})
+            log.info(
+                f"{config} lr={lr:g} epoch={epoch} train_loss={loss:.4f} val_mrr@5={mrr:.4f} val_loss={val_loss:.4f}"
+            )
+            grid.append(
+                {
+                    "config": config,
+                    "lr": lr,
+                    "epochs": epoch,
+                    "train_loss": round(loss, 4),
+                    "val_mrr_at_5": round(mrr, 4),
+                    "val_loss": round(val_loss, 4),
+                }
+            )
         reranker.close()
     return grid
 
@@ -186,22 +206,39 @@ def main() -> None:
         gc.collect()
         train_final(config, data[config], preferred["lr"], preferred["epochs"], log)
 
-    SETTINGS.write_text(json.dumps({
-        "base_model": BASE_MODEL, "loss": "binary cross-entropy on (question, passage) pairs",
-        "device": DEVICE, "batch_size": BATCH_SIZE, "max_tokens": 256, "seed": SEED,
-        "optimizer": "AdamW, constant learning rate, no warmup",
-        "selection": "validation MRR@5 averaged over validation questions; ties by validation BCE loss",
-        "verification": {"rule": "only rows with verified = yes", "checking_method": CHECKING_METHOD, **counts},
-        "ablation": {"hardneg": "training negatives are the verified hard negatives (plus the easy negative)",
-                     "randneg": "each hard negative replaced by a random passage from another train-split document, same count"},
-        "base_model_validation": base,
-        "grid": grids["hardneg"] + grids["randneg"],
-        "best_per_config": best_per_config,
-        "preferred": preferred,
-        "final_training": {"pairs": "all verified train and validation pairs", "lr": preferred["lr"],
-                           "epochs": preferred["epochs"], "pair_count": len(rows),
-                           "outputs": {c: str(RERANKERS[c].relative_to(ROOT)) for c in CONFIGS}},
-    }, indent=2), encoding="utf-8")
+    SETTINGS.write_text(
+        json.dumps(
+            {
+                "base_model": BASE_MODEL,
+                "loss": "binary cross-entropy on (question, passage) pairs",
+                "device": DEVICE,
+                "batch_size": BATCH_SIZE,
+                "max_tokens": 256,
+                "seed": SEED,
+                "optimizer": "AdamW, constant learning rate, no warmup",
+                "selection": "validation MRR@5 averaged over validation questions; ties by validation BCE loss",
+                "verification": {"rule": "only rows with verified = yes", "checking_method": CHECKING_METHOD, **counts},
+                "ablation": {
+                    "hardneg": "training negatives are the verified hard negatives (plus the easy negative)",
+                    "randneg": "each hard negative replaced by a random passage from another "
+                    "train-split document, same count",
+                },
+                "base_model_validation": base,
+                "grid": grids["hardneg"] + grids["randneg"],
+                "best_per_config": best_per_config,
+                "preferred": preferred,
+                "final_training": {
+                    "pairs": "all verified train and validation pairs",
+                    "lr": preferred["lr"],
+                    "epochs": preferred["epochs"],
+                    "pair_count": len(rows),
+                    "outputs": {c: str(RERANKERS[c].relative_to(ROOT)) for c in CONFIGS},
+                },
+            },
+            indent=2,
+        ),
+        encoding="utf-8",
+    )
     log.info(f"saved {SETTINGS.relative_to(ROOT)}")
 
 

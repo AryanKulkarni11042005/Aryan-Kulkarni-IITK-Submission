@@ -69,7 +69,7 @@ Show me: the minutes for client_a_meeting.
 - Tab 2: graph off/on toggle, path view with supporting text, graph eval table.
 - Tab 5: client-file question box, perf table, failure demo (upload a deliberately corrupt file, show message + failed step), client-switch check (runs the INV-2026-017 question for both clients and shows the canary check), growth note.
 
-## 8. Deliverables (status: done – README rewritten with all 20 commands and timings; reports/technical_report.md (917 words); docs/handwritten_drafts.md; scripts/make_submission_zip.sh tested (529 MB, no .venv/.git/__pycache__))
+## 8. Deliverables (status: done – README rewritten with all 20 commands and timings; reports/technical_report.md (917 words); docs/handwritten_drafts.md; scripts/make_submission_zip.py tested (521 MiB, no .venv/.git/.github/__pycache__); the .sh version was replaced for Windows)
 - README complete: install, data placement, every build/train/eval command in order with timing, reproduce both rerankers and the meeting model, rerun all evaluations and the ablation, reset the demo, assumptions, limitations, unfinished work, libraries, AI assistance.
 - reports/technical_report.md (max 2 pages when printed): problem, approach per task, key numbers, limitations.
 - docs/handwritten_drafts.md: a 2–4 line draft for each of the 10 questions on page 12, each citing a file/function and an artifact (source ID, row, log line or prediction) with the real values from the reports.

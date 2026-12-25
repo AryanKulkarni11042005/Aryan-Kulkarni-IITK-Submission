@@ -24,8 +24,10 @@ def hybrid_pools(registry: Registry) -> dict[str, dict]:
         if query["input_type"] == "petition":
             query, _ = petition_query(query, registry)
         # Graph is off: the pool is plain hybrid with the query's own filters.
-        pools[query["query_id"]] = {"question": query["question"],
-                                    "results": search("hybrid", query["question"], query_filters(query), POOL)}
+        pools[query["query_id"]] = {
+            "question": query["question"],
+            "results": search("hybrid", query["question"], query_filters(query), POOL),
+        }
     return pools
 
 
@@ -59,9 +61,10 @@ def print_table(view: str, per_query: dict[str, dict], means: dict) -> None:
     print(f"\n{view} view (pool of {POOL} hybrid passages)")
     print("query".ljust(8) + "".join(f"{o + ' R@5':>13}{o + ' MRR':>12}" for o in ORDERS))
     for query_id, result in list(per_query.items()) + [("average", means)]:
-        print(query_id.ljust(8) + "".join(
-            f"{result[view][o]['recall_at_5']:>13.2f}{result[view][o]['mrr_at_5']:>12.2f}" for o in ORDERS
-        ))
+        print(
+            query_id.ljust(8)
+            + "".join(f"{result[view][o]['recall_at_5']:>13.2f}{result[view][o]['mrr_at_5']:>12.2f}" for o in ORDERS)
+        )
 
 
 def save_predictions(orders: dict[str, dict[str, list[dict]]]) -> None:
@@ -71,8 +74,12 @@ def save_predictions(orders: dict[str, dict[str, list[dict]]]) -> None:
             rank_in = {o: {r["passage_id"]: r for r in by_order[o]} for o in ORDERS[1:]}
             for hybrid in by_order["hybrid"]:
                 pid = hybrid["passage_id"]
-                record = {"query_id": query_id, "passage_id": pid, "hybrid_rank": hybrid["rank"],
-                          "hybrid_score": hybrid["score"]}
+                record = {
+                    "query_id": query_id,
+                    "passage_id": pid,
+                    "hybrid_rank": hybrid["rank"],
+                    "hybrid_score": hybrid["score"],
+                }
                 for o in ORDERS[1:]:
                     record[f"{o}_rank"] = rank_in[o][pid]["rank"]
                     record[f"{o}_score"] = round(rank_in[o][pid]["rerank_score"], 4)
@@ -81,12 +88,23 @@ def save_predictions(orders: dict[str, dict[str, list[dict]]]) -> None:
 
 def changed_order_example(orders: dict, per_query: dict) -> dict:
     # The query where the hard-negative reranker moved passage MRR@5 the most.
-    query_id = max(per_query, key=lambda q: abs(per_query[q]["passage"]["hardneg"]["mrr_at_5"]
-                                                 - per_query[q]["passage"]["hybrid"]["mrr_at_5"]))
-    top = lambda o: [r["passage_id"] for r in orders[query_id][o][:K]]
-    return {"query_id": query_id, "hybrid_top5": top("hybrid"), "hardneg_top5": top("hardneg"),
-            "randneg_top5": top("randneg"),
-            "hardneg_scores": [round(r["rerank_score"], 3) for r in orders[query_id]["hardneg"][:K]]}
+    query_id = max(
+        per_query,
+        key=lambda q: abs(
+            per_query[q]["passage"]["hardneg"]["mrr_at_5"] - per_query[q]["passage"]["hybrid"]["mrr_at_5"]
+        ),
+    )
+
+    def top(order: str) -> list[str]:
+        return [r["passage_id"] for r in orders[query_id][order][:K]]
+
+    return {
+        "query_id": query_id,
+        "hybrid_top5": top("hybrid"),
+        "hardneg_top5": top("hardneg"),
+        "randneg_top5": top("randneg"),
+        "hardneg_scores": [round(r["rerank_score"], 3) for r in orders[query_id]["hardneg"][:K]],
+    }
 
 
 def main() -> None:
@@ -100,13 +118,25 @@ def main() -> None:
     example = changed_order_example(orders, per_query)
     print(f"\norder change example: {json.dumps(example, indent=2)}")
     save_predictions(orders)
-    REPORT.write_text(json.dumps({
-        "pool": f"top {POOL} hybrid passages per query, the query's own filters, graph off",
-        "k": K, "orders": {"hybrid": "hybrid RRF order", "hardneg": str(RERANKERS["hardneg"].relative_to(ROOT)),
-                           "randneg": str(RERANKERS["randneg"].relative_to(ROOT)),
-                           "base": f"{BASE_MODEL}, not fine-tuned (reference only)"},
-        "queries": per_query, "averages": means, "order_change_example": example,
-    }, indent=2), encoding="utf-8")
+    REPORT.write_text(
+        json.dumps(
+            {
+                "pool": f"top {POOL} hybrid passages per query, the query's own filters, graph off",
+                "k": K,
+                "orders": {
+                    "hybrid": "hybrid RRF order",
+                    "hardneg": str(RERANKERS["hardneg"].relative_to(ROOT)),
+                    "randneg": str(RERANKERS["randneg"].relative_to(ROOT)),
+                    "base": f"{BASE_MODEL}, not fine-tuned (reference only)",
+                },
+                "queries": per_query,
+                "averages": means,
+                "order_change_example": example,
+            },
+            indent=2,
+        ),
+        encoding="utf-8",
+    )
     print(f"saved {REPORT.relative_to(ROOT)} and {PREDICTIONS.relative_to(ROOT)}")
 
 

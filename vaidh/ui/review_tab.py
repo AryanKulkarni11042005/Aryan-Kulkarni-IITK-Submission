@@ -18,8 +18,10 @@ def open_citation(matter_id: str, value: dict, key: str) -> None:
         return
     if st.button("open", key=key):
         resolved = get_registry().resolve(Citation(**value["citation"]), matter_id)
-        st.info(f"“{' '.join(resolved['text'].split())}” — {resolved['document_id']} {resolved['version_id']}, "
-                f"page {resolved['page']}, offsets {value['citation']['offset_start']}–{value['citation']['offset_end']}")
+        st.info(
+            f"“{' '.join(resolved['text'].split())}” — {resolved['document_id']} {resolved['version_id']}, "
+            f"page {resolved['page']}, offsets {value['citation']['offset_start']}–{value['citation']['offset_end']}"
+        )
 
 
 def render_version_switch(matter_id: str) -> None:
@@ -29,11 +31,12 @@ def render_version_switch(matter_id: str) -> None:
         return
     versions = sorted(v.version_id for v in visible_versions(registry, matter_id) if v.document_id == REPLY_ID)
     active = registry.active_version(REPLY_ID)
-    choice = st.radio("Active reply version for comparison", versions, index=versions.index(active),
-                      horizontal=True)
+    choice = st.radio("Active reply version for comparison", versions, index=versions.index(active), horizontal=True)
     if choice != active:
         removed = switch_active_version(registry, get_cache(), REPLY_ID, choice)
-        st.session_state["invalidated"] = f"Switched to {choice}: {removed} cached comparison/claim result(s) invalidated."
+        st.session_state["invalidated"] = (
+            f"Switched to {choice}: {removed} cached comparison/claim result(s) invalidated."
+        )
     if "invalidated" in st.session_state:
         st.caption(st.session_state["invalidated"])
 
@@ -67,11 +70,30 @@ def render_claims_report(matter_id: str) -> None:
     if not rows:
         st.info("The supplied claim checks are all for Client A.")
         return
-    st.dataframe([{k: c[k] for k in ("claim_id", "claim", "evidence_document", "evidence_version", "evidence_text",
-                                     "decision", "reason", "expected")} for c in rows], hide_index=True)
+    st.dataframe(
+        [
+            {
+                k: c[k]
+                for k in (
+                    "claim_id",
+                    "claim",
+                    "evidence_document",
+                    "evidence_version",
+                    "evidence_text",
+                    "decision",
+                    "reason",
+                    "expected",
+                )
+            }
+            for c in rows
+        ],
+        hide_index=True,
+    )
     m = report["metrics"]
-    st.caption(f"accuracy {m['accuracy']:.2f} · false acceptance {m['false_acceptance_rate']:.2f} · "
-               f"supported accepted {m['supported_accepted']}")
+    st.caption(
+        f"accuracy {m['accuracy']:.2f} · false acceptance {m['false_acceptance_rate']:.2f} · "
+        f"supported accepted {m['supported_accepted']}"
+    )
 
 
 def evidence_options(matter_id: str) -> dict[str, dict]:
@@ -80,8 +102,13 @@ def evidence_options(matter_id: str) -> dict[str, dict]:
     for document in comparison["documents"]:
         for s in document["payment_sentences"]:
             label = f"{document['document_id']} {document['version_id']} · {' '.join(s['text'].split())[:80]}"
-            options[label] = {"document_id": document["document_id"], "version_id": document["version_id"],
-                              "page": s["page"], "offset_start": s["offset_start"], "offset_end": s["offset_end"]}
+            options[label] = {
+                "document_id": document["document_id"],
+                "version_id": document["version_id"],
+                "page": s["page"],
+                "offset_start": s["offset_start"],
+                "offset_end": s["offset_end"],
+            }
     return options
 
 
@@ -99,11 +126,24 @@ def render_claim_checker(matter_id: str) -> None:
 
 def render_roles(meeting: dict) -> None:
     spans = meeting["spans"]
-    st.dataframe([{"span": s["span_id"], "turn": s["turn_id"], "speaker": s["speaker"], "predicted role": s["predicted"],
-                   "confidence": s["confidence"], "text": s["text"]} for s in spans], hide_index=True, height=300)
+    st.dataframe(
+        [
+            {
+                "span": s["span_id"],
+                "turn": s["turn_id"],
+                "speaker": s["speaker"],
+                "predicted role": s["predicted"],
+                "confidence": s["confidence"],
+                "text": s["text"],
+            }
+            for s in spans
+        ],
+        hide_index=True,
+        height=300,
+    )
     chosen = st.selectbox("Show context for span", [s["span_id"] for s in spans])
     i = next(n for n, s in enumerate(spans) if s["span_id"] == chosen)
-    for s in spans[max(0, i - CONTEXT):i + CONTEXT + 1]:
+    for s in spans[max(0, i - CONTEXT) : i + CONTEXT + 1]:
         line = f"{s['span_id']} · {s['speaker']}: {s['text']}  *({s['predicted']})*"
         st.markdown(f"**→ {line}**" if s["span_id"] == chosen else line)
     st.caption("Roles are predictions of the fine-tuned model in artifacts/models/meeting_roles/.")
@@ -119,7 +159,9 @@ def render_minutes(meeting: dict) -> None:
                 if e["status"] != "open":
                     extra += f" — **{e['status']}** by {e['replaced_by']['span_id']}: {e['replaced_by']['text']}"
                 st.markdown(f"- {e['text']}{extra}")
-                st.caption(f"{e['span_id']} · {e['turn_id']} · {e['speaker']} · offsets {e['offset_start']}–{e['offset_end']}")
+                st.caption(
+                    f"{e['span_id']} · {e['turn_id']} · {e['speaker']} · offsets {e['offset_start']}–{e['offset_end']}"
+                )
 
 
 def render_meeting(matter_id: str) -> None:

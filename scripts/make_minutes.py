@@ -17,8 +17,10 @@ def print_minutes(minutes: dict) -> None:
                 extra = f" | date: {entry['date']}"
             if entry["status"] != "open":
                 extra += f" | {entry['status']} by {entry['replaced_by']['span_id']}"
-            print(f"  [{entry['span_id']} {entry['turn_id']} {entry['offset_start']}-{entry['offset_end']}] "
-                  f"{entry['speaker']}: {entry['text']}{extra}")
+            print(
+                f"  [{entry['span_id']} {entry['turn_id']} {entry['offset_start']}-{entry['offset_end']}] "
+                f"{entry['speaker']}: {entry['text']}{extra}"
+            )
 
 
 def main() -> None:

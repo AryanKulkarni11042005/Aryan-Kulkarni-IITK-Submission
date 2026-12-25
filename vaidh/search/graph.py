@@ -106,8 +106,12 @@ def add_judgment(graph: nx.DiGraph, document: dict, passages: list[dict]) -> Non
             graph.add_node(f"section:{mention.section}", kind="section")
             edge = graph.get_edge_data(f"doc:{document['document_id']}", f"section:{mention.section}")
             if edge is None:
-                graph.add_edge(f"doc:{document['document_id']}", f"section:{mention.section}",
-                               relation="mentions", supports=[support])
+                graph.add_edge(
+                    f"doc:{document['document_id']}",
+                    f"section:{mention.section}",
+                    relation="mentions",
+                    supports=[support],
+                )
             elif support not in edge["supports"]:
                 edge["supports"].append(support)
 
@@ -116,11 +120,15 @@ def add_statute(graph: nx.DiGraph, document: dict, passages: list[dict]) -> None
     graph.add_node(f"doc:{document['document_id']}", kind="statute", title=document["title"])
     for section, passage, (start, end) in statute_sections(document, passages):
         graph.add_node(f"section:{section}", kind="section")
-        graph.add_node(f"passage:{passage['passage_id']}", kind="statute_passage",
-                       document_id=document["document_id"])
-        graph.add_edge(f"section:{section}", f"passage:{passage['passage_id']}", relation="text_in",
-                       heading_offset_start=start, heading_offset_end=end,
-                       heading=" ".join(document["text"][start:end].split()))
+        graph.add_node(f"passage:{passage['passage_id']}", kind="statute_passage", document_id=document["document_id"])
+        graph.add_edge(
+            f"section:{section}",
+            f"passage:{passage['passage_id']}",
+            relation="text_in",
+            heading_offset_start=start,
+            heading_offset_end=end,
+            heading=" ".join(document["text"][start:end].split()),
+        )
 
 
 def build_graph(documents: list[dict], passages: list[dict]) -> nx.DiGraph:
@@ -135,7 +143,9 @@ def build_graph(documents: list[dict], passages: list[dict]) -> nx.DiGraph:
 
 
 def save_graph(graph: nx.DiGraph) -> None:
-    GRAPH.write_text(json.dumps(nx.node_link_data(graph, edges="edges"), ensure_ascii=False, indent=1), encoding="utf-8")
+    GRAPH.write_text(
+        json.dumps(nx.node_link_data(graph, edges="edges"), ensure_ascii=False, indent=1), encoding="utf-8"
+    )
 
 
 @lru_cache(maxsize=1)
@@ -166,13 +176,22 @@ def statute_paths(graph: nx.DiGraph, sections: dict[str, dict]) -> list[dict]:
         node = f"section:{section}"
         targets = list(graph.successors(node)) if node in graph else []
         if not targets:
-            log.info(f"unsuccessful path: {section} (from {'query' if origin['from_query'] else origin['documents']}) "
-                     f"has no text_in edge; the section is not in any supplied statute extract")
+            log.info(
+                f"unsuccessful path: {section} (from {'query' if origin['from_query'] else origin['documents']}) "
+                f"has no text_in edge; the section is not in any supplied statute extract"
+            )
         for target in targets:
             # Query mentions rank first, then sections cited by more of the top documents.
             score = (1 if origin["from_query"] else 0) * 100 + len(origin["documents"])
-            paths.append({"section": section, "passage_id": target.removeprefix("passage:"), "score": score,
-                          "from_query": origin["from_query"], "via_documents": origin["documents"]})
+            paths.append(
+                {
+                    "section": section,
+                    "passage_id": target.removeprefix("passage:"),
+                    "score": score,
+                    "from_query": origin["from_query"],
+                    "via_documents": origin["documents"],
+                }
+            )
     return sorted(paths, key=lambda p: (-p["score"], p["passage_id"]))
 
 
@@ -204,7 +223,13 @@ def path_details(path: dict) -> dict:
     graph = load_graph()
     section_node = f"section:{path['section']}"
     text_in = graph.get_edge_data(section_node, f"passage:{path['passage_id']}")
-    mentions = [{"document_id": d, "supports": graph.get_edge_data(f"doc:{d}", section_node)["supports"]}
-                for d in path["via_documents"]]
-    return {**path, "heading": text_in["heading"], "heading_offsets": [text_in["heading_offset_start"],
-            text_in["heading_offset_end"]], "mentions": mentions}
+    mentions = [
+        {"document_id": d, "supports": graph.get_edge_data(f"doc:{d}", section_node)["supports"]}
+        for d in path["via_documents"]
+    ]
+    return {
+        **path,
+        "heading": text_in["heading"],
+        "heading_offsets": [text_in["heading_offset_start"], text_in["heading_offset_end"]],
+        "mentions": mentions,
+    }

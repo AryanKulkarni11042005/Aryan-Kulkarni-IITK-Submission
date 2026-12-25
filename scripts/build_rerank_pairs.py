@@ -12,8 +12,23 @@ OUT_DIR = ROOT / "artifacts" / "rerank"
 PAIRS = OUT_DIR / "candidate_pairs.jsonl"
 REVIEW = ROOT / "reports" / "pairs_review.csv"
 LOG = ROOT / "logs" / "rerank_pairs.log"
-FIELDS = ["row_id", "question_id", "question", "role", "passage_id", "document_id", "case_family_id",
-          "offset_start", "offset_end", "passage_text", "label", "reason", "split", "verified", "replaces"]
+FIELDS = [
+    "row_id",
+    "question_id",
+    "question",
+    "role",
+    "passage_id",
+    "document_id",
+    "case_family_id",
+    "offset_start",
+    "offset_end",
+    "passage_text",
+    "label",
+    "reason",
+    "split",
+    "verified",
+    "replaces",
+]
 
 
 def setup_logging() -> logging.Logger:
@@ -29,11 +44,20 @@ def setup_logging() -> logging.Logger:
 
 def row(question: dict, passage: dict, role: str, label: int, reason: str) -> dict:
     return {
-        "question_id": question["question_id"], "question": question["question"], "role": role,
-        "passage_id": passage["passage_id"], "document_id": passage["document_id"],
-        "case_family_id": passage["case_family_id"], "offset_start": passage["offset_start"],
-        "offset_end": passage["offset_end"], "passage_text": passage["text"], "label": label,
-        "reason": reason, "split": question["split"], "verified": "", "replaces": "",
+        "question_id": question["question_id"],
+        "question": question["question"],
+        "role": role,
+        "passage_id": passage["passage_id"],
+        "document_id": passage["document_id"],
+        "case_family_id": passage["case_family_id"],
+        "offset_start": passage["offset_start"],
+        "offset_end": passage["offset_end"],
+        "passage_text": passage["text"],
+        "label": label,
+        "reason": reason,
+        "split": question["split"],
+        "verified": "",
+        "replaces": "",
     }
 
 
@@ -56,7 +80,10 @@ def question_rows(question: dict, pool: NegativePool, by_id: dict, blocked_famil
     excluded = own_documents | documents_in(pool, blocked_families)
     rows = [row(question, p, "relevant", 1, r["reason"]) for p, r in zip(relevant, question["relevant"])]
     for passage, rank, shared in pool.hard_negatives(question, excluded):
-        reason = f"BM25 rank {rank} among eligible passages; shares key terms {', '.join(shared)}; other document: {passage['title'][:60]}"
+        reason = (
+            f"BM25 rank {rank} among eligible passages; shares key terms {', '.join(shared)}; "
+            f"other document: {passage['title'][:60]}"
+        )
         rows.append(row(question, passage, "hard_negative", 0, reason))
     easy = pool.easy_negative(question, excluded)
     rows.append(row(question, easy, "easy_negative", 0, f"random passage sharing no key terms: {easy['title'][:60]}"))

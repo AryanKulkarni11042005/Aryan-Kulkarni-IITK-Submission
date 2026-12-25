@@ -23,7 +23,10 @@ GROWTH_NOTE = (
 def render_sentence(s: dict) -> None:
     values = ", ".join(v["text"] for v in s["values"])
     st.markdown(f"- {s['text']}" + (f"  *({values})*" if values else ""))
-    st.caption(f"{s['document_id']} {s['version_id']} · page {s['page']} · offsets {s['offset_start']}–{s['offset_end']} · {s['note']}")
+    st.caption(
+        f"{s['document_id']} {s['version_id']} · page {s['page']} · "
+        f"offsets {s['offset_start']}–{s['offset_end']} · {s['note']}"
+    )
 
 
 def render_client_search(matter_id: str) -> None:
@@ -52,15 +55,23 @@ def render_perf(matter_id: str) -> None:
     rows = []
     for variant in ("before", "after"):
         r = report["results"][variant]
-        rows.append({"variant": variant, "cold median ms": r["all_queries"]["cold"]["median_ms"],
-                     "cold mean ms": r["all_queries"]["cold"]["mean_ms"],
-                     "warm median ms": r["all_queries"]["warm"]["median_ms"],
-                     "warm mean ms": r["all_queries"]["warm"]["mean_ms"],
-                     "model load ms": r["load"]["median_ms"], "peak RSS MiB": r["peak_rss_mib"]})
+        rows.append(
+            {
+                "variant": variant,
+                "cold median ms": r["all_queries"]["cold"]["median_ms"],
+                "cold mean ms": r["all_queries"]["cold"]["mean_ms"],
+                "warm median ms": r["all_queries"]["warm"]["median_ms"],
+                "warm mean ms": r["all_queries"]["warm"]["mean_ms"],
+                "model load ms": r["load"]["median_ms"],
+                "peak RSS MiB": r["peak_rss_mib"],
+            }
+        )
     st.dataframe(rows, hide_index=True)
     same = sum(report["identical_answers"].values())
-    st.caption(f"Before: {report['before']}. After: {report['after']}. Identical answer sentences: {same}/10. "
-               f"Hybrid search alone: median {report['results']['after']['search_only']['median_ms']} ms.")
+    st.caption(
+        f"Before: {report['before']}. After: {report['after']}. Identical answer sentences: {same}/10. "
+        f"Hybrid search alone: median {report['results']['after']['search_only']['median_ms']} ms."
+    )
     st.caption(f"Hardware: {report['hardware']}")
 
 
@@ -94,9 +105,16 @@ def render_switch_check() -> None:
     for matter_id, other in (("matter-a", "matter-b"), ("matter-b", "matter-a")):
         check = scope_check(registry, results[matter_id], other)
         # Only pass/fail and counts are shown, never the other client's text.
-        rows.append({"client": matter_id, "other client": other, "other client's canary": check["canary"], "canary absent": check["canary_absent"],
-                     "other client's sentences found": len(check["other_matter_sentences_found"]),
-                     "passed": check["passed"]})
+        rows.append(
+            {
+                "client": matter_id,
+                "other client": other,
+                "other client's canary": check["canary"],
+                "canary absent": check["canary_absent"],
+                "other client's sentences found": len(check["other_matter_sentences_found"]),
+                "passed": check["passed"],
+            }
+        )
     st.dataframe(rows, hide_index=True)
 
 

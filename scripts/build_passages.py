@@ -31,7 +31,7 @@ def check_passages(documents: list[dict], passages: list[dict]) -> None:
     for passage in passages:
         document = by_id[passage["document_id"]]
         passage_id = passage["passage_id"]
-        assert document["text"][passage["offset_start"]:passage["offset_end"]] == passage["text"], passage_id
+        assert document["text"][passage["offset_start"] : passage["offset_end"]] == passage["text"], passage_id
         assert passage["word_count"] <= MAX_WORDS, passage_id
         is_alone = per_page[(passage["document_id"], passage["pdf_page"])] == 1
         assert passage["word_count"] >= MIN_WORDS or is_alone, passage_id

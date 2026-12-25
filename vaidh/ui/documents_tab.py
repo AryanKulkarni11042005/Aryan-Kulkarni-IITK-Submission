@@ -6,8 +6,8 @@ from pathlib import Path
 import streamlit as st
 
 from vaidh.core.access import SHARED, visible_versions
-from vaidh.ingest.pdf_text import ROOT
 from vaidh.core.cache import switch_active_version
+from vaidh.ingest.pdf_text import ROOT
 from vaidh.ui.common import get_cache, get_registry, required_inputs, section
 from vaidh.ui.details_section import render_details
 from vaidh.ui.pages import cached_read_page, cached_render, page_options
@@ -98,9 +98,7 @@ def render_registry_table(matter_id: str) -> None:
 
 def render_upload(matter_id: str) -> None:
     registry = get_registry()
-    own_documents = sorted(
-        {v.document_id for v in visible_versions(registry, matter_id) if v.owner == matter_id}
-    )
+    own_documents = sorted({v.document_id for v in visible_versions(registry, matter_id) if v.owner == matter_id})
     uploaded = st.file_uploader("Upload a PDF", type=["pdf"])
     revision_of = st.selectbox("This is a corrected copy of…", ["(new document)", *own_documents])
     if uploaded and st.button("Register upload"):
@@ -162,8 +160,7 @@ def render_versions(matter_id: str) -> None:
 
 def render_passage(passage: dict) -> None:
     label = (
-        f"{passage['passage_id']} · {passage['offset_start']}–{passage['offset_end']} "
-        f"· {passage['word_count']} words"
+        f"{passage['passage_id']} · {passage['offset_start']}–{passage['offset_end']} · {passage['word_count']} words"
     )
     with st.expander(label):
         st.text(passage["text"])

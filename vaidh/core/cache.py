@@ -23,7 +23,9 @@ class ResultCache:
         self.hits = 0
         self.misses = 0
 
-    def get_or_compute(self, kind: str, matter_id: str, deps: tuple[Dependency, ...], compute: Callable[[], Any]) -> Any:
+    def get_or_compute(
+        self, kind: str, matter_id: str, deps: tuple[Dependency, ...], compute: Callable[[], Any]
+    ) -> Any:
         # The matter is part of the key, so one client's cached result is never served to another.
         key = (kind, matter_id, deps)
         if key in self._store:

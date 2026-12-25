@@ -7,6 +7,7 @@ import torch
 from sklearn.metrics import f1_score
 from transformers import get_linear_schedule_with_warmup
 
+from vaidh.core.device import best_device
 from vaidh.ingest.pdf_text import ROOT
 from vaidh.review.meeting_roles import (
     CONTEXT_SPANS,
@@ -31,7 +32,7 @@ MAX_EPOCHS = 4
 BATCH_SIZE = 16
 PROGRESS_EVERY = 50
 WARMUP_FRACTION = 0.1
-DEVICE = "mps" if torch.backends.mps.is_available() else "cpu"
+DEVICE = best_device()
 
 
 def setup_logging() -> logging.Logger:
@@ -59,7 +60,7 @@ def train_epoch(model, rows: list[dict], optimizer, scheduler, pad_id: int, epoc
     random.Random(epoch_seed).shuffle(order)
     total = 0.0
     for start in range(0, len(order), BATCH_SIZE):
-        batch_rows = [rows[i] for i in order[start:start + BATCH_SIZE]]
+        batch_rows = [rows[i] for i in order[start : start + BATCH_SIZE]]
         batch = pad_batch(batch_rows, pad_id, DEVICE)
         labels = torch.tensor([row["label"] for row in batch_rows], device=DEVICE)
         loss = model(**batch, labels=labels).loss
@@ -84,8 +85,10 @@ def run_learning_rate(lr: float, tokenizer, labels, train_rows, dev_rows, log, b
         start = time.perf_counter()
         loss = train_epoch(model, train_rows, optimizer, scheduler, tokenizer.pad_token_id, SEED + epoch, log)
         dev_f1 = macro_f1(model, dev_rows, tokenizer.pad_token_id, len(labels))
-        log.info(f"lr={lr:g} epoch={epoch} train_loss={loss:.4f} dev_macro_f1={dev_f1:.4f} "
-                 f"seconds={time.perf_counter() - start:.0f}")
+        log.info(
+            f"lr={lr:g} epoch={epoch} train_loss={loss:.4f} dev_macro_f1={dev_f1:.4f} "
+            f"seconds={time.perf_counter() - start:.0f}"
+        )
         # Only the best state so far is kept in memory; one copy per epoch caused heavy swapping.
         if best is None or dev_f1 > best[0]:
             best = (dev_f1, lr, epoch, {k: v.detach().cpu().clone() for k, v in model.state_dict().items()})
@@ -100,8 +103,14 @@ def save_best(best: tuple, tokenizer, labels, log) -> None:
     model.save_pretrained(MODEL_DIR)
     tokenizer.save_pretrained(MODEL_DIR)
     settings = {
-        "learning_rate": lr, "epoch": epoch, "dev_macro_f1": dev_f1, "batch_size": BATCH_SIZE,
-        "max_epochs": MAX_EPOCHS, "seed": SEED, "context_spans": CONTEXT_SPANS, "max_tokens": MAX_TOKENS,
+        "learning_rate": lr,
+        "epoch": epoch,
+        "dev_macro_f1": dev_f1,
+        "batch_size": BATCH_SIZE,
+        "max_epochs": MAX_EPOCHS,
+        "seed": SEED,
+        "context_spans": CONTEXT_SPANS,
+        "max_tokens": MAX_TOKENS,
         "device": DEVICE,
     }
     (MODEL_DIR / "training_settings.json").write_text(json.dumps(settings, indent=2), encoding="utf-8")

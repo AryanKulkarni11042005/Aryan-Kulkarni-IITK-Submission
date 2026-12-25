@@ -37,9 +37,7 @@ def write_check_template() -> None:
         return
     template = {
         "note": "Fill 'expected' by hand from the page itself, not from any reference file.",
-        "documents": [
-            {"document_id": d, "version_id": v, "page": PAGE, "expected": []} for d, v in DOCUMENTS
-        ],
+        "documents": [{"document_id": d, "version_id": v, "page": PAGE, "expected": []} for d, v in DOCUMENTS],
     }
     CHECK_FILE.write_text(json.dumps(template, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"Created {CHECK_FILE.relative_to(ROOT)}")
@@ -51,13 +49,15 @@ def main() -> None:
     for document_id, version_id in DOCUMENTS:
         method, entities = document_entities(registry, document_id, version_id)
         print_entities(document_id, version_id, method, entities)
-        report.append({
-            "document_id": document_id,
-            "version_id": version_id,
-            "page": PAGE,
-            "text_method": method,
-            "entities": [asdict(e) for e in entities],
-        })
+        report.append(
+            {
+                "document_id": document_id,
+                "version_id": version_id,
+                "page": PAGE,
+                "text_method": method,
+                "entities": [asdict(e) for e in entities],
+            }
+        )
     ENTITIES_REPORT.parent.mkdir(exist_ok=True)
     ENTITIES_REPORT.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"\nSaved {ENTITIES_REPORT.relative_to(ROOT)}")

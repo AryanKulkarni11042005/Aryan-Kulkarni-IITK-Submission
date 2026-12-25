@@ -1,8 +1,9 @@
 import numpy as np
 from sentence_transformers import CrossEncoder
 
+from vaidh.core.device import best_device
+
 NLI_MODEL = "cross-encoder/nli-deberta-v3-small"
-DEVICE = "cpu"
 THRESHOLD = 0.7
 
 _model: CrossEncoder | None = None
@@ -11,7 +12,7 @@ _model: CrossEncoder | None = None
 def get_nli() -> CrossEncoder:
     global _model
     if _model is None:
-        _model = CrossEncoder(NLI_MODEL, device=DEVICE)
+        _model = CrossEncoder(NLI_MODEL, device=best_device())
     return _model
 
 

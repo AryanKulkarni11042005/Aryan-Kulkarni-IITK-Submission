@@ -20,8 +20,36 @@ SELF_COMMITMENT = re.compile(r"\bI(?: will|'ll|’ll)\b")
 CANCEL = re.compile(r"\b(?:cancel\w*|no longer|scrap\w*|drop\w*)\b", re.IGNORECASE)
 REVISE = re.compile(r"\b(?:instead|revised?)\b", re.IGNORECASE)
 SPEAKERS_LINE = re.compile(r"\bSpeakers:\s*(?P<names>[^\n]+)")
-STOPWORDS = {"the", "a", "an", "and", "or", "to", "of", "for", "we", "i", "will", "that", "this", "it", "is",
-             "be", "in", "on", "by", "any", "our", "not", "with", "us", "please", "instead", "no", "longer"}
+STOPWORDS = {
+    "the",
+    "a",
+    "an",
+    "and",
+    "or",
+    "to",
+    "of",
+    "for",
+    "we",
+    "i",
+    "will",
+    "that",
+    "this",
+    "it",
+    "is",
+    "be",
+    "in",
+    "on",
+    "by",
+    "any",
+    "our",
+    "not",
+    "with",
+    "us",
+    "please",
+    "instead",
+    "no",
+    "longer",
+}
 
 
 def load_meeting(matter_id: str) -> dict | None:
@@ -32,8 +60,10 @@ def load_meeting(matter_id: str) -> dict | None:
     if not (spans and predictions and transcript):
         return None
     predicted = {p["span_id"]: p for p in map(json.loads, predictions.splitlines())}
-    rows = [{**s, "predicted": predicted[s["span_id"]]["predicted"],
-             "confidence": predicted[s["span_id"]]["confidence"]} for s in map(json.loads, spans.splitlines())]
+    rows = [
+        {**s, "predicted": predicted[s["span_id"]]["predicted"], "confidence": predicted[s["span_id"]]["confidence"]}
+        for s in map(json.loads, spans.splitlines())
+    ]
     return {"spans": rows, "transcript": transcript, "speakers": speaker_names(transcript)}
 
 
@@ -69,9 +99,17 @@ def deadline(span: dict, next_span: dict | None) -> str:
 
 
 def item(span: dict) -> dict:
-    return {"text": span["text"], "span_id": span["span_id"], "turn_id": span["turn_id"], "speaker": span["speaker"],
-            "offset_start": span["offset_start"], "offset_end": span["offset_end"],
-            "predicted_role": span["predicted"], "confidence": span["confidence"], "status": "open"}
+    return {
+        "text": span["text"],
+        "span_id": span["span_id"],
+        "turn_id": span["turn_id"],
+        "speaker": span["speaker"],
+        "offset_start": span["offset_start"],
+        "offset_end": span["offset_end"],
+        "predicted_role": span["predicted"],
+        "confidence": span["confidence"],
+        "status": "open",
+    }
 
 
 def key_words(text: str) -> set[str]:
@@ -88,7 +126,11 @@ def apply_changes(minutes: dict, spans: list[dict]) -> None:
                 earlier = entry["span_id"] < later["span_id"] and entry["status"] == "open"
                 if earlier and len(key_words(entry["text"]) & key_words(later["text"])) >= 2:
                     entry["status"] = change
-                    entry["replaced_by"] = {"span_id": later["span_id"], "turn_id": later["turn_id"], "text": later["text"]}
+                    entry["replaced_by"] = {
+                        "span_id": later["span_id"],
+                        "turn_id": later["turn_id"],
+                        "text": later["text"],
+                    }
 
 
 def build_minutes(meeting: dict) -> dict:

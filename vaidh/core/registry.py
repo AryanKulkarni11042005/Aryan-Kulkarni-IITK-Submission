@@ -172,6 +172,6 @@ class Registry:
             "version_id": version.version_id,
             "path": version.path,
             "page": citation.page,
-            "text": page_text[citation.offset_start:citation.offset_end],
+            "text": page_text[citation.offset_start : citation.offset_end],
             "newer_version": active if active != version.version_id else None,
         }

@@ -10,8 +10,16 @@ PAGE = 1
 SENTENCE_BREAK = re.compile(r"(?<=[.?!])\s+")
 PARAGRAPH_MARKER = re.compile(r"^[A-Z]\d+\.$")
 TRIGGER_CUES = (
-    "requests research", "whether", "disputes", "denies", "demanded",
-    "no-dues", "full and final", "voluntary", "pressure", "arbitration",
+    "requests research",
+    "whether",
+    "disputes",
+    "denies",
+    "demanded",
+    "no-dues",
+    "full and final",
+    "voluntary",
+    "pressure",
+    "arbitration",
 )
 ISSUE = re.compile(r"research on whether (?P<issue>[^.]+)\.")
 DISPUTED = re.compile(r"disputes that (?P<clause>[^.]+?)(?: and |\.)")

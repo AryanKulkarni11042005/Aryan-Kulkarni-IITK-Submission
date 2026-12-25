@@ -15,7 +15,9 @@ ALLOWED = {ROOT / "vaidh" / "review" / "meeting_roles.py"}
 
 def violations(path: Path) -> list[str]:
     lines = path.read_text(encoding="utf-8").splitlines()
-    return [f"{path.relative_to(ROOT)}:{n}: {line.strip()}" for n, line in enumerate(lines, 1) if FORBIDDEN.search(line)]
+    return [
+        f"{path.relative_to(ROOT)}:{n}: {line.strip()}" for n, line in enumerate(lines, 1) if FORBIDDEN.search(line)
+    ]
 
 
 def main() -> None:

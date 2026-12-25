@@ -37,15 +37,20 @@ STATUS_BANNERS = {"answered": st.success, "limited": st.warning, "no_answer": st
 @st.cache_data(show_spinner="Reading petition…")
 def cached_petition_question(matter_id: str, document_id: str, version_id: str, sha256: str) -> dict:
     derived = derive_petition_question(get_registry(), matter_id, document_id)
-    return {"question": derived.question, "triggers": [t.__dict__ for t in derived.triggers],
-            "client_position": derived.client_position}
+    return {
+        "question": derived.question,
+        "triggers": [t.__dict__ for t in derived.triggers],
+        "client_position": derived.client_position,
+    }
 
 
 def petition_versions(matter_id: str) -> list:
     registry = get_registry()
     return [
-        v for v in visible_versions(registry, matter_id)
-        if v.owner == matter_id and v.document_id.endswith("-petition")
+        v
+        for v in visible_versions(registry, matter_id)
+        if v.owner == matter_id
+        and v.document_id.endswith("-petition")
         and registry.active_version(v.document_id) == v.version_id
     ]
 
@@ -73,8 +78,10 @@ def petition_question(matter_id: str) -> str | None:
     st.markdown(f"**Derived question** (from {version['document_id']} {version['version_id']}): {derived['question']}")
     with st.expander("Trigger sentences in the petition"):
         for t in derived["triggers"]:
-            st.markdown(f"- p{t['page']} · {t['offset_start']}–{t['offset_end']} · cues {t['cues']}: "
-                        f"{' '.join(t['text'].split())}")
+            st.markdown(
+                f"- p{t['page']} · {t['offset_start']}–{t['offset_end']} · cues {t['cues']}: "
+                f"{' '.join(t['text'].split())}"
+            )
     return derived["question"]
 
 
@@ -108,15 +115,21 @@ def run_search(matter_id: str, question: str, method: str, filters: dict, dedupe
     else:
         results = search(method, question, filters, k=K, dedupe=dedupe)
     st.session_state[STATE] = {
-        "matter_id": matter_id, "question": question, "method": method, "paths": paths,
-        "results": results, "answer": answer_question(question, results, client_position(matter_id)),
+        "matter_id": matter_id,
+        "question": question,
+        "method": method,
+        "paths": paths,
+        "results": results,
+        "answer": answer_question(question, results, client_position(matter_id)),
     }
 
 
 def citation_caption(label: str, s: dict) -> str:
     quoted = f" · **{QUOTED_NOTE}**" if s["quoted"] else ""
-    return (f"{label} {s['title']} · {s['document_id']} · {s['passage_id']} · "
-            f"offsets {s['offset_start']}–{s['offset_end']} · score {s['score']}{quoted}")
+    return (
+        f"{label} {s['title']} · {s['document_id']} · {s['passage_id']} · "
+        f"offsets {s['offset_start']}–{s['offset_end']} · score {s['score']}{quoted}"
+    )
 
 
 def render_answer(answer: dict) -> None:
@@ -130,8 +143,10 @@ def direction_label(s: dict) -> str:
     if not s["direction"]:
         return "no client position to compare with"
     nli = s["nli"]
-    return (f"**{s['direction']}** (model judgment: entailment {nli['entailment']:.2f}, "
-            f"contradiction {nli['contradiction']:.2f})")
+    return (
+        f"**{s['direction']}** (model judgment: entailment {nli['entailment']:.2f}, "
+        f"contradiction {nli['contradiction']:.2f})"
+    )
 
 
 def render_limiting(limiting: list[dict], position: str | None) -> None:
@@ -139,8 +154,10 @@ def render_limiting(limiting: list[dict], position: str | None) -> None:
     if not limiting:
         st.caption("No retrieved sentence with a limiting cue passed the relevance threshold.")
         return
-    st.caption("Sentences with cue phrases such as no dues, full and final, accord and satisfaction, discharge, "
-               "bar, not entitled or cannot.")
+    st.caption(
+        "Sentences with cue phrases such as no dues, full and final, accord and satisfaction, discharge, "
+        "bar, not entitled or cannot."
+    )
     if position:
         st.caption(f"Client position: “{position}”. {DIRECTION_NOTE}")
     for s in limiting:
@@ -155,8 +172,10 @@ def render_filter_examples() -> None:
         passage = by_id[passage_id]
         with st.expander(f"{heading}: {passage['title']} · {passage_id}"):
             st.markdown(f"*{note}*")
-            st.caption(f"offsets {passage['offset_start']}–{passage['offset_end']} · {passage['court']} · "
-                       f"{passage['decision_date']}")
+            st.caption(
+                f"offsets {passage['offset_start']}–{passage['offset_end']} · {passage['court']} · "
+                f"{passage['decision_date']}"
+            )
             st.text(passage["text"])
 
 
@@ -164,10 +183,15 @@ def render_results(results: list[dict]) -> None:
     if not results:
         st.info("No passages match these filters.")
     for r in results:
-        label = f"{r['rank']}. {r['title']} · {r['court'] or 'statute'} · {r['decision_date'] or 'no date'} · score {r['score']:.4f}"
+        label = (
+            f"{r['rank']}. {r['title']} · {r['court'] or 'statute'} · {r['decision_date'] or 'no date'} · "
+            f"score {r['score']:.4f}"
+        )
         with st.expander(label):
-            st.caption(f"{r['passage_id']} · offsets {r['offset_start']}–{r['offset_end']}"
-                       + (f" · PDF page {r['pdf_page']}" if r["pdf_page"] else ""))
+            st.caption(
+                f"{r['passage_id']} · offsets {r['offset_start']}–{r['offset_end']}"
+                + (f" · PDF page {r['pdf_page']}" if r["pdf_page"] else "")
+            )
             st.text(r["text"])
 
 

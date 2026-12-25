@@ -27,7 +27,8 @@ def role(version: DocumentVersion) -> str | None:
 
 def active_party_documents(registry: Registry, matter_id: str) -> list[DocumentVersion]:
     versions = [
-        v for v in visible_versions(registry, matter_id)
+        v
+        for v in visible_versions(registry, matter_id)
         if v.owner == matter_id and registry.active_version(v.document_id) == v.version_id and role(v)
     ]
     return sorted(versions, key=lambda v: list(ROLES.values()).index(role(v)))
@@ -59,7 +60,9 @@ def payment_amount_and_date(text: str, sentences: list[tuple[int, int]]) -> tupl
     for start, end in sentences:
         amounts = spans_inside(text, "AMOUNT", start, end)
         if PAYMENT_EVENT.search(text[start:end]) and amounts:
-            dates = [d for d in spans_inside(text, "DATE", start, end) if not NON_PAYMENT_DATE.search(text[start:d[0]])]
+            dates = [
+                d for d in spans_inside(text, "DATE", start, end) if not NON_PAYMENT_DATE.search(text[start : d[0]])
+            ]
             return amounts[0], (dates[0] if dates else None)
     return None, None
 
@@ -74,7 +77,9 @@ def compare_document(version: DocumentVersion) -> dict:
         "document_id": version.document_id,
         "version_id": version.version_id,
         "speaker": speaker,
-        "payment_sentences": [{"text": text[s:e], "page": PAGE, "offset_start": s, "offset_end": e} for s, e in sentences],
+        "payment_sentences": [
+            {"text": text[s:e], "page": PAGE, "offset_start": s, "offset_end": e} for s, e in sentences
+        ],
         "status": field_value(status, version, status_span, speaker),
         "amount": field_value(text[slice(*amount)] if amount else MISSING, version, amount, speaker),
         "payment_date": field_value(text[slice(*date)] if date else MISSING, version, date, speaker),

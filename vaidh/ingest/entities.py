@@ -13,9 +13,7 @@ NUMBER = r"\d+(?:,\d{2,3})*(?:\.\d+)?"
 SECTION_NUMBER = r"\d+[A-Z]?(?:\(\w+\))*"
 
 RULE_PATTERNS: dict[str, re.Pattern] = {
-    "AMOUNT": re.compile(
-        rf"\b(?:INR|Rs\.?)\s*{NUMBER}|₹\s*{NUMBER}|(?<![\d,]){NUMBER}\s*रुपये"
-    ),
+    "AMOUNT": re.compile(rf"\b(?:INR|Rs\.?)\s*{NUMBER}|₹\s*{NUMBER}|(?<![\d,]){NUMBER}\s*रुपये"),
     "DATE": re.compile(
         rf"\b\d{{1,2}}\s+(?:{MONTHS})\s+\d{{4}}\b"
         rf"|\b(?:{MONTHS})\s+\d{{1,2}},\s*\d{{4}}\b"
@@ -97,5 +95,5 @@ def extract_entities(page_text: str, document_id: str, version_id: str, page: in
         for label, start, end, source in sorted(spans, key=lambda s: s[1])
     ]
     for entity in entities:
-        assert page_text[entity.offset_start:entity.offset_end] == entity.text, entity
+        assert page_text[entity.offset_start : entity.offset_end] == entity.text, entity
     return entities

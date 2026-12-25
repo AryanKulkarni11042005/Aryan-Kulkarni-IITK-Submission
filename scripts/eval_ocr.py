@@ -20,10 +20,7 @@ def load_rows() -> list[dict]:
 
 def missing_critical(prediction: str, reference: str, language: str) -> list[str]:
     prediction, reference = normalise(prediction), normalise(reference)
-    return [
-        s for s in CRITICAL_STRINGS[language]
-        if s in reference and s not in prediction
-    ]
+    return [s for s in CRITICAL_STRINGS[language] if s in reference and s not in prediction]
 
 
 def evaluate_row(row: dict) -> dict:

@@ -2,17 +2,12 @@ from dataclasses import dataclass
 
 import pytesseract
 
-from vaidh.ingest.pdf_text import extract_text, ocr_reason
 from vaidh.ingest.ocr import ocr_page
-
-
-
-
+from vaidh.ingest.pdf_text import extract_text, ocr_reason
 
 TESSERACT_LANGS = {"en": "eng", "hi": "hin+eng"}
 
 
-### Method can be native (pymupdf), ocr, or failed (neither produced text)
 @dataclass
 class PageText:
     path: str
@@ -45,17 +40,3 @@ def read_page(path: str, page_number: int, lang: str) -> PageText:
     if not text.strip():
         return PageText(path, page_number, "", "failed", f"{reason}; OCR also returned no text")
     return PageText(path, page_number, text, "ocr", reason)
-
-
-if __name__ == "__main__":
-    samples = [
-        ("data/raw_pdfs/statute-contract_source_en.pdf", 31, "en"),
-        ("data/raw_pdfs/statute_contract_source_hi.pdf", 2, "hi"),
-        ("data/raw_pdfs/controlled_ocr_en_scan.pdf", 1, "en"),
-        ("data/raw_pdfs/controlled_ocr_hi_scan.pdf", 1, "hi"),
-        ("data/matters/matter-a/petition.pdf", 1, "en"),
-    ]
-    for path, page_number, lang in samples:
-        page = read_page(path, page_number, lang)
-        print(f"{path} p{page_number}: {page.method} ({page.reason})")
-        print(page.text[:80].replace("\n", " "))

@@ -53,8 +53,13 @@ def is_visible(evidence: dict, matter_id: str, registry: Registry) -> bool:
 
 
 def load_private_text(evidence: dict, matter_id: str, registry: Registry) -> tuple[str, str]:
-    citation = Citation(evidence["document_id"], evidence["version_id"], evidence["page"],
-                        evidence["offset_start"], evidence["offset_end"])
+    citation = Citation(
+        evidence["document_id"],
+        evidence["version_id"],
+        evidence["page"],
+        evidence["offset_start"],
+        evidence["offset_end"],
+    )
     text = registry.resolve(citation, matter_id)["text"]
     version = registry.get(evidence["document_id"], evidence["version_id"])
     return text, role(version) or "party"
@@ -64,7 +69,7 @@ def load_corpus_text(evidence: dict) -> tuple[str, str]:
     record = corpus_documents()[evidence["document_id"]]
     if hashlib.sha256(record["text"].encode("utf-8")).hexdigest() != record["text_sha256"]:
         raise ValueError(f"text_sha256 mismatch for {record['document_id']}")
-    return record["text"][evidence["offset_start"]:evidence["offset_end"]], JUDGMENT
+    return record["text"][evidence["offset_start"] : evidence["offset_end"]], JUDGMENT
 
 
 def load_evidence(evidence: dict, matter_id: str, registry: Registry) -> tuple[str, str]:
@@ -96,11 +101,15 @@ def dates(text: str) -> set[date]:
 
 
 def value_conflict(claim: str, evidence_text: str) -> str | None:
-    for name, extract, show in (("amount", amounts, lambda v: f"INR {v:,.0f}"), ("date", dates, lambda v: v.strftime("%d %B %Y"))):
+    for name, extract, show in (
+        ("amount", amounts, lambda v: f"INR {v:,.0f}"),
+        ("date", dates, lambda v: v.strftime("%d %B %Y")),
+    ):
         claimed, stated = extract(claim), extract(evidence_text)
         missing = claimed - stated
         if missing and stated:
-            return f"claim {name} {', '.join(map(show, sorted(missing)))} conflicts with evidence {name} {', '.join(map(show, sorted(stated)))}"
+            claimed, found = ", ".join(map(show, sorted(missing))), ", ".join(map(show, sorted(stated)))
+            return f"claim {name} {claimed} conflicts with evidence {name} {found}"
         if missing:
             return f"claim {name} {', '.join(map(show, sorted(missing)))} does not appear in the evidence"
     return None
@@ -140,11 +149,22 @@ def strip_frame(text: str) -> str:
 def nli_decision(claim: str, evidence_text: str) -> dict:
     scores = nli_scores([(strip_frame(evidence_text), strip_frame(claim))])[0]
     if scores["entailment"] >= THRESHOLD:
-        return result(SUPPORTED, f"evidence entails the claim (entailment {scores['entailment']:.2f})", "nli", nli=scores)
+        return result(
+            SUPPORTED, f"evidence entails the claim (entailment {scores['entailment']:.2f})", "nli", nli=scores
+        )
     if scores["contradiction"] >= THRESHOLD:
-        return result(UNSUPPORTED, f"evidence contradicts the claim (contradiction {scores['contradiction']:.2f})", "nli", nli=scores)
-    return result(NEEDS_REVIEW, f"NLI is not confident (entailment {scores['entailment']:.2f}, "
-                                f"contradiction {scores['contradiction']:.2f})", "nli", nli=scores)
+        return result(
+            UNSUPPORTED,
+            f"evidence contradicts the claim (contradiction {scores['contradiction']:.2f})",
+            "nli",
+            nli=scores,
+        )
+    return result(
+        NEEDS_REVIEW,
+        f"NLI is not confident (entailment {scores['entailment']:.2f}, contradiction {scores['contradiction']:.2f})",
+        "nli",
+        nli=scores,
+    )
 
 
 def check_claim(claim_text: str, cited_evidence: dict, matter_id: str, registry: Registry | None = None) -> dict:

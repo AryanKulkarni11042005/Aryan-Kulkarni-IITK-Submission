@@ -3,13 +3,13 @@ import json
 import numpy as np
 from sentence_transformers import SentenceTransformer
 
+from vaidh.core.device import best_device
 from vaidh.search.passages import ARTIFACTS
 from vaidh.search.sparse import top_k
 
 MODEL_NAME = "BAAI/bge-small-en-v1.5"
 QUERY_PREFIX = "Represent this sentence for searching relevant passages: "
 BATCH_SIZE = 32
-DEVICE = "cpu"
 EMBEDDINGS = ARTIFACTS / "dense_embeddings.npy"
 EMBEDDING_IDS = ARTIFACTS / "dense_ids.json"
 
@@ -19,7 +19,7 @@ _model: SentenceTransformer | None = None
 def get_model() -> SentenceTransformer:
     global _model
     if _model is None:
-        _model = SentenceTransformer(MODEL_NAME, device=DEVICE)
+        _model = SentenceTransformer(MODEL_NAME, device=best_device())
     return _model
 
 

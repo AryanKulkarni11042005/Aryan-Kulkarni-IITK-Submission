@@ -11,31 +11,130 @@ reranker, review (comparison, claims, meeting roles and minutes) and reliability
 
 ## Requirements
 
-- macOS or Linux, Python 3.11, [uv](https://docs.astral.sh/uv/)
-- Tesseract with the `eng` and `hin` language packs. On macOS: `brew install tesseract tesseract-lang`.
-  uv installs only the Python wrapper (pytesseract), not Tesseract itself.
-  If Tesseract is not on your `PATH`, set `TESSERACT_CMD` to the full path of the `tesseract` binary.
-- No GPU is needed. Everything was built and measured on an 8 GB arm64 Mac with 8 cores. Search,
-  answers, NLI and the rerankers run on CPU; only meeting-role training uses MPS when it is available.
-- About 600 MB of disk for `artifacts/` and about 1 GB for downloaded models (Hugging Face cache).
+- macOS, Linux or Windows; Python 3.11; [uv](https://docs.astral.sh/uv/). Everything was built and measured on
+  macOS. The Windows support (paths, file encodings, Tesseract lookup, the zip script) is written in but has not
+  been run on a Windows machine.
+- Tesseract with the `eng` and `hin` language data. uv installs only the Python wrapper (pytesseract), not
+  Tesseract itself. Vaidh looks for it in this order: the `TESSERACT_CMD` environment variable, `tesseract` on the
+  `PATH`, then `C:\Program Files\Tesseract-OCR\tesseract.exe` on Windows.
+- No GPU is needed. `vaidh/core/device.py` picks CUDA, then MPS, then CPU. The recorded results were made on an
+  8 GB arm64 Mac with 8 cores: search, answers, NLI and the rerankers on CPU, meeting-role training on MPS.
+  On MPS or CUDA the reranker scores differ in the 4th decimal; set `VAIDH_DEVICE=cpu` to reproduce the recorded
+  files exactly (`scripts/run_all_checks.py` does this by default).
+- Disk: about 1.5 GB for the Python environment, about 600 MB for `artifacts/`, and about 1 GB for the four
+  Hugging Face models, which download on first use.
 
 ## Setup
 
+**1. Install uv and Tesseract.**
+
+macOS:
+
 ```
+curl -LsSf https://astral.sh/uv/install.sh | sh
+brew install tesseract tesseract-lang
+```
+
+Linux (Debian or Ubuntu):
+
+```
+curl -LsSf https://astral.sh/uv/install.sh | sh
+sudo apt install tesseract-ocr tesseract-ocr-eng tesseract-ocr-hin
+```
+
+Windows (PowerShell):
+
+```
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+winget install UB-Mannheim.TesseractOCR
+```
+
+On Windows, choose Hindi under "Additional language data" in the Tesseract installer. If you skipped it, download
+`hin.traineddata` from https://github.com/tesseract-ocr/tessdata into `C:\Program Files\Tesseract-OCR\tessdata\`.
+Open a new terminal after installing so `uv` is on the `PATH`.
+
+**2. Install Python 3.11, the dependencies and the spaCy model** (the same on every system; a few minutes, about
+1.5 GB to download):
+
+```
+uv python install 3.11
 uv sync
 uv pip install https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
 ```
 
-The second command installs the spaCy English model (`en_core_web_sm` 3.8.0, for spaCy 3.8). It is not in
-`uv.lock`, so run it again after any later `uv sync`, which removes packages that are not in the lockfile.
+The spaCy English model (`en_core_web_sm` 3.8.0, for spaCy 3.8) is not in `uv.lock`, so install it again after any
+later `uv sync`, which removes packages that are not in the lockfile.
 
-Put the student pack's `data/` folder at the repository root, unchanged. Nothing in the code writes to `data/`.
-The first run downloads `BAAI/bge-small-en-v1.5`, `cross-encoder/nli-deberta-v3-small`,
-`cross-encoder/ms-marco-MiniLM-L-6-v2` and `distilroberta-base` from Hugging Face.
+**3. Put the student pack's `data/` folder at the repository root**, unchanged. Nothing in the code writes to `data/`.
+
+**4. Check the installation** (about 15 s; the first run also downloads the models):
+
+```
+uv run python -m scripts.smoke_test
+```
+
+It prints PASS or FAIL for: Python version, imports, Tesseract with `eng` and `hin`, the spaCy model, the required
+artifacts, one `read_page` on a scanned page, one hybrid search, one claim check and the client-scope check.
+Every FAIL line has a hint. If the artifacts are missing, run steps 1, 5 and 16 of the table below.
+
+**5. Run the app:**
+
+```
+uv run streamlit run app.py
+```
+
+## Using the app
+
+Pick the client in the sidebar. Every tab reads only that client's files plus the shared library. The sidebar also
+lists the active version of each visible document.
+
+- **1 · Documents.** Under "Page extraction", choose a page: the page image is on the left and the extracted text on
+  the right, with a banner saying whether it was read from the PDF text or with OCR, and why. Under "Extracted
+  details", choose a page and click an amount, date, law reference, reference ID or name to see it highlighted in its
+  sentence with the page and offsets. Below are the OCR evaluation table; the document registry, where you upload a
+  PDF ("Register upload", optionally as a corrected copy) and run the Hindi duplicate check; "Versions and old
+  citations", where Client A chooses the active reply version, creates a citation to the v1 payment sentence and
+  opens it; and the legal corpus, with coverage numbers and every passage.
+- **2 · Search.** Type a question, or choose "Derive from the client's petition". Choose the method (sparse, dense
+  or hybrid), whether to show one passage per judgment, whether to follow graph links, and the filters (court,
+  decided on or before, document type), then click "Search". You get the answer with numbered citations, the
+  limiting evidence with its supports / against / unclear labels, the graph paths used (if the graph is on) and the
+  retrieved passages. Below are the filter examples and the graph evaluation table.
+- **3 · Reranker.** Shows the training pairs, the chosen settings with the validation grid and ablation, the
+  Q01–Q10 table (hybrid against both rerankers), and the stored order for one public question side by side. Under
+  "Live rerank", type a question and click "Rerank" to rerank its top 20 hybrid passages.
+- **4 · Review.** "Documents and comparison" shows the status, amount and payment date stated by each party, each
+  with an "open" button for its source sentence. For Client A, switching the active reply version reruns the
+  comparison and shows how many cached results were invalidated. Below are the C01–C09 claim report, "Check a claim"
+  (type a claim, pick a cited sentence, click "Check claim"), and Client A's meeting roles and minutes. Client B
+  sees "not available for this client" for the meeting.
+- **5 · Reliability.** Ask a question over the client's own files ("Ask"); see the performance table; try the failure
+  demo (upload a corrupt file and click "Read page 1", or "Simulate a missing reranker"); and click "Run the invoice
+  question for both clients" to see the client-switch check as pass/fail counts only. The growth note is at the end.
+
+## Results at a glance
+
+`uv run python -m scripts.run_all_checks` reruns every evaluation (about 2 minutes) and prints these numbers.
+
+| Task | Measure | Result |
+| --- | --- | --- |
+| 1 | OCR CER, English / Hindi scan | 0.00% / 1.30% (Hindi misses `OCR-2026-004`) |
+| 1 | Corpus covered | 244 records, 1,000,000 words, 5,909 passages |
+| 2 | Hybrid Recall@5 / MRR@5, document level | 1.00 / 0.85 |
+| 2 | Hybrid Recall@5 / MRR@5, passage level | 0.60 / 0.38 |
+| 2 | Graph off / on, passage MRR@5 (Q01, Q07, Q09) | 0.20 / 0.20, 0.25 / 0.25, 1.00 / 1.00 |
+| 3 | Passage Recall@5 / MRR@5: hybrid, hard negatives, random negatives | 0.60 / 0.38, 0.70 / 0.49, 0.70 / 0.46 |
+| 4a | Claim checks | 9/9 correct, false acceptance 0 |
+| 4b | Meeting roles, public_eval macro-F1 | 0.0196 initial, 0.8404 fine-tuned |
+| 5 | Client scope check, both directions | pass |
+| 5 | Warm median per question, before / after precomputed vectors | 285.5 ms / 42.6 ms |
+
+Each task section below has the full tables and how they were measured.
 
 ## Build, train and evaluate
 
-Run these in order from the repository root. Times are wall-clock on the machine above.
+Run these in order from the repository root. Times are wall-clock on the machine above. A copy of the submission
+already contains every output, so you only need these to rebuild or check.
 
 | # | Command | Time | Writes |
 | --- | --- | --- | --- |
@@ -59,24 +158,24 @@ Run these in order from the repository root. Times are wall-clock on the machine
 | 18 | `uv run python -m scripts.check_reliability` | 8 s | `reports/reliability.json` |
 | 19 | `uv run python -m scripts.measure_perf` | a few minutes (10 fresh processes) | `reports/perf.json` |
 | 20 | `uv run python -m scripts.check_gold_isolation` | under 1 s | nothing; fails if app code names a reference or gold file |
+| 21 | `uv run python -m scripts.smoke_test` | 15 s | nothing; PASS/FAIL per installation check |
+| 22 | `uv run python -m scripts.run_all_checks` | about 2 min | reruns steps 2–4, 6, 8–11 and 15–18, 20; add `--perf` to include step 19 |
+| 23 | `uv run python -m scripts.make_submission_zip` | about 1 min | `vaidh_submission.zip` (no `.venv`, `.git`, `.github` or bytecode caches) |
 
 Steps 12–13 are needed only to rebuild the training pairs; the verified `reports/pairs_review.csv` is included.
 `scripts/replace_leaked_pairs.py` was a one-off fix that appended R071 and R072; it does nothing on the current CSV.
+On Windows, run `streamlit` and the scripts the same way in PowerShell; the commands are identical.
 
 **Reproduce the models.** The meeting model: step 7 (dev selection) then step 8. Both rerankers and the ablation:
 step 14 runs the grid for both configurations, picks the settings on validation, retrains both and saves them;
-step 15 reruns the Q01–Q10 evaluation. Seeds are fixed (13); the reranker runs on CPU, so its numbers repeat
-exactly. MPS training of the meeting model can differ slightly between runs.
+step 15 reruns the Q01–Q10 evaluation. Seeds are fixed (13). The recorded rerankers were trained on CPU; on a machine
+with MPS or CUDA, run `VAIDH_DEVICE=cpu uv run python -m scripts.train_reranker` (PowerShell:
+`$env:VAIDH_DEVICE="cpu"; uv run python -m scripts.train_reranker`) to repeat them exactly. MPS training of the
+meeting model can differ slightly between runs.
 
-**Rerun all evaluations** without retraining: steps 2–4, 6, 8–11, 15–20.
-
-## Run the app
-
-```
-uv run streamlit run app.py
-```
-
-Pick the client in the sidebar. Every tab reads only that client's files plus the shared library.
+**Rerun all evaluations** without retraining: step 22. Every report, prediction, `artifacts/graph.json` and the
+stored meeting files come out identical; only the timing fields (`latency_ms`, `reports/perf.json`) and log
+timestamps change.
 
 ## Reset the demo
 
@@ -386,11 +485,16 @@ reranker and NLI; it does not help BM25, which is sparse arithmetic over an inve
   remove them; Section 56 is not in the supplied extract. Graph records were chosen with knowledge of the reference
   documents, which would make graph-on scores optimistic if they had changed.
 - The meeting model confuses FACT and DOCUMENT_STATUS, and calls some sentences with dates DEADLINE (S009 and S010
-  are statements about reply dates). The minutes reflect those predictions; they are not corrected by hand.
+  are statements about reply dates). On the Client A meeting 15 of 45 predicted roles are wrong, and the minutes
+  inherit those errors; they are not corrected by hand.
 - Minutes owners and deadlines follow fixed text rules. "I accept that action" (S029) gets no owner, because it does
   not say "I will".
 - Act names are found with a regular expression; unusual names can be cut short or merged with a preceding word.
 - Limiting-evidence direction labels come from a small NLI model and were wrong for two of five Q10 sentences I read.
+- The claim-checking rules were written while the 9 test claims (C01–C09) were visible, so 9/9 shows the rules fit
+  these claims, not how they do on new ones.
+- Answers are extractive: they can quote a letter or a party's submission reproduced inside a judgment. Sentences
+  inside quotation marks are labelled, but a quotation without marks is not detected.
 - Client filtering is enforced by convention: app code must go through `visible_versions` and `access.py`.
   `Registry.all_versions()` still returns every client's documents. A grep test (`check_gold_isolation.py`) checks
   only that app code does not name reference or gold files.
@@ -399,6 +503,7 @@ reranker and NLI; it does not help BM25, which is sparse arithmetic over an inve
 - Registry state and caches are not saved; they reset with the browser session.
 - `cite_sentence` treats every `.` as a sentence end, so abbreviations such as "No." can cut a sentence short.
 - Statute passages are split at page boundaries, so a section that runs across two pages becomes two passages.
+- The Windows support has not been run on a Windows machine.
 
 ## Unfinished work
 
@@ -413,7 +518,25 @@ PyMuPDF (text and page rendering), pytesseract with Tesseract 5 (OCR), Pillow, s
 organisation names), rank-bm25, sentence-transformers with `BAAI/bge-small-en-v1.5` and
 `cross-encoder/nli-deberta-v3-small`, transformers and PyTorch (`distilroberta-base` meeting model,
 `cross-encoder/ms-marco-MiniLM-L-6-v2` rerankers), scikit-learn (F1), NetworkX (graph), psutil (memory),
-Streamlit (UI). Edit distance, chunking, the registry, claim rules and minutes rules are plain Python.
+Streamlit (UI), ruff (lint and format, development only). Edit distance, chunking, the registry, claim rules and
+minutes rules are plain Python.
 
-Code was written with help from Claude and Claude Code. I verified the reranker training pairs myself by reading
-each passage in its document context, and I reviewed the design decisions and checks.
+Code was written with Claude and Claude Code. The design decisions, checking the reranker training pairs (I read each
+passage in its document context) and verifying the results were done by me.
+
+## Repository layout
+
+```
+app.py                 Streamlit entry point; wires the five tabs
+vaidh/core/            client access, document registry, result cache, metrics, device choice
+vaidh/ingest/          PDF text, OCR, entities, chunking
+vaidh/search/          sparse, dense, hybrid, filters, petition question, answers, graph, client-file search
+vaidh/rerank/          training questions and pair rules, reranker
+vaidh/review/          comparison, claim checking, NLI, meeting roles, minutes
+vaidh/ui/              one module per tab plus shared helpers
+scripts/               build, train, evaluate, smoke test, run_all_checks, submission zip
+artifacts/             passages, indexes, sentence vectors, graph, models, per-client meeting files
+reports/ predictions/ logs/   result tables, model outputs, run logs
+docs/                  task list and drafts
+data/                  the supplied student pack (not changed)
+```

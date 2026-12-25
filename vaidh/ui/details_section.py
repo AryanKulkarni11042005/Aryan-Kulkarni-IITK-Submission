@@ -38,9 +38,9 @@ def highlighted_context(text: str, entity: Entity) -> str:
     start = max(0, entity.offset_start - CONTEXT_CHARS)
     end = min(len(text), entity.offset_end + CONTEXT_CHARS)
     parts = [
-        html.escape(text[start:entity.offset_start]),
+        html.escape(text[start : entity.offset_start]),
         f"<mark>{html.escape(entity.text)}</mark>",
-        html.escape(text[entity.offset_end:end]),
+        html.escape(text[entity.offset_end : end]),
     ]
     return "…" + "".join(parts).replace("\n", "<br>") + "…"
 

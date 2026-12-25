@@ -70,10 +70,13 @@ def show_passage(row: dict, documents: dict[str, dict]) -> None:
     start, end = int(row["offset_start"]), int(row["offset_end"])
     # The CSV export can collapse line breaks, so compare with whitespace normalised.
     if " ".join(text[start:end].split()) != " ".join(row["passage_text"].split()):
-        st.warning("The CSV passage differs from the document text at these offsets. The highlighted text below is the document's own.")
+        st.warning(
+            "The CSV passage differs from the document text at these offsets. "
+            "The highlighted text below is the document's own."
+        )
 
-    before = text[max(0, start - CONTEXT_CHARS):start]
-    after = text[end:end + CONTEXT_CHARS]
+    before = text[max(0, start - CONTEXT_CHARS) : start]
+    after = text[end : end + CONTEXT_CHARS]
     st.markdown(f"**{html.escape(document['title'])}**")
     st.markdown(
         "<div style='white-space: pre-wrap; line-height: 1.6'>"
@@ -131,13 +134,17 @@ def main() -> None:
 
     row = rows[st.session_state.index]
     label = int(row["label"])
-    st.caption(f"{row['row_id']} · {row['question_id']} · split: {row['split']} · role: {row['role']} · {row['passage_id']}")
+    st.caption(
+        f"{row['row_id']} · {row['question_id']} · split: {row['split']} · role: {row['role']} · {row['passage_id']}"
+    )
     st.subheader(row["question"])
 
     left, right = st.columns(2)
     left.markdown(f"**Current label:** {'1 = relevant' if label == 1 else '0 = not relevant'}")
     right.markdown(f"**Reviewed:** {row['verified'] or 'not yet'}")
-    reason = st.text_input("Reason (edit it if you change the label)", value=row["reason"], key=f"reason_{row['row_id']}")
+    reason = st.text_input(
+        "Reason (edit it if you change the label)", value=row["reason"], key=f"reason_{row['row_id']}"
+    )
 
     show_passage(row, documents)
     st.divider()

@@ -18,10 +18,16 @@ CORRUPT_PDF = DEMO_DIR / "corrupt.pdf"
 SCAN = "data/raw_pdfs/controlled_ocr_en_scan.pdf"
 
 
+def payment_dates(comparison: dict) -> list[str]:
+    return [d["payment_date"]["value"] for d in comparison["documents"]]
+
+
 def invoice_answers(registry: Registry) -> dict:
     results = {m: client_file_search(registry, m, QUESTION) for m in MATTERS}
-    checks = {"matter-b": scope_check(registry, results["matter-b"], "matter-a"),
-              "matter-a": scope_check(registry, results["matter-a"], "matter-b")}
+    checks = {
+        "matter-b": scope_check(registry, results["matter-b"], "matter-a"),
+        "matter-a": scope_check(registry, results["matter-a"], "matter-b"),
+    }
     assert checks["matter-b"]["passed"], f"matter-b output leaks matter-a content: {checks['matter-b']}"
     assert checks["matter-a"]["passed"], f"matter-a output leaks matter-b content: {checks['matter-a']}"
     for matter_id, result in results.items():
@@ -29,13 +35,17 @@ def invoice_answers(registry: Registry) -> dict:
         print("  payment statements in documents naming the invoice:")
         for s in result["status_statements"]:
             values = ", ".join(v["text"] for v in s["values"])
-            print(f"  [{s['document_id']} {s['version_id']} p{s['page']} {s['offset_start']}-{s['offset_end']}] "
-                  f"{s['text']}  ({values})")
+            print(
+                f"  [{s['document_id']} {s['version_id']} p{s['page']} {s['offset_start']}-{s['offset_end']}] "
+                f"{s['text']}  ({values})"
+            )
         print("  other matching sentences:")
         for s in result["client_sentences"]:
             values = ", ".join(v["text"] for v in s["values"])
-            print(f"  [{s['document_id']} {s['version_id']} p{s['page']} {s['offset_start']}-{s['offset_end']}] "
-                  f"{s['text']}  ({values})")
+            print(
+                f"  [{s['document_id']} {s['version_id']} p{s['page']} {s['offset_start']}-{s['offset_end']}] "
+                f"{s['text']}  ({values})"
+            )
         print(f"  library: {[r['passage_id'] for r in result['library']]}")
         print(f"  scope check: {checks[matter_id]}")
     return {"answers": results, "scope_checks": checks}
@@ -61,12 +71,17 @@ def cache_invalidation(registry: Registry) -> dict:
     entries_before = len(cache)
     removed = switch_active_version(registry, cache, "matter-a-response", "v2")
     after = cached_comparison(cache, registry, "matter-a")
-    date = lambda c: [d["payment_date"]["value"] for d in c["documents"]]
-    outcome = {"entries_before_switch": entries_before, "removed_on_switch": removed, "hits": cache.hits,
-               "misses": cache.misses, "payment_dates_v1": date(before), "payment_dates_v2": date(after)}
+    outcome = {
+        "entries_before_switch": entries_before,
+        "removed_on_switch": removed,
+        "hits": cache.hits,
+        "misses": cache.misses,
+        "payment_dates_v1": payment_dates(before),
+        "payment_dates_v2": payment_dates(after),
+    }
     registry.set_active("matter-a-response", "v1")
     print(f"\ncache: {outcome}")
-    assert removed == entries_before and date(before) != date(after)
+    assert removed == entries_before and payment_dates(before) != payment_dates(after)
     return outcome
 
 
@@ -97,8 +112,12 @@ def failures() -> dict:
 
 def main() -> None:
     registry = Registry.load()
-    report = {"invoice_question": invoice_answers(registry), "meeting_access": meeting_access(),
-              "cache": cache_invalidation(registry), "failures": failures()}
+    report = {
+        "invoice_question": invoice_answers(registry),
+        "meeting_access": meeting_access(),
+        "cache": cache_invalidation(registry),
+        "failures": failures(),
+    }
     REPORT.write_text(json.dumps(report, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"\nsaved {REPORT.relative_to(ROOT)}")
 

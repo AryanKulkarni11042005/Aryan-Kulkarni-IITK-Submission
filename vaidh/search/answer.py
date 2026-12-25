@@ -49,13 +49,13 @@ def is_opening_quote(text: str, i: int) -> bool:
         return True
     if text[i] == "”":
         return False
-    after = text[i + 1:i + 2]
-    before = text[i - 1:i] if i > 0 else " "
+    after = text[i + 1 : i + 2]
+    before = text[i - 1 : i] if i > 0 else " "
     return bool(after) and not after.isspace() and (before.isspace() or before in "(:[—-")
 
 
 def nearest_quote(text: str, positions: range) -> int | None:
-    return next((i for i in positions if text[i] in "\"“”"), None)
+    return next((i for i in positions if text[i] in '"“”'), None)
 
 
 def inside_quotation(text: str, start: int, end: int) -> bool:
@@ -84,17 +84,19 @@ def passage_sentences(result: dict) -> list[dict]:
         piece = text[start:end].strip()
         if len(piece.split()) >= MIN_SENTENCE_WORDS:
             local = text.index(piece, start)
-            sentences.append({
-                "text": piece,
-                "passage_id": result["passage_id"],
-                "document_id": result["document_id"],
-                "title": result["title"],
-                "offset_start": base + local,
-                "offset_end": base + local + len(piece),
-                "quoted": is_quoted(text, local, piece),
-                "limiting_cues": limiting_cues(piece),
-                "passage_sha256": text_sha,
-            })
+            sentences.append(
+                {
+                    "text": piece,
+                    "passage_id": result["passage_id"],
+                    "document_id": result["document_id"],
+                    "title": result["title"],
+                    "offset_start": base + local,
+                    "offset_end": base + local + len(piece),
+                    "quoted": is_quoted(text, local, piece),
+                    "limiting_cues": limiting_cues(piece),
+                    "passage_sha256": text_sha,
+                }
+            )
         start = match.end() if match else len(text)
     return sentences
 
@@ -178,6 +180,13 @@ def answer_question(question: str, results: list[dict], client_position: str | N
     note = (
         "Quoted source sentences, not legal advice or a finding about this matter."
         if status == "answered"
-        else f"Only {len(supporting)} source sentence(s) passed the relevance threshold {MIN_SCORE}; evidence is limited."
+        else f"Only {len(supporting)} source sentence(s) passed the relevance threshold {MIN_SCORE}; "
+        "evidence is limited."
     )
-    return {"status": status, "text": answer_text(supporting), "sentences": supporting, "limiting": limiting, "note": note}
+    return {
+        "status": status,
+        "text": answer_text(supporting),
+        "sentences": supporting,
+        "limiting": limiting,
+        "note": note,
+    }

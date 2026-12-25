@@ -10,8 +10,17 @@ POOL = 100
 DEDUPE_FETCH_FACTOR = 4
 METHODS = ("sparse", "dense", "hybrid")
 DISPLAY_FIELDS = (
-    "title", "court", "decision_date", "document_type", "text_sha256",
-    "offset_start", "offset_end", "text", "word_count", "pdf_page", "original_pdf",
+    "title",
+    "court",
+    "decision_date",
+    "document_type",
+    "text_sha256",
+    "offset_start",
+    "offset_end",
+    "text",
+    "word_count",
+    "pdf_page",
+    "original_pdf",
 )
 
 _indexes: dict[str, SparseIndex | DenseIndex] = {}

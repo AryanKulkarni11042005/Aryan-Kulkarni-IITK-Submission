@@ -18,7 +18,7 @@ def word_count(text: str) -> int:
 
 
 def span_words(text: str, span: Span) -> int:
-    return word_count(text[span[0]:span[1]])
+    return word_count(text[span[0] : span[1]])
 
 
 def strip_span(text: str, start: int, end: int) -> Span | None:
@@ -40,10 +40,7 @@ def split_spans(text: str, start: int, end: int, separator: re.Pattern) -> list[
 
 def cut_words(text: str, start: int, end: int) -> list[Span]:
     words = [match.span() for match in WORD.finditer(text, start, end)]
-    return [
-        (words[i][0], words[min(i + TARGET_WORDS, len(words)) - 1][1])
-        for i in range(0, len(words), TARGET_WORDS)
-    ]
+    return [(words[i][0], words[min(i + TARGET_WORDS, len(words)) - 1][1]) for i in range(0, len(words), TARGET_WORDS)]
 
 
 def split_long(text: str, span: Span) -> list[Span]:
@@ -149,7 +146,4 @@ def build_passages(document: dict) -> list[dict]:
     for start, end, page in page_regions(document):
         packed = pack_units(text, paragraph_units(text, start, end))
         spans_with_pages.extend((span, page) for span in merge_tiny(text, packed))
-    return [
-        passage_record(document, index, span, page)
-        for index, (span, page) in enumerate(spans_with_pages)
-    ]
+    return [passage_record(document, index, span, page) for index, (span, page) in enumerate(spans_with_pages)]

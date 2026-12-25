@@ -32,14 +32,28 @@ def store(entry: dict, meeting: dict, model, tokenizer, labels: list[str]) -> No
     predictions = predict_with_confidence(model, rows, tokenizer.pad_token_id)
     write_matter_artifact(owner, "meeting_transcript.txt", (ROOT / entry["path"]).read_text(encoding="utf-8"))
     write_matter_artifact(owner, "meeting_spans.jsonl", "".join(json.dumps(s) + "\n" for s in spans))
-    write_matter_artifact(owner, "meeting_predictions.jsonl", "".join(
-        json.dumps({"span_id": s["span_id"], "predicted": labels[p], "confidence": round(c, 4)}) + "\n"
-        for s, (p, c) in zip(spans, predictions)
-    ))
-    write_matter_artifact(owner, "meeting_info.json", json.dumps({
-        "meeting_id": meeting["meeting_id"], "meeting_date": entry["meeting_date"], "owner": owner,
-        "transcript_sha256": entry["sha256"], "model": str(MODEL_DIR.relative_to(ROOT)),
-    }, indent=2))
+    write_matter_artifact(
+        owner,
+        "meeting_predictions.jsonl",
+        "".join(
+            json.dumps({"span_id": s["span_id"], "predicted": labels[p], "confidence": round(c, 4)}) + "\n"
+            for s, (p, c) in zip(spans, predictions)
+        ),
+    )
+    write_matter_artifact(
+        owner,
+        "meeting_info.json",
+        json.dumps(
+            {
+                "meeting_id": meeting["meeting_id"],
+                "meeting_date": entry["meeting_date"],
+                "owner": owner,
+                "transcript_sha256": entry["sha256"],
+                "model": str(MODEL_DIR.relative_to(ROOT)),
+            },
+            indent=2,
+        ),
+    )
     print(f"stored {meeting['meeting_id']} for {owner}: {len(spans)} spans")
 
 

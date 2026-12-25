@@ -113,12 +113,14 @@ def split_analysis(query: dict, references: list[dict], passage_level: dict) -> 
             if len(overlaps) < 2:
                 continue
             ranks = full_ranks(method, query, [pid for pid, _ in overlaps])
-            entries.append({
-                "query_id": query["query_id"],
-                "method": method,
-                "reference_index": index,
-                "passages": [{"passage_id": pid, "coverage": cov, "rank": ranks[pid]} for pid, cov in overlaps],
-            })
+            entries.append(
+                {
+                    "query_id": query["query_id"],
+                    "method": method,
+                    "reference_index": index,
+                    "passages": [{"passage_id": pid, "coverage": cov, "rank": ranks[pid]} for pid, cov in overlaps],
+                }
+            )
     return entries
 
 
@@ -145,10 +147,14 @@ def misleading_candidates(query: dict, references: list[dict]) -> list[dict]:
         if any(is_hit(result, reference) for reference in references):
             continue
         shared = sorted(words & set(tokenize(result["text"])))
-        candidates.append({
-            "passage_id": result["passage_id"], "hybrid_rank": result["rank"],
-            "shared_words": shared, "text": " ".join(result["text"].split())[:300],
-        })
+        candidates.append(
+            {
+                "passage_id": result["passage_id"],
+                "hybrid_rank": result["rank"],
+                "shared_words": shared,
+                "text": " ".join(result["text"].split())[:300],
+            }
+        )
     return sorted(candidates, key=lambda c: (-len(c["shared_words"]), c["hybrid_rank"]))[:MISLEADING_SHOWN]
 
 
@@ -165,7 +171,9 @@ def print_query(query: dict, document_level: dict, splits: list[dict]) -> None:
     for method, outcome in document_level.items():
         print(f"  {method:<7} top5 documents: {outcome['top5_document_ids']}")
     for entry in splits:
-        cells = ", ".join(f"{p['passage_id'].split('::')[1]} cov {p['coverage']:.2f} rank {p['rank']}" for p in entry["passages"])
+        cells = ", ".join(
+            f"{p['passage_id'].split('::')[1]} cov {p['coverage']:.2f} rank {p['rank']}" for p in entry["passages"]
+        )
         print(f"  passage-level miss ({entry['method']}), reference split across passages: {cells}")
 
 
@@ -180,12 +188,13 @@ def print_table(title: str, per_query: dict[str, dict], means: dict) -> None:
     print(f"\n{title}")
     print("query".ljust(8) + "".join(f"{m + ' R@5':>13}{m + ' MRR@5':>14}" for m in METHODS))
     for query_id, methods in per_query.items():
-        print(query_id.ljust(8) + "".join(
-            f"{methods[m]['recall_at_5']:>13.2f}{methods[m]['mrr_at_5']:>14.2f}" for m in METHODS
-        ))
-    print("average".ljust(8) + "".join(
-        f"{means[m]['recall_at_5']:>13.2f}{means[m]['mrr_at_5']:>14.2f}" for m in METHODS
-    ))
+        print(
+            query_id.ljust(8)
+            + "".join(f"{methods[m]['recall_at_5']:>13.2f}{methods[m]['mrr_at_5']:>14.2f}" for m in METHODS)
+        )
+    print(
+        "average".ljust(8) + "".join(f"{means[m]['recall_at_5']:>13.2f}{means[m]['mrr_at_5']:>14.2f}" for m in METHODS)
+    )
 
 
 def main() -> None:
@@ -198,9 +207,13 @@ def main() -> None:
         refs = references[query_id]
         if query["input_type"] == "petition":
             query, derived = petition_query(query, registry)
-            petition = {"query_id": query_id, "question": derived.question,
-                        "document_id": derived.document_id, "version_id": derived.version_id,
-                        "triggers": [t.__dict__ for t in derived.triggers]}
+            petition = {
+                "query_id": query_id,
+                "question": derived.question,
+                "document_id": derived.document_id,
+                "version_id": derived.version_id,
+                "triggers": [t.__dict__ for t in derived.triggers],
+            }
             misleading = misleading_candidates(query, refs)
         document_level[query_id] = {m: document_view(m, query, refs) for m in METHODS}
         passage_level[query_id] = {m: passage_view(m, query, refs) for m in METHODS}
@@ -215,19 +228,26 @@ def main() -> None:
     print_table(f"Passage level: no dedupe, overlap >= {MIN_OVERLAP} of reference span", passage_level, passage_means)
 
     REPORT.parent.mkdir(exist_ok=True)
-    REPORT.write_text(json.dumps({
-        "k": K,
-        "petition_question": petition,
-        "misleading_match_candidates": misleading,
-        "document_level": {"rule": DOCUMENT_RULE, "queries": document_level, "averages": document_means},
-        "passage_level": {
-            "rule": PASSAGE_RULE,
-            "min_overlap": MIN_OVERLAP,
-            "queries": passage_level,
-            "averages": passage_means,
-            "split_reference_misses": splits,
-        },
-    }, ensure_ascii=False, indent=2), encoding="utf-8")
+    REPORT.write_text(
+        json.dumps(
+            {
+                "k": K,
+                "petition_question": petition,
+                "misleading_match_candidates": misleading,
+                "document_level": {"rule": DOCUMENT_RULE, "queries": document_level, "averages": document_means},
+                "passage_level": {
+                    "rule": PASSAGE_RULE,
+                    "min_overlap": MIN_OVERLAP,
+                    "queries": passage_level,
+                    "averages": passage_means,
+                    "split_reference_misses": splits,
+                },
+            },
+            ensure_ascii=False,
+            indent=2,
+        ),
+        encoding="utf-8",
+    )
     print(f"\nSaved {REPORT.relative_to(ROOT)}")
 
 

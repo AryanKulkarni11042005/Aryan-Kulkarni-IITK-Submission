@@ -1,0 +1,12 @@
+* text=auto eol=lf
+# Left byte for byte as they are: the csv module writes CRLF rows, logs hold progress-bar carriage returns,
+# and data/ is the supplied pack.
+*.csv -text
+*.log -text
+data/** -text
+*.pdf binary
+*.png binary
+*.npy binary
+*.pkl binary
+*.safetensors binary
+*.zip binary
