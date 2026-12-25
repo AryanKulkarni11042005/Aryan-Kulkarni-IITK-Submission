@@ -1,0 +1,22 @@
+[
+  {
+    "document_id": "controlled-ocr-en",
+    "method": "ocr",
+    "reason": "native text empty or too short, likely an image-only page",
+    "reference_length": 318,
+    "edit_count": 0,
+    "cer": 0.0,
+    "missing_critical": []
+  },
+  {
+    "document_id": "controlled-ocr-hi",
+    "method": "ocr",
+    "reason": "native text empty or too short, likely an image-only page",
+    "reference_length": 307,
+    "edit_count": 4,
+    "cer": 0.013029315960912053,
+    "missing_critical": [
+      "OCR-2026-004"
+    ]
+  }
+]

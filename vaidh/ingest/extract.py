@@ -1,11 +1,8 @@
 from dataclasses import dataclass
-from vaidh.ingest.pdf_text import (
-    HINDI_BAD_START_THRESHOLD,
-    MIN_TEXT_CHARS,
-    extract_text,
-    hindi_bad_start_fraction,
-    looks_corrupted,
-)
+
+import pytesseract
+
+from vaidh.ingest.pdf_text import extract_text, ocr_reason
 from vaidh.ingest.ocr import ocr_page
 
 
@@ -23,25 +20,28 @@ class PageText:
     text: str
     method: str
     reason: str
+    failed_step: str | None = None
+    error_type: str | None = None
 
 
-def fallback_reason(text: str, lang: str) -> str:
-    if len(text.strip()) < MIN_TEXT_CHARS:
-        return "native text empty or too short, likely an image-only page"
-    fraction = hindi_bad_start_fraction(text)
-    return (
-        f"native Hindi text has {fraction:.3f} of words starting with a vowel sign "
-        f"(threshold {HINDI_BAD_START_THRESHOLD})"
-    )
+def failed(path: str, page_number: int, step: str, error: Exception) -> PageText:
+    return PageText(path, page_number, "", "failed", f"{step} failed: {error}", step, type(error).__name__)
 
 
 def read_page(path: str, page_number: int, lang: str) -> PageText:
-    native = extract_text(path, page_number)
-    if not looks_corrupted(native, lang):
+    try:
+        native = extract_text(path, page_number)
+    except Exception as error:
+        # PyMuPDF raises several types for corrupt or missing files; all mean the page can't be opened.
+        return failed(path, page_number, "open_pdf", error)
+    reason = ocr_reason(native, lang)
+    if reason is None:
         return PageText(path, page_number, native, "native", "native text passed checks")
 
-    reason = fallback_reason(native, lang)
-    text = ocr_page(path, page_number, lang=TESSERACT_LANGS[lang])
+    try:
+        text = ocr_page(path, page_number, lang=TESSERACT_LANGS[lang])
+    except (pytesseract.TesseractNotFoundError, pytesseract.TesseractError, OSError) as error:
+        return failed(path, page_number, "ocr", error)
     if not text.strip():
         return PageText(path, page_number, "", "failed", f"{reason}; OCR also returned no text")
     return PageText(path, page_number, text, "ocr", reason)

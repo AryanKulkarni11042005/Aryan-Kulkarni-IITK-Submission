@@ -1,0 +1,421 @@
+{
+  "queries": [
+    "Q01",
+    "Q07",
+    "Q09"
+  ],
+  "k": 5,
+  "note": "mentions means the section is cited, not that the court agreed or that the law is unchanged",
+  "graph_size": {
+    "nodes": 94,
+    "edges": 79
+  },
+  "results": {
+    "Q01": {
+      "passage": {
+        "graph_paths_before_filters": [
+          "contract_act:s74 -> statute-contract-extract::0014",
+          "contract_act:s70 -> statute-contract-extract::0000",
+          "contract_act:s73 -> statute-contract-extract::0002"
+        ],
+        "graph_paths_after_filters": [],
+        "off": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.2
+        },
+        "on": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.2
+        },
+        "on_top5_passage_ids": [
+          "sc-26aa2adfaf277f30::0007",
+          "sc-7e4e483983b04ca5::0012",
+          "sc-2438a5933b0f5db1::0080",
+          "sc-2438a5933b0f5db1::0059",
+          "sc-796c056cd27c4167::0023"
+        ]
+      },
+      "document": {
+        "graph_paths_before_filters": [
+          "contract_act:s74 -> statute-contract-extract::0014",
+          "contract_act:s70 -> statute-contract-extract::0000",
+          "contract_act:s73 -> statute-contract-extract::0002"
+        ],
+        "graph_paths_after_filters": [],
+        "off": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.25
+        },
+        "on": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.25
+        },
+        "on_top5_passage_ids": [
+          "sc-26aa2adfaf277f30::0007",
+          "sc-7e4e483983b04ca5::0012",
+          "sc-2438a5933b0f5db1::0080",
+          "sc-2438a5933b0f5db1::0059",
+          "sc-796c056cd27c4167::0023"
+        ]
+      }
+    },
+    "Q07": {
+      "passage": {
+        "graph_paths_before_filters": [],
+        "graph_paths_after_filters": [],
+        "off": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.25
+        },
+        "on": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.25
+        },
+        "on_top5_passage_ids": [
+          "sc-8fcec41b4f558d04::0020",
+          "sc-8fcec41b4f558d04::0017",
+          "sc-8fcec41b4f558d04::0027",
+          "sc-8fcec41b4f558d04::0018",
+          "sc-03d72be4fab2889e::0064"
+        ]
+      },
+      "document": {
+        "graph_paths_before_filters": [],
+        "graph_paths_after_filters": [],
+        "off": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        "on": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        "on_top5_passage_ids": [
+          "sc-8fcec41b4f558d04::0020",
+          "sc-8fcec41b4f558d04::0017",
+          "sc-8fcec41b4f558d04::0027",
+          "sc-8fcec41b4f558d04::0018",
+          "sc-03d72be4fab2889e::0064"
+        ]
+      }
+    },
+    "Q09": {
+      "passage": {
+        "graph_paths_before_filters": [
+          "contract_act:s74 -> statute-contract-extract::0014"
+        ],
+        "graph_paths_after_filters": [
+          "contract_act:s74 -> statute-contract-extract::0014"
+        ],
+        "off": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        "on": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        "on_top5_passage_ids": [
+          "statute-contract-extract::0014",
+          "statute-contract-extract::0002",
+          "statute-contract-extract::0017",
+          "statute-contract-extract::0006",
+          "statute-contract-extract::0009"
+        ]
+      },
+      "document": {
+        "graph_paths_before_filters": [
+          "contract_act:s74 -> statute-contract-extract::0014"
+        ],
+        "graph_paths_after_filters": [
+          "contract_act:s74 -> statute-contract-extract::0014"
+        ],
+        "off": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        "on": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        "on_top5_passage_ids": [
+          "statute-contract-extract::0014",
+          "statute-contract-extract::0002",
+          "statute-contract-extract::0017",
+          "statute-contract-extract::0006",
+          "statute-contract-extract::0009"
+        ]
+      }
+    }
+  },
+  "paths": {
+    "Q01": [],
+    "Q07": [],
+    "Q09": [
+      {
+        "section": "contract_act:s74",
+        "passage_id": "statute-contract-extract::0014",
+        "score": 100,
+        "from_query": true,
+        "via_documents": []
+      }
+    ]
+  },
+  "example_path": {
+    "section": "contract_act:s74",
+    "passage_id": "statute-contract-extract::0014",
+    "score": 3,
+    "from_query": false,
+    "via_documents": [
+      "sc-26aa2adfaf277f30",
+      "sc-2438a5933b0f5db1",
+      "sc-7e4e483983b04ca5"
+    ],
+    "heading": "74. Compensation for breach of contract where penalty stipulated for.—",
+    "heading_offsets": [
+      11960,
+      12030
+    ],
+    "mentions": [
+      {
+        "document_id": "sc-26aa2adfaf277f30",
+        "supports": [
+          {
+            "passage_id": "sc-26aa2adfaf277f30::0003",
+            "offset_start": 2933,
+            "offset_end": 3149,
+            "sentence": "In the view of the High Court, to forfeiture of a sum deposited by way of security for due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application."
+          },
+          {
+            "passage_id": "sc-26aa2adfaf277f30::0003",
+            "offset_start": 3219,
+            "offset_end": 3939,
+            "sentence": "Balkishan Dass did not purport to overrule the previous \"trend of authorities\" to the effect that earnest money deposited by way of security for the due performance of a contract does not constitute penalty contemplated under Section 74 of the Indian Contract Act, that even if it be held that the security deposited in the case was a stipulation by way of penalty, the Government was entitled to receive from the plaintiff reasonable compensation not exceeding that amount, whether or not actual damage or loss was proved to have been caused, and that even in the absence of evidence to prove the actual damage or loss caused to the Government \"there were circumstances in the case with indicated that the amount of Rs."
+          },
+          {
+            "passage_id": "sc-26aa2adfaf277f30::0006",
+            "offset_start": 6282,
+            "offset_end": 6799,
+            "sentence": "Section 74 of the Contract Act provides: When a contract has been broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the contract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, whether or not actual damage or loss is proved to have been caused thereby, to receive from the party who has broken the contract reasonable compensation not exceeding the amount so named or, as the case may be, the penalty stipulated for...."
+          },
+          {
+            "passage_id": "sc-26aa2adfaf277f30::0006",
+            "offset_start": 6800,
+            "offset_end": 7056,
+            "sentence": "There is authority, no doubt coloured by the view which was taken in English cases, that Section 74 of the Contract Act has no application to cases of deposit for due performance of a contract which is stipulated to be forfeited for breach: Natesa Aiyar v."
+          },
+          {
+            "passage_id": "sc-26aa2adfaf277f30::0007",
+            "offset_start": 7369,
+            "offset_end": 7615,
+            "sentence": "526: Section 74 of the Indian Contract Act deals with the measure of damages in two classes of cases (i) where the contract names a sum to be paid in case of breach, and (ii) where the contract contains any other stipulation by way of penalty...."
+          },
+          {
+            "passage_id": "sc-26aa2adfaf277f30::0007",
+            "offset_start": 7616,
+            "offset_end": 7778,
+            "sentence": "The measure of damages in the case of breach of a stipulation by way of penalty is by Section 74 reasonable compensation not exceeding the penalty stipulated for."
+          },
+          {
+            "passage_id": "sc-26aa2adfaf277f30::0007",
+            "offset_start": 8027,
+            "offset_end": 8346,
+            "sentence": "There is however no warrant for the assumption made by some of the High Courts in India, that Section 74 applies only to cases where the aggrieved party is seeking to receive some amount on breach of contract and not to cases whereupon breach of contract an amount received under the contract is sought to be forfeited."
+          },
+          {
+            "passage_id": "sc-26aa2adfaf277f30::0011",
+            "offset_start": 10818,
+            "offset_end": 11135,
+            "sentence": "Reliance in support of this contention was placed upon the expression (used in Section 74 of the Contract Act), \"the party complaining of the breach is entitled, whether or not actual damage or loss is proved to have been caused thereby, to receive from the party who has broken the contract reasonable compensation\"."
+          }
+        ]
+      },
+      {
+        "document_id": "sc-2438a5933b0f5db1",
+        "supports": [
+          {
+            "passage_id": "sc-2438a5933b0f5db1::0047",
+            "offset_start": 48483,
+            "offset_end": 48725,
+            "sentence": "Dave submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered because of the breach of contract."
+          },
+          {
+            "passage_id": "sc-2438a5933b0f5db1::0055",
+            "offset_start": 56244,
+            "offset_end": 56395,
+            "sentence": "On this issue, learned counsel for the parties referred to the interpretation given to Sections 73 and 74 of the Indian Contract Act in Sir Chunilal V."
+          },
+          {
+            "passage_id": "sc-2438a5933b0f5db1::0055",
+            "offset_start": 56740,
+            "offset_end": 56811,
+            "sentence": "Relevant part of Sections 73 and 74 of Contract Act are as under:- \"73."
+          },
+          {
+            "passage_id": "sc-2438a5933b0f5db1::0058",
+            "offset_start": 59786,
+            "offset_end": 60124,
+            "sentence": "With regard to claim of remaining sum of Rs.24000/-, the Court referred to Section 74 of Indian Contract Act and observed that Section 74 deals with the measure of damages in two classes of cases (i) where the contract names a sum to be paid in case of breach, and (ii) where the contract contains any other stipulation by way of penalty."
+          },
+          {
+            "passage_id": "sc-2438a5933b0f5db1::0064",
+            "offset_start": 64963,
+            "offset_end": 65206,
+            "sentence": "Section 74 of the Indian Contract Act eliminates the somewhat elaborate refinements made under the English common law in distinguishing between stipulations providing for payment of liquidated damages and stipulations in the nature of penalty."
+          },
+          {
+            "passage_id": "sc-2438a5933b0f5db1::0079",
+            "offset_start": 79958,
+            "offset_end": 80370,
+            "sentence": "It is apparent from the aforesaid reasoning recorded by the arbitral tribunal that it failed to consider Sections 73 and 74 of the Indian Contract Act and the ratio [laid down in] Fateh Chand's case (supra) wherein it is specifically held that jurisdiction of the Court to award compensation in case of breach of contract is unqualified except as to the maximum stipulated; and compensation has to be reasonable."
+          },
+          {
+            "passage_id": "sc-2438a5933b0f5db1::0085",
+            "offset_start": 85816,
+            "offset_end": 85908,
+            "sentence": "It would be against the specific provisions of Section 73 and 74 of the Indian Contract Act."
+          },
+          {
+            "passage_id": "sc-2438a5933b0f5db1::0086",
+            "offset_start": 87420,
+            "offset_end": 87651,
+            "sentence": "(3) Section 74 is to be read along with Section 73 and, therefore, in every case of breach of contract, the person aggrieved by the breach is not required to prove actual loss or damage suffered by him before he can claim a decree."
+          },
+          {
+            "passage_id": "sc-2438a5933b0f5db1::0093",
+            "offset_start": 95076,
+            "offset_end": 95205,
+            "sentence": "Such situation is taken care by Sections 73 and 74 of the Contract Act and in the present case by specific terms of the contract."
+          }
+        ]
+      },
+      {
+        "document_id": "sc-7e4e483983b04ca5",
+        "supports": [
+          {
+            "passage_id": "sc-7e4e483983b04ca5::0000",
+            "offset_start": 160,
+            "offset_end": 314,
+            "sentence": "CITATION: 1970 AIR 1955 1970 SCR (1) 928 1969 SCC (2) 586 CITATOR INFO: RF 1970 SC1986 (33) F 1973 SC1098 (3,4) ACT: Indian Contract Act (9 of 1872), s."
+          },
+          {
+            "passage_id": "sc-7e4e483983b04ca5::0001",
+            "offset_start": 1452,
+            "offset_end": 1624,
+            "sentence": "The High Court took the view that the forfeiture of a sum deposited by way of security for due performance of a contract, where the amount forfeited was not unreasonable s."
+          },
+          {
+            "passage_id": "sc-7e4e483983b04ca5::0002",
+            "offset_start": 2035,
+            "offset_end": 2154,
+            "sentence": "Forfeiture of earnest money under a contract for sale of property, if the amount is reasonable, does not fall within s."
+          },
+          {
+            "passage_id": "sc-7e4e483983b04ca5::0002",
+            "offset_start": 2257,
+            "offset_end": 2515,
+            "sentence": "(ii) Where under the terms of the contract the party in breach has undertaken to pay a sum of money or to forfeit a sum of money which he has already paid to the party complaining of a breach of contract, the undertaking is in the nature of a penalty and, s."
+          },
+          {
+            "passage_id": "sc-7e4e483983b04ca5::0007",
+            "offset_start": 6958,
+            "offset_end": 7127,
+            "sentence": "In the view of the High Court, to for feature of a sum deposited by way of security for due performance of a contract, where the amount forfeited is not unreasonable, s."
+          },
+          {
+            "passage_id": "sc-7e4e483983b04ca5::0011",
+            "offset_start": 10296,
+            "offset_end": 10449,
+            "sentence": "Section 74 of the Contract Act provides: \"When a contract has been broken, if a sum is named in the contract as the amount to be paid in case (1) A.I.R."
+          },
+          {
+            "passage_id": "sc-7e4e483983b04ca5::0011",
+            "offset_start": 10840,
+            "offset_end": 10933,
+            "sentence": "\" There is authority, no doubt coloured by the view which was taken in English cases, that s."
+          },
+          {
+            "passage_id": "sc-7e4e483983b04ca5::0012",
+            "offset_start": 11339,
+            "offset_end": 11583,
+            "sentence": "526: \"Section 74 of the Indian Contract Act deals with the measure of damages in two classes of cases (i) where the contract names a sum to be paid in case of breach, and (ii) where the contract contains any other stipulation by way of penalty."
+          },
+          {
+            "passage_id": "sc-7e4e483983b04ca5::0012",
+            "offset_start": 11584,
+            "offset_end": 11673,
+            "sentence": "The measure of damages in the case of breach of 'a stipulation by Way of penalty is by s."
+          },
+          {
+            "passage_id": "sc-7e4e483983b04ca5::0012",
+            "offset_start": 11992,
+            "offset_end": 12088,
+            "sentence": "There is however no warrant for the assumption made by some of the High Courts in India, that s."
+          },
+          {
+            "passage_id": "sc-7e4e483983b04ca5::0015",
+            "offset_start": 14173,
+            "offset_end": 14222,
+            "sentence": "But if forfeiture is of the nature of penalty, s."
+          },
+          {
+            "passage_id": "sc-7e4e483983b04ca5::0015",
+            "offset_start": 14819,
+            "offset_end": 14900,
+            "sentence": "Reliance in support of this contention was placed upon the expression (used in s."
+          }
+        ]
+      }
+    ]
+  },
+  "unsuccessful_path_attempts": [
+    "arbitration_act_1940:s23 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract",
+    "arbitration_act_1940:s28 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract",
+    "arbitration_act_1940:s34 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract",
+    "arbitration_conciliation_act:s24 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract",
+    "arbitration_conciliation_act:s28 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract",
+    "arbitration_conciliation_act:s34 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract",
+    "arbitration_conciliation_act:s68 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract",
+    "arbitration_conciliation_act:s69 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract",
+    "arbitration_conciliation_act:s70 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract",
+    "contract_act:s13 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract",
+    "contract_act:s16 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract",
+    "contract_act:s2 (from ['sc-796c056cd27c4167']) has no text_in edge; the section is not in any supplied statute extract",
+    "contract_act:s32 (from ['sc-8fcec41b4f558d04']) has no text_in edge; the section is not in any supplied statute extract",
+    "contract_act:s34 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract",
+    "contract_act:s56 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract",
+    "contract_act:s56 (from ['sc-8fcec41b4f558d04']) has no text_in edge; the section is not in any supplied statute extract",
+    "employees_provident_fund_act:s56 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract",
+    "evidence_act:s18 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract",
+    "evidence_act:s19 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract",
+    "evidence_act:s2 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract",
+    "fera_act:s13 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract",
+    "fera_act:s18 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract",
+    "fera_act:s18A (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract",
+    "fera_act:s19 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract",
+    "fera_act:s44 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract",
+    "fera_act:s56 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract",
+    "foreign_exchange_regulation_act:s51 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract",
+    "foreign_exchange_regulation_act:s56 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract",
+    "general_clauses_act:s11 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract",
+    "general_clauses_act:s3 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract",
+    "general_clauses_act:s56 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract",
+    "income_tax_act:s232 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract",
+    "income_tax_act:s276 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract",
+    "income_tax_act:s276C (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract",
+    "income_tax_act:s277 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract",
+    "income_tax_act:s278 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract",
+    "income_tax_act:s278B (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract",
+    "income_tax_act:s56 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract",
+    "monopolies_and_restricted_trade_practices_act:s48A (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract",
+    "monopolies_and_restrictive_trade_practices_act:s48 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract",
+    "prevention_of_food_adulteration_act:s16 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract",
+    "prevention_of_food_adulteration_act:s18 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract",
+    "prevention_of_food_adulteration_act:s7 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract",
+    "protocol_and_convention_act:s7 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract",
+    "representation_of_the_people_act:s90 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract",
+    "representation_of_the_people_act:s92 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract",
+    "specific_relief_act:s42 (from ['sc-8fcec41b4f558d04']) has no text_in edge; the section is not in any supplied statute extract",
+    "transfer_of_property_act:s54 (from ['sc-8fcec41b4f558d04']) has no text_in edge; the section is not in any supplied statute extract"
+  ]
+}

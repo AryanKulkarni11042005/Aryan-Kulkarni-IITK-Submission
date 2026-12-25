@@ -1,0 +1,153 @@
+{
+  "queries": [
+    "Q01",
+    "Q07",
+    "Q09"
+  ],
+  "records": [
+    {
+      "document_id": "statute-contract-extract",
+      "title": "Indian Contract Act, 1872 - supplied pages 29-32",
+      "why": "statute named by Q09"
+    },
+    {
+      "document_id": "sc-796c056cd27c4167",
+      "title": "Fateh Chand vs Balkishan Das",
+      "why": "reference document of Q01"
+    },
+    {
+      "document_id": "sc-26aa2adfaf277f30",
+      "title": "Maula Bux vs Union Of India (Uoi)",
+      "why": "top 6 hybrid document for Q01"
+    },
+    {
+      "document_id": "sc-7e4e483983b04ca5",
+      "title": "Maula Bux vs Union Of India",
+      "why": "top 6 hybrid document for Q01"
+    },
+    {
+      "document_id": "sc-2438a5933b0f5db1",
+      "title": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+      "why": "top 6 hybrid document for Q01"
+    },
+    {
+      "document_id": "sc-8fcec41b4f558d04",
+      "title": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+      "why": "reference document of Q07"
+    },
+    {
+      "document_id": "sc-03d72be4fab2889e",
+      "title": "Anz Grindlays Bank Limited & Ors., Etc vs Directorate Of Enforcement & Ors., Etc",
+      "why": "top 6 hybrid document for Q07"
+    },
+    {
+      "document_id": "sc-4ac8e2ee879b7a76",
+      "title": "C.I.T. Bihar & Orissa, Patna vs Maharaj Kumar Kaml Singh",
+      "why": "top 6 hybrid document for Q07"
+    },
+    {
+      "document_id": "sc-eca0bff456758075",
+      "title": "Sri Ram Ram Narain Medhi vs The State Of Bombay(And Connected ...",
+      "why": "top 6 hybrid document for Q07"
+    },
+    {
+      "document_id": "statute-limitation-extract",
+      "title": "Limitation Act, 1963 - supplied page 10",
+      "why": "top 6 hybrid document for Q09"
+    },
+    {
+      "document_id": "statute-arbitration-extract",
+      "title": "Arbitration and Conciliation Act, 1996 - supplied pages 9-10",
+      "why": "top 6 hybrid document for Q09"
+    }
+  ],
+  "acts_named_per_record": {
+    "statute-contract-extract": [
+      "indian_sale_of_goods_act",
+      "presidency_small_cause_courts_act"
+    ],
+    "sc-796c056cd27c4167": [
+      "contract_act",
+      "merwara_rent_control_act"
+    ],
+    "sc-26aa2adfaf277f30": [
+      "contract_act",
+      "interest_act"
+    ],
+    "sc-7e4e483983b04ca5": [
+      "contract_act",
+      "interest_act"
+    ],
+    "sc-2438a5933b0f5db1": [
+      "ancillary_industrial_undertakings_act",
+      "arbitration_act_1940",
+      "arbitration_conciliation_act",
+      "contract_act",
+      "evidence_act",
+      "foreign_awards_act",
+      "protocol_and_convention_act",
+      "representation_of_the_people_act",
+      "since_the_foreign_awards_act",
+      "transfer_of_property_act"
+    ],
+    "sc-8fcec41b4f558d04": [
+      "chapter_iv_of_the_indian_contract_act",
+      "contract_act",
+      "defence_of_india_act",
+      "specific_relief_act",
+      "transfer_of_property_act"
+    ],
+    "sc-03d72be4fab2889e": [
+      "companies_act",
+      "economic_offences_act",
+      "employees_provident_fund_act",
+      "fera_act",
+      "foreign_exchange_regulation_act",
+      "general_clauses_act",
+      "girls_act",
+      "income_tax_act",
+      "income_tax_act_and_wealth_tax_act",
+      "monopolies_and_restricted_trade_practices_act",
+      "monopolies_and_restrictive_trade_practices_act",
+      "prevention_of_food_adulteration_act",
+      "wealth_tax_act"
+    ],
+    "sc-4ac8e2ee879b7a76": [
+      "tax_act"
+    ],
+    "sc-eca0bff456758075": [
+      "ajmer_tenancy_and_land_records_act",
+      "bhagdari_and_narvadari_tenures_act",
+      "bombay_bhagdari_and_narvadari_tenures_abolition_act",
+      "bombay_hereditary_offices_act",
+      "bombay_khoti_abolition_act",
+      "bombay_prevention_of_fragmentation_and_consolidation_of_holdings_act",
+      "bombay_survey_and_settlement_act",
+      "bombay_tenancy_and_agricultural_lands_act",
+      "broach_and_kaira_encumbered_estates_act",
+      "free_estates_act",
+      "gujrat_taluqdars_act",
+      "industrial_disputes_act",
+      "khoti_settlement_act",
+      "khoti_tenure_abolition_act",
+      "matadars_act",
+      "re_the_vexatious_actions_act",
+      "transfer_of_property_act",
+      "vexatious_actions_act"
+    ],
+    "statute-limitation-extract": [
+      "evidence_act"
+    ],
+    "statute-arbitration-extract": []
+  },
+  "nodes": {
+    "statute": 3,
+    "section": 72,
+    "statute_passage": 11,
+    "judgment": 8
+  },
+  "edges": {
+    "text_in": 14,
+    "mentions": 65
+  }
+}

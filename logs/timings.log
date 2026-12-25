@@ -1,0 +1,14 @@
+build_passages exit=0 0.4s
+eval_ocr exit=0 1.6s
+check_registry exit=0 0.1s
+eval_entities exit=0 3.1s
+eval_search exit=0 7.9s
+eval_meeting_roles exit=0 15.4s
+store_matter_meeting exit=0 5.0s
+make_minutes exit=0 1.4s
+eval_claims exit=0 7.1s
+eval_reranker exit=0 15.2s
+build_graph exit=0 5.3s
+eval_graph exit=0 5.6s
+check_reliability exit=0 8.3s
+check_gold_isolation exit=0 0.1s

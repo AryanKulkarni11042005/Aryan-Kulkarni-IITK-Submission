@@ -1,0 +1,275 @@
+{
+  "setup": "hybrid search (k=5) + extractive answer, 10 public questions, 5 fresh processes per variant; cold = first run of each question in a process after models load, warm = second run",
+  "before": "answer.py embeds every candidate sentence per query",
+  "after": "answer.py reads sentence vectors precomputed at index build (keyed by passage_id + text sha256)",
+  "hardware": {
+    "machine": "arm64",
+    "system": "Darwin 27.2.0",
+    "processor": "arm",
+    "cpu_count": 8,
+    "memory_gib": 8.0,
+    "python": "3.11.18",
+    "torch": "2.16.0",
+    "device_for_search": "cpu"
+  },
+  "results": {
+    "before": {
+      "per_query": {
+        "Q01": {
+          "cold": {
+            "median_ms": 482.6,
+            "mean_ms": 448.8
+          },
+          "warm": {
+            "median_ms": 219.9,
+            "mean_ms": 226.9
+          }
+        },
+        "Q02": {
+          "cold": {
+            "median_ms": 262.9,
+            "mean_ms": 292.7
+          },
+          "warm": {
+            "median_ms": 251.0,
+            "mean_ms": 251.2
+          }
+        },
+        "Q03": {
+          "cold": {
+            "median_ms": 233.9,
+            "mean_ms": 257.6
+          },
+          "warm": {
+            "median_ms": 230.1,
+            "mean_ms": 234.2
+          }
+        },
+        "Q04": {
+          "cold": {
+            "median_ms": 201.8,
+            "mean_ms": 224.1
+          },
+          "warm": {
+            "median_ms": 198.0,
+            "mean_ms": 207.2
+          }
+        },
+        "Q05": {
+          "cold": {
+            "median_ms": 318.3,
+            "mean_ms": 337.6
+          },
+          "warm": {
+            "median_ms": 299.9,
+            "mean_ms": 318.4
+          }
+        },
+        "Q06": {
+          "cold": {
+            "median_ms": 287.3,
+            "mean_ms": 299.1
+          },
+          "warm": {
+            "median_ms": 302.1,
+            "mean_ms": 327.5
+          }
+        },
+        "Q07": {
+          "cold": {
+            "median_ms": 279.4,
+            "mean_ms": 279.4
+          },
+          "warm": {
+            "median_ms": 267.3,
+            "mean_ms": 305.8
+          }
+        },
+        "Q08": {
+          "cold": {
+            "median_ms": 632.5,
+            "mean_ms": 634.1
+          },
+          "warm": {
+            "median_ms": 662.3,
+            "mean_ms": 665.3
+          }
+        },
+        "Q09": {
+          "cold": {
+            "median_ms": 317.5,
+            "mean_ms": 323.7
+          },
+          "warm": {
+            "median_ms": 317.8,
+            "mean_ms": 326.3
+          }
+        },
+        "Q10": {
+          "cold": {
+            "median_ms": 318.6,
+            "mean_ms": 317.1
+          },
+          "warm": {
+            "median_ms": 326.3,
+            "mean_ms": 339.7
+          }
+        }
+      },
+      "all_queries": {
+        "cold": {
+          "median_ms": 312.6,
+          "mean_ms": 341.4
+        },
+        "warm": {
+          "median_ms": 285.5,
+          "mean_ms": 320.2
+        }
+      },
+      "load": {
+        "median_ms": 1397.0,
+        "mean_ms": 1373.8
+      },
+      "peak_rss_mib": 941.1,
+      "search_only": {
+        "median_ms": 32.5,
+        "mean_ms": 34.5
+      }
+    },
+    "after": {
+      "per_query": {
+        "Q01": {
+          "cold": {
+            "median_ms": 103.5,
+            "mean_ms": 114.7
+          },
+          "warm": {
+            "median_ms": 36.0,
+            "mean_ms": 36.3
+          }
+        },
+        "Q02": {
+          "cold": {
+            "median_ms": 42.7,
+            "mean_ms": 43.8
+          },
+          "warm": {
+            "median_ms": 41.9,
+            "mean_ms": 42.4
+          }
+        },
+        "Q03": {
+          "cold": {
+            "median_ms": 51.7,
+            "mean_ms": 51.0
+          },
+          "warm": {
+            "median_ms": 46.9,
+            "mean_ms": 46.8
+          }
+        },
+        "Q04": {
+          "cold": {
+            "median_ms": 50.5,
+            "mean_ms": 51.1
+          },
+          "warm": {
+            "median_ms": 47.8,
+            "mean_ms": 47.4
+          }
+        },
+        "Q05": {
+          "cold": {
+            "median_ms": 45.4,
+            "mean_ms": 45.7
+          },
+          "warm": {
+            "median_ms": 42.9,
+            "mean_ms": 43.5
+          }
+        },
+        "Q06": {
+          "cold": {
+            "median_ms": 40.8,
+            "mean_ms": 42.0
+          },
+          "warm": {
+            "median_ms": 40.3,
+            "mean_ms": 40.1
+          }
+        },
+        "Q07": {
+          "cold": {
+            "median_ms": 37.1,
+            "mean_ms": 37.2
+          },
+          "warm": {
+            "median_ms": 36.2,
+            "mean_ms": 36.8
+          }
+        },
+        "Q08": {
+          "cold": {
+            "median_ms": 38.2,
+            "mean_ms": 38.1
+          },
+          "warm": {
+            "median_ms": 38.0,
+            "mean_ms": 37.9
+          }
+        },
+        "Q09": {
+          "cold": {
+            "median_ms": 51.8,
+            "mean_ms": 51.0
+          },
+          "warm": {
+            "median_ms": 49.3,
+            "mean_ms": 50.0
+          }
+        },
+        "Q10": {
+          "cold": {
+            "median_ms": 63.0,
+            "mean_ms": 62.9
+          },
+          "warm": {
+            "median_ms": 62.5,
+            "mean_ms": 61.6
+          }
+        }
+      },
+      "all_queries": {
+        "cold": {
+          "median_ms": 48.1,
+          "mean_ms": 53.8
+        },
+        "warm": {
+          "median_ms": 42.6,
+          "mean_ms": 44.3
+        }
+      },
+      "load": {
+        "median_ms": 1392.6,
+        "mean_ms": 1393.1
+      },
+      "peak_rss_mib": 728.7,
+      "search_only": {
+        "median_ms": 30.8,
+        "mean_ms": 32.4
+      }
+    }
+  },
+  "identical_answers": {
+    "Q01": true,
+    "Q02": true,
+    "Q03": true,
+    "Q04": true,
+    "Q05": true,
+    "Q06": true,
+    "Q07": true,
+    "Q08": true,
+    "Q09": true,
+    "Q10": true
+  }
+}

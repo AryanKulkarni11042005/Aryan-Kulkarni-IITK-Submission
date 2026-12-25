@@ -1,0 +1,259 @@
+{
+  "split": "public_eval",
+  "meetings": 10,
+  "spans": 337,
+  "labels": [
+    "OTHER",
+    "FACT",
+    "LEGAL_REFERENCE",
+    "LEGAL_INTERPRETATION",
+    "DOCUMENT_STATUS",
+    "ACTION_ITEM",
+    "DECISION",
+    "RECOMMENDATION",
+    "OPEN_QUESTION",
+    "RISK",
+    "SCHEDULED_EVENT",
+    "DEADLINE"
+  ],
+  "initial": {
+    "macro_f1": 0.0196,
+    "per_class": [
+      {
+        "label": "OTHER",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 34
+      },
+      {
+        "label": "FACT",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 41
+      },
+      {
+        "label": "LEGAL_REFERENCE",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 16
+      },
+      {
+        "label": "LEGAL_INTERPRETATION",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 13
+      },
+      {
+        "label": "DOCUMENT_STATUS",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 16
+      },
+      {
+        "label": "ACTION_ITEM",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 58
+      },
+      {
+        "label": "DECISION",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 37
+      },
+      {
+        "label": "RECOMMENDATION",
+        "precision": 0.1335,
+        "recall": 1.0,
+        "f1": 0.2356,
+        "support": 45
+      },
+      {
+        "label": "OPEN_QUESTION",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 24
+      },
+      {
+        "label": "RISK",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 14
+      },
+      {
+        "label": "SCHEDULED_EVENT",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 16
+      },
+      {
+        "label": "DEADLINE",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 23
+      }
+    ]
+  },
+  "finetuned": {
+    "macro_f1": 0.8404,
+    "per_class": [
+      {
+        "label": "OTHER",
+        "precision": 0.58,
+        "recall": 0.8529,
+        "f1": 0.6905,
+        "support": 34
+      },
+      {
+        "label": "FACT",
+        "precision": 0.7143,
+        "recall": 0.4878,
+        "f1": 0.5797,
+        "support": 41
+      },
+      {
+        "label": "LEGAL_REFERENCE",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 16
+      },
+      {
+        "label": "LEGAL_INTERPRETATION",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 13
+      },
+      {
+        "label": "DOCUMENT_STATUS",
+        "precision": 0.5385,
+        "recall": 0.4375,
+        "f1": 0.4828,
+        "support": 16
+      },
+      {
+        "label": "ACTION_ITEM",
+        "precision": 0.9643,
+        "recall": 0.931,
+        "f1": 0.9474,
+        "support": 58
+      },
+      {
+        "label": "DECISION",
+        "precision": 0.7222,
+        "recall": 0.7027,
+        "f1": 0.7123,
+        "support": 37
+      },
+      {
+        "label": "RECOMMENDATION",
+        "precision": 0.8444,
+        "recall": 0.8444,
+        "f1": 0.8444,
+        "support": 45
+      },
+      {
+        "label": "OPEN_QUESTION",
+        "precision": 0.9565,
+        "recall": 0.9167,
+        "f1": 0.9362,
+        "support": 24
+      },
+      {
+        "label": "RISK",
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1": 0.9333,
+        "support": 14
+      },
+      {
+        "label": "SCHEDULED_EVENT",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 16
+      },
+      {
+        "label": "DEADLINE",
+        "precision": 0.92,
+        "recall": 1.0,
+        "f1": 0.9583,
+        "support": 23
+      }
+    ]
+  },
+  "finetuned_top_confusions": [
+    {
+      "gold": "FACT",
+      "pred": "OTHER",
+      "count": 7,
+      "example": {
+        "meeting_id": "legal-meeting-011",
+        "span_id": "S002",
+        "speaker": "Gauri",
+        "text": "I was on the floor."
+      }
+    },
+    {
+      "gold": "DOCUMENT_STATUS",
+      "pred": "FACT",
+      "count": 6,
+      "example": {
+        "meeting_id": "matter-a-meeting",
+        "span_id": "S004",
+        "speaker": "Nisha",
+        "text": "Neither document includes a court finding resolving that difference."
+      }
+    },
+    {
+      "gold": "FACT",
+      "pred": "DOCUMENT_STATUS",
+      "count": 5,
+      "example": {
+        "meeting_id": "matter-a-meeting",
+        "span_id": "S005",
+        "speaker": "Meera",
+        "text": "The invoice total is INR 480,000."
+      }
+    }
+  ],
+  "confusion_note": "FACT and DOCUMENT_STATUS errors are mostly each other. This is label overlap, not data shortage: a sentence such as 'The invoice total is INR 480,000.' can be read as a fact about the case or as what a document records.",
+  "train_label_counts": {
+    "OTHER": 650,
+    "DOCUMENT_STATUS": 324,
+    "OPEN_QUESTION": 264,
+    "RECOMMENDATION": 519,
+    "LEGAL_REFERENCE": 121,
+    "LEGAL_INTERPRETATION": 129,
+    "DECISION": 414,
+    "ACTION_ITEM": 727,
+    "DEADLINE": 282,
+    "FACT": 212,
+    "RISK": 129,
+    "SCHEDULED_EVENT": 122
+  },
+  "leak_check": "passed: Client A meeting is in public_eval; no public_eval meeting is in train or dev",
+  "training_settings": {
+    "learning_rate": 5e-05,
+    "epoch": 3,
+    "dev_macro_f1": 0.8365292861747067,
+    "batch_size": 16,
+    "max_epochs": 4,
+    "seed": 13,
+    "context_spans": 2,
+    "max_tokens": 256,
+    "device": "mps"
+  }
+}

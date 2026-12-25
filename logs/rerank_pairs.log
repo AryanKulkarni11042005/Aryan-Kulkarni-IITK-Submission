@@ -1,0 +1,8 @@
+2026-12-25 18:24:22,183 exclusion: {'not_train': 1029, 'reference_document': 0, 'reference_ngram': 13, 'kept': 4867}; reference documents dropped: ['matter-a-petition', 'matter-a-response', 'matter-b-note', 'sc-2438a5933b0f5db1', 'sc-4c4284c9c3e39208', 'sc-796c056cd27c4167', 'sc-7e4e483983b04ca5', 'sc-8fcec41b4f558d04', 'sc-ab2a746e4d3deaf9', 'sc-abaf0e20b5b849c1', 'sc-cda23a965265eca6', 'sc-efbf193a24e75f12', 'statute-contract-extract']
+2026-12-25 18:24:22,185 questions per split: {'train': 10, 'val': 4}; families per split: {'train': 5, 'val': 2}
+2026-12-25 18:24:22,187 max token Jaccard with a public query: 0.176 (< 0.5 required)
+2026-12-25 18:24:22,861 wrote 70 rows to artifacts/rerank/candidate_pairs.jsonl and reports/pairs_review.csv
+2026-12-25 19:52:50,330 exclusion: {'not_train': 1029, 'reference_document': 0, 'reference_ngram': 13, 'kept': 4867}; reference documents dropped: ['matter-a-petition', 'matter-a-response', 'matter-b-note', 'sc-2438a5933b0f5db1', 'sc-4c4284c9c3e39208', 'sc-796c056cd27c4167', 'sc-7e4e483983b04ca5', 'sc-8fcec41b4f558d04', 'sc-ab2a746e4d3deaf9', 'sc-abaf0e20b5b849c1', 'sc-cda23a965265eca6', 'sc-efbf193a24e75f12', 'statute-contract-extract']
+2026-12-25 19:52:50,766 R071 replaces R059 (family-95ff66ae716a19d3): sc-dfb88702703481b6::0005 family-56a1becab132c4f4
+2026-12-25 19:52:50,770 R072 replaces R070 (family-92f1b50568e2ae2c): sc-556f92287b650943::0014 family-3d0f4d6b9dc33d1f
+2026-12-25 19:52:50,773 appended 2 rows to reports/pairs_review.csv and artifacts/rerank/candidate_pairs.jsonl

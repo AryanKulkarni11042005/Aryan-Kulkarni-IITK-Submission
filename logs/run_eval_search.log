@@ -1,0 +1,118 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 7564.77it/s]
+
+Q01: What limit does Section 74 place on compensation for a contractual penalty?
+  filter report: {'filters': {'court': 'Supreme Court of India', 'decision_date_to': '2005-12-31', 'document_type': None}, 'candidates_before': 5909, 'excluded_by_value': 2719, 'excluded_missing_metadata': 30, 'kept': 3160}
+  sparse  top5 documents: ['sc-26aa2adfaf277f30', 'sc-7e4e483983b04ca5', 'sc-796c056cd27c4167', 'sc-2438a5933b0f5db1', 'sc-1de9278f634d1c5c']
+  dense   top5 documents: ['sc-2438a5933b0f5db1', 'sc-26aa2adfaf277f30', 'sc-7e4e483983b04ca5', 'sc-796c056cd27c4167', 'sc-c99fe723734e332b']
+  hybrid  top5 documents: ['sc-26aa2adfaf277f30', 'sc-7e4e483983b04ca5', 'sc-2438a5933b0f5db1', 'sc-796c056cd27c4167']
+  passage-level miss (dense), reference split across passages: 0022 cov 0.49 rank 54, 0023 cov 0.51 rank 8
+
+Q02: When loss from a broken supply contract can be calculated, what evidence must the party claiming compensation provide?
+  filter report: {'filters': {'court': 'Supreme Court of India', 'decision_date_to': '2005-12-31', 'document_type': None}, 'candidates_before': 5909, 'excluded_by_value': 2719, 'excluded_missing_metadata': 30, 'kept': 3160}
+  sparse  top5 documents: ['sc-2438a5933b0f5db1', 'sc-26aa2adfaf277f30', 'sc-796c056cd27c4167', 'sc-7e4e483983b04ca5']
+  dense   top5 documents: ['sc-2438a5933b0f5db1', 'sc-26aa2adfaf277f30', 'sc-7e4e483983b04ca5', 'sc-796c056cd27c4167']
+  hybrid  top5 documents: ['sc-2438a5933b0f5db1', 'sc-26aa2adfaf277f30', 'sc-796c056cd27c4167', 'sc-7e4e483983b04ca5']
+
+Q03: Can agreed damages be recovered where it is difficult to prove exact loss and the amount is a genuine pre-estimate?
+  filter report: {'filters': {'court': 'Supreme Court of India', 'decision_date_to': '2005-12-31', 'document_type': None}, 'candidates_before': 5909, 'excluded_by_value': 2719, 'excluded_missing_metadata': 30, 'kept': 3160}
+  sparse  top5 documents: ['sc-2438a5933b0f5db1', 'sc-26aa2adfaf277f30', 'sc-796c056cd27c4167', 'sc-7e4e483983b04ca5']
+  dense   top5 documents: ['sc-26aa2adfaf277f30', 'sc-2438a5933b0f5db1', 'sc-7e4e483983b04ca5', 'sc-796c056cd27c4167', 'sc-d23901aaee6e01cd']
+  hybrid  top5 documents: ['sc-2438a5933b0f5db1', 'sc-26aa2adfaf277f30', 'sc-7e4e483983b04ca5', 'sc-d23901aaee6e01cd', 'sc-796c056cd27c4167']
+
+Q04: Does giving a no-dues certificate or accepting a final bill always prevent a contractor from raising a genuine further claim?
+  filter report: {'filters': {'court': 'Supreme Court of India', 'decision_date_to': None, 'document_type': None}, 'candidates_before': 5909, 'excluded_by_value': 0, 'excluded_missing_metadata': 30, 'kept': 5879}
+  sparse  top5 documents: ['sc-ab2a746e4d3deaf9', 'sc-efbf193a24e75f12', 'sc-d49d61fc4803b680']
+  dense   top5 documents: ['sc-efbf193a24e75f12', 'sc-ab2a746e4d3deaf9', 'sc-d49d61fc4803b680', 'sc-4c4284c9c3e39208', 'sc-2438a5933b0f5db1']
+  hybrid  top5 documents: ['sc-efbf193a24e75f12', 'sc-ab2a746e4d3deaf9', 'sc-d49d61fc4803b680', 'sc-4c4284c9c3e39208']
+  passage-level miss (sparse), reference split across passages: 0015 cov 0.44 rank 3, 0016 cov 0.55 rank 19
+  passage-level miss (dense), reference split across passages: 0015 cov 0.44 rank 2, 0016 cov 0.55 rank 33
+  passage-level miss (hybrid), reference split across passages: 0015 cov 0.44 rank 2, 0016 cov 0.55 rank 19
+
+Q05: When does a dispute arise for arbitration after a payment claim, and is mere failure to pay enough?
+  filter report: {'filters': {'court': 'Supreme Court of India', 'decision_date_to': '2005-12-31', 'document_type': None}, 'candidates_before': 5909, 'excluded_by_value': 2719, 'excluded_missing_metadata': 30, 'kept': 3160}
+  sparse  top5 documents: ['sc-4c4284c9c3e39208', 'sc-d49d61fc4803b680', 'sc-1efc9b85b708eafe', 'sc-2438a5933b0f5db1', 'sc-71a194b827fe7b96']
+  dense   top5 documents: ['sc-4c4284c9c3e39208', 'sc-d49d61fc4803b680', 'sc-2438a5933b0f5db1', 'sc-f779aac6b4d00d4a', 'sc-52db978f071281c1']
+  hybrid  top5 documents: ['sc-4c4284c9c3e39208', 'sc-d49d61fc4803b680', 'sc-f779aac6b4d00d4a', 'sc-71a194b827fe7b96', 'sc-136cc12d6adecfe4']
+
+Q06: How does the judgment discuss refusing arbitration referral where the claims are ex facie time-barred?
+  filter report: {'filters': {'court': 'Supreme Court of India', 'decision_date_to': None, 'document_type': None}, 'candidates_before': 5909, 'excluded_by_value': 0, 'excluded_missing_metadata': 30, 'kept': 5879}
+  sparse  top5 documents: ['sc-abaf0e20b5b849c1', 'sc-2a0201a6338e4e2f', 'sc-d49d61fc4803b680', 'sc-45e5c37cca63743f', 'sc-f62189e6648a7486']
+  dense   top5 documents: ['sc-abaf0e20b5b849c1', 'sc-f779aac6b4d00d4a', 'sc-ab2a746e4d3deaf9', 'sc-2a0201a6338e4e2f', 'sc-52db978f071281c1']
+  hybrid  top5 documents: ['sc-abaf0e20b5b849c1', 'sc-2a0201a6338e4e2f', 'sc-4c4284c9c3e39208', 'sc-f779aac6b4d00d4a', 'sc-ab2a746e4d3deaf9']
+  passage-level miss (sparse), reference split across passages: 0055 cov 0.29 rank 12, 0056 cov 0.71 rank 3286
+  passage-level miss (dense), reference split across passages: 0055 cov 0.29 rank 190, 0056 cov 0.71 rank 1777
+  passage-level miss (hybrid), reference split across passages: 0055 cov 0.29 rank 40, 0056 cov 0.71 rank None
+
+Q07: Does impossibility under Section 56 mean only physical or literal impossibility?
+  filter report: {'filters': {'court': 'Supreme Court of India', 'decision_date_to': '2005-12-31', 'document_type': None}, 'candidates_before': 5909, 'excluded_by_value': 2719, 'excluded_missing_metadata': 30, 'kept': 3160}
+  sparse  top5 documents: ['sc-8fcec41b4f558d04', 'sc-03d72be4fab2889e', 'sc-e81b93f8b137786f', 'sc-af6eccb2791bee1c', 'sc-e091b892fd595c25']
+  dense   top5 documents: ['sc-8fcec41b4f558d04', 'sc-03d72be4fab2889e', 'sc-46177ea269acd6e5', 'sc-dbf4fc5fb3102d53', 'sc-eca0bff456758075']
+  hybrid  top5 documents: ['sc-8fcec41b4f558d04', 'sc-03d72be4fab2889e', 'sc-4ac8e2ee879b7a76']
+  passage-level miss (sparse), reference split across passages: 0017 cov 0.07 rank 3, 0018 cov 0.93 rank 8
+
+Q08: What features distinguish an arbitration agreement from a different form of expert decision?
+  filter report: {'filters': {'court': 'Supreme Court of India', 'decision_date_to': '2005-12-31', 'document_type': None}, 'candidates_before': 5909, 'excluded_by_value': 2719, 'excluded_missing_metadata': 30, 'kept': 3160}
+  sparse  top5 documents: ['sc-cda23a965265eca6', 'sc-f779aac6b4d00d4a', 'sc-6bad088d09bc41c0', 'sc-649bcb272dd36a69', 'sc-4c4284c9c3e39208']
+  dense   top5 documents: ['sc-cda23a965265eca6', 'sc-71a194b827fe7b96', 'sc-8dc1834aef48911f', 'sc-2438a5933b0f5db1', 'sc-d49d61fc4803b680']
+  hybrid  top5 documents: ['sc-cda23a965265eca6', 'sc-f779aac6b4d00d4a', 'sc-71a194b827fe7b96', 'sc-4c4284c9c3e39208', 'sc-d49d61fc4803b680']
+
+Q09: In the supplied Indian Contract Act extract, what compensation does Section 74 describe when a contract names a penalty or a sum payable on breach?
+  filter report: {'filters': {'court': None, 'decision_date_to': None, 'document_type': 'statutory_extract'}, 'candidates_before': 5909, 'excluded_by_value': 5879, 'excluded_missing_metadata': 0, 'kept': 30}
+  sparse  top5 documents: ['statute-contract-extract', 'statute-arbitration-extract', 'statute-limitation-extract']
+  dense   top5 documents: ['statute-contract-extract', 'statute-limitation-extract', 'statute-arbitration-extract']
+  hybrid  top5 documents: ['statute-contract-extract', 'statute-limitation-extract', 'statute-arbitration-extract']
+
+Q10: question derived from matter-a-petition v1
+  question: Find law on whether a disputed no-dues certificate prevents further payment claims or arbitration, where it is disputed that the certificate was voluntary and it is denied that the invoice was fully settled.
+  trigger p1 492-610 ['demanded', 'no-dues']: The petitioner says a no-dues certiﬁcate signed on 29 March 2026 was demanded before release of the remaining payment.
+  trigger p1 611-703 ['disputes', 'denies', 'voluntary']: It disputes that the certiﬁcate was voluntary and denies that the invoice was fully settled.
+  trigger p1 708-829 ['requests research', 'whether', 'no-dues', 'arbitration']: The petitioner requests research on whether a disputed no-dues certiﬁcate prevents further payment claims or arbitration.
+
+Q10: Find law on whether a disputed no-dues certificate prevents further payment claims or arbitration, where it is disputed that the certificate was voluntary and it is denied that the invoice was fully settled.
+  filter report: {'filters': {'court': 'Supreme Court of India', 'decision_date_to': None, 'document_type': None}, 'candidates_before': 5909, 'excluded_by_value': 0, 'excluded_missing_metadata': 30, 'kept': 5879}
+  sparse  top5 documents: ['sc-2438a5933b0f5db1', 'sc-ab2a746e4d3deaf9', 'sc-1960f26d3bf0e07d', 'sc-d49d61fc4803b680', 'sc-c99fe723734e332b']
+  dense   top5 documents: ['sc-efbf193a24e75f12', 'sc-4c4284c9c3e39208', 'sc-ab2a746e4d3deaf9', 'sc-abaf0e20b5b849c1', 'sc-d49d61fc4803b680']
+  hybrid  top5 documents: ['sc-ab2a746e4d3deaf9', 'sc-2438a5933b0f5db1', 'sc-d49d61fc4803b680', 'sc-efbf193a24e75f12', 'sc-4c4284c9c3e39208']
+  passage-level miss (sparse), reference split across passages: 0064 cov 0.90 rank 1243, 0065 cov 0.09 rank 593
+  passage-level miss (sparse), reference split across passages: 0015 cov 0.44 rank 43, 0016 cov 0.55 rank 1135
+  passage-level miss (dense), reference split across passages: 0064 cov 0.90 rank 223, 0065 cov 0.09 rank 388
+  passage-level miss (dense), reference split across passages: 0015 cov 0.44 rank 1, 0016 cov 0.55 rank 44
+  passage-level miss (hybrid), reference split across passages: 0064 cov 0.90 rank None, 0065 cov 0.09 rank None
+  passage-level miss (hybrid), reference split across passages: 0015 cov 0.44 rank 10, 0016 cov 0.55 rank 78
+  misleading-match candidates (share question words, match no reference):
+    sc-ab2a746e4d3deaf9::0031 hybrid rank 5 shared ['arbitration', 'certificate', 'claims', 'fully', 'payment', 'settled']
+      When a contract has been fully performed, there is a discharge of the contract by performance, and the contract comes to an end. In regard to such a discharged contract, nothing remains - neither any right to seek perfor…
+    sc-d49d61fc4803b680::0006 hybrid rank 4 shared ['arbitration', 'certificate', 'claims', 'dues']
+      6.0 Submitted to appoint arbitrator/s for the four contract packages at para 1.0 above, please." The appellant thereafter by its letter dated 13th February, 1992 replied thereto stating: "My client acting upon the notice…
+    sc-d49d61fc4803b680::0019 hybrid rank 14 shared ['arbitration', 'claims', 'payment', 'settled']
+      The full and final satisfaction was acknowledged by a separate receipt in writing. In that situation the following finding was recorded: "Thus there is accord and satisfaction by final settlement of the claims. The subse…
+
+Document level (main): dedupe by document_id, match on document_id
+query      sparse R@5  sparse MRR@5    dense R@5   dense MRR@5   hybrid R@5  hybrid MRR@5
+Q01              1.00          0.33         1.00          0.25         1.00          0.25
+Q02              1.00          0.25         1.00          0.33         1.00          0.25
+Q03              1.00          1.00         1.00          0.50         1.00          1.00
+Q04              1.00          0.50         1.00          1.00         1.00          1.00
+Q05              1.00          1.00         1.00          1.00         1.00          1.00
+Q06              1.00          1.00         1.00          1.00         1.00          1.00
+Q07              1.00          1.00         1.00          1.00         1.00          1.00
+Q08              1.00          1.00         1.00          1.00         1.00          1.00
+Q09              1.00          1.00         1.00          1.00         1.00          1.00
+Q10              0.50          0.50         1.00          1.00         1.00          1.00
+average          0.95          0.76         1.00          0.81         1.00          0.85
+
+Passage level: no dedupe, overlap >= 0.5 of reference span
+query      sparse R@5  sparse MRR@5    dense R@5   dense MRR@5   hybrid R@5  hybrid MRR@5
+Q01              1.00          0.33         0.00          0.00         1.00          0.20
+Q02              0.00          0.00         1.00          0.33         0.00          0.00
+Q03              1.00          1.00         1.00          0.50         1.00          1.00
+Q04              0.00          0.00         0.00          0.00         0.00          0.00
+Q05              1.00          1.00         1.00          1.00         1.00          1.00
+Q06              0.00          0.00         0.00          0.00         0.00          0.00
+Q07              0.00          0.00         1.00          0.25         1.00          0.25
+Q08              1.00          0.33         1.00          0.20         1.00          0.33
+Q09              1.00          1.00         1.00          0.33         1.00          1.00
+Q10              0.00          0.00         0.00          0.00         0.00          0.00
+average          0.50          0.37         0.60          0.26         0.60          0.38
+
+Saved reports/search_eval.json

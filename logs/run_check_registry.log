@@ -1,0 +1,13 @@
+Hindi duplicate check
+  original: data/raw_pdfs/statute_contract_source_hi.pdf  sha256 99f550c80981edcd063bc82d2a4fcb434e3257a435ed76bdda7ca1115752b74e
+  alias:    data/raw_pdfs/statute_contract_source_hi_duplicate.pdf  sha256 99f550c80981edcd063bc82d2a4fcb434e3257a435ed76bdda7ca1115752b74e
+  decision: duplicate -> statute-contract-source-hi download-snapshot, aliases ['data/raw_pdfs/statute_contract_source_hi_duplicate.pdf']
+
+matter-a reply citation
+  with v1 active: {'document_id': 'matter-a-response', 'version_id': 'v1', 'path': 'data/matters/matter-a/response_v1.pdf', 'page': 1, 'text': 'It states that INR 480,000 was paid on\n28 March 2026.', 'newer_version': None}
+  with v2 active: {'document_id': 'matter-a-response', 'version_id': 'v1', 'path': 'data/matters/matter-a/response_v1.pdf', 'page': 1, 'text': 'It states that INR 480,000 was paid on\n28 March 2026.', 'newer_version': 'v2'}
+  matter-b resolving it: PermissionError(matter-a-response is not visible to matter-b)
+
+visible documents
+  matter-a: ['controlled-ocr-en', 'controlled-ocr-hi', 'matter-a-petition', 'matter-a-response', 'statute-arbitration-extract-source', 'statute-contract-extract-source', 'statute-contract-source-hi', 'statute-limitation-extract-source']
+  matter-b: ['controlled-ocr-en', 'controlled-ocr-hi', 'matter-b-note', 'matter-b-response', 'statute-arbitration-extract-source', 'statute-contract-extract-source', 'statute-contract-source-hi', 'statute-limitation-extract-source']

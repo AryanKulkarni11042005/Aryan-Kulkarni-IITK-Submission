@@ -26,12 +26,17 @@ def hindi_bad_start_fraction(text: str) -> float:
     return bad_starts / len(words)
 
 
-def looks_corrupted(text: str, lang: str) -> bool:
+def ocr_reason(text: str, lang: str) -> str | None:
     if len(text.strip()) < MIN_TEXT_CHARS:
-        return True
+        return "native text empty or too short, likely an image-only page"
     if lang == "hi":
-        return hindi_bad_start_fraction(text) > HINDI_BAD_START_THRESHOLD
-    return False
+        fraction = hindi_bad_start_fraction(text)
+        if fraction > HINDI_BAD_START_THRESHOLD:
+            return (
+                f"native Hindi text has {fraction:.3f} of words starting with a vowel sign "
+                f"(threshold {HINDI_BAD_START_THRESHOLD})"
+            )
+    return None
 
 
 if __name__ == "__main__":
@@ -46,5 +51,5 @@ if __name__ == "__main__":
     ocr_hin = ocr_page("data/raw_pdfs/statute_contract_source_hi.pdf", 2, lang="hin+eng")
     print("native bad-start fraction:", hindi_bad_start_fraction(text_hin))
     print("ocr bad-start fraction:", hindi_bad_start_fraction(ocr_hin))
-    print("native looks corrupted:", looks_corrupted(text_hin, "hi"))
-    print("ocr looks corrupted:", looks_corrupted(ocr_hin, "hi"))
+    print("native OCR reason:", ocr_reason(text_hin, "hi"))
+    print("ocr text OCR reason:", ocr_reason(ocr_hin, "hi"))

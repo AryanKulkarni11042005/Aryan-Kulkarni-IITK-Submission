@@ -1,2 +1,0 @@
-### VAIDH - LEGAL ASSISTANT 
-

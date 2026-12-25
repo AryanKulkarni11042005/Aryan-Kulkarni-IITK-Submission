@@ -1,0 +1,2 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 24714.75it/s]
+11 records; nodes {'statute': 3, 'section': 72, 'statute_passage': 11, 'judgment': 8}; edges {'text_in': 14, 'mentions': 65}; saved artifacts/graph.json

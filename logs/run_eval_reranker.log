@@ -1,0 +1,71 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 8098.68it/s]
+
+Q10: question derived from matter-a-petition v1
+  question: Find law on whether a disputed no-dues certificate prevents further payment claims or arbitration, where it is disputed that the certificate was voluntary and it is denied that the invoice was fully settled.
+  trigger p1 492-610 ['demanded', 'no-dues']: The petitioner says a no-dues certiﬁcate signed on 29 March 2026 was demanded before release of the remaining payment.
+  trigger p1 611-703 ['disputes', 'denies', 'voluntary']: It disputes that the certiﬁcate was voluntary and denies that the invoice was fully settled.
+  trigger p1 708-829 ['requests research', 'whether', 'no-dues', 'arbitration']: The petitioner requests research on whether a disputed no-dues certiﬁcate prevents further payment claims or arbitration.
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|██████████| 105/105 [00:00<00:00, 7778.20it/s]
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|██████████| 105/105 [00:00<00:00, 8411.36it/s]
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|██████████| 105/105 [00:00<00:00, 5704.39it/s]
+
+passage view (pool of 20 hybrid passages)
+query      hybrid R@5  hybrid MRR  hardneg R@5 hardneg MRR  randneg R@5 randneg MRR     base R@5    base MRR
+Q01              1.00        0.20         1.00        0.20         1.00        0.25         1.00        0.25
+Q02              0.00        0.00         1.00        1.00         1.00        0.50         1.00        0.50
+Q03              1.00        1.00         1.00        1.00         1.00        1.00         1.00        1.00
+Q04              0.00        0.00         1.00        0.33         1.00        0.50         1.00        0.50
+Q05              1.00        1.00         1.00        1.00         1.00        1.00         1.00        1.00
+Q06              0.00        0.00         0.00        0.00         0.00        0.00         0.00        0.00
+Q07              1.00        0.25         0.00        0.00         0.00        0.00         0.00        0.00
+Q08              1.00        0.33         1.00        0.33         1.00        0.33         1.00        0.50
+Q09              1.00        1.00         1.00        1.00         1.00        1.00         1.00        1.00
+Q10              0.00        0.00         0.00        0.00         0.00        0.00         0.00        0.00
+average          0.60        0.38         0.70        0.49         0.70        0.46         0.70        0.47
+
+document view (pool of 20 hybrid passages)
+query      hybrid R@5  hybrid MRR  hardneg R@5 hardneg MRR  randneg R@5 randneg MRR     base R@5    base MRR
+Q01              1.00        0.25         1.00        0.25         1.00        0.25         1.00        0.25
+Q02              1.00        0.25         1.00        1.00         1.00        0.50         1.00        0.50
+Q03              1.00        1.00         1.00        1.00         1.00        1.00         1.00        1.00
+Q04              1.00        1.00         1.00        1.00         1.00        1.00         1.00        1.00
+Q05              1.00        1.00         1.00        1.00         1.00        1.00         1.00        1.00
+Q06              1.00        1.00         1.00        1.00         1.00        1.00         1.00        1.00
+Q07              1.00        1.00         1.00        1.00         1.00        1.00         1.00        1.00
+Q08              1.00        1.00         1.00        1.00         1.00        1.00         1.00        1.00
+Q09              1.00        1.00         1.00        1.00         1.00        1.00         1.00        1.00
+Q10              1.00        1.00         1.00        1.00         1.00        1.00         1.00        1.00
+average          1.00        0.85         1.00        0.93         1.00        0.88         1.00        0.88
+
+order change example: {
+  "query_id": "Q02",
+  "hybrid_top5": [
+    "sc-2438a5933b0f5db1::0056",
+    "sc-26aa2adfaf277f30::0012",
+    "sc-2438a5933b0f5db1::0057",
+    "sc-2438a5933b0f5db1::0081",
+    "sc-2438a5933b0f5db1::0079"
+  ],
+  "hardneg_top5": [
+    "sc-7e4e483983b04ca5::0017",
+    "sc-26aa2adfaf277f30::0012",
+    "sc-2438a5933b0f5db1::0056",
+    "sc-2438a5933b0f5db1::0057",
+    "sc-2438a5933b0f5db1::0080"
+  ],
+  "randneg_top5": [
+    "sc-26aa2adfaf277f30::0012",
+    "sc-7e4e483983b04ca5::0017",
+    "sc-2438a5933b0f5db1::0057",
+    "sc-2438a5933b0f5db1::0079",
+    "sc-2438a5933b0f5db1::0080"
+  ],
+  "hardneg_scores": [
+    4.0,
+    3.827,
+    2.894,
+    2.826,
+    2.803
+  ]
+}
+saved reports/rerank_eval.json and predictions/rerank_scores.jsonl

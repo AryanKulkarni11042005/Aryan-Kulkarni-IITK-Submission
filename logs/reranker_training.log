@@ -1,0 +1,23 @@
+2026-12-25 20:41:29,027 verified pairs used: {'train': 44, 'val': 20} (checking method: read each passage in its document context)
+2026-12-25 20:41:29,207 exclusion: {'not_train': 1029, 'reference_document': 0, 'reference_ngram': 13, 'kept': 4867}; reference documents dropped: ['matter-a-petition', 'matter-a-response', 'matter-b-note', 'sc-2438a5933b0f5db1', 'sc-4c4284c9c3e39208', 'sc-796c056cd27c4167', 'sc-7e4e483983b04ca5', 'sc-8fcec41b4f558d04', 'sc-ab2a746e4d3deaf9', 'sc-abaf0e20b5b849c1', 'sc-cda23a965265eca6', 'sc-efbf193a24e75f12', 'statute-contract-extract']
+2026-12-25 20:41:57,634 base model, no fine-tuning: val_mrr@5=1.0000 val_loss=0.8771
+2026-12-25 20:42:03,795 hardneg lr=1e-05 epoch=1 train_loss=0.2771 val_mrr@5=1.0000 val_loss=0.7486
+2026-12-25 20:42:07,333 hardneg lr=1e-05 epoch=2 train_loss=0.1516 val_mrr@5=1.0000 val_loss=0.6278
+2026-12-25 20:42:10,928 hardneg lr=1e-05 epoch=3 train_loss=0.0967 val_mrr@5=1.0000 val_loss=0.5823
+2026-12-25 20:42:17,114 hardneg lr=3e-05 epoch=1 train_loss=0.3211 val_mrr@5=1.0000 val_loss=0.8224
+2026-12-25 20:42:20,702 hardneg lr=3e-05 epoch=2 train_loss=0.0769 val_mrr@5=1.0000 val_loss=0.6016
+2026-12-25 20:42:24,297 hardneg lr=3e-05 epoch=3 train_loss=0.0616 val_mrr@5=1.0000 val_loss=0.5627
+2026-12-25 20:42:30,119 randneg lr=1e-05 epoch=1 train_loss=0.1669 val_mrr@5=1.0000 val_loss=0.5078
+2026-12-25 20:42:33,813 randneg lr=1e-05 epoch=2 train_loss=0.0930 val_mrr@5=1.0000 val_loss=0.3387
+2026-12-25 20:42:37,279 randneg lr=1e-05 epoch=3 train_loss=0.0062 val_mrr@5=1.0000 val_loss=0.3178
+2026-12-25 20:42:43,194 randneg lr=3e-05 epoch=1 train_loss=0.1563 val_mrr@5=1.0000 val_loss=0.3213
+2026-12-25 20:42:46,755 randneg lr=3e-05 epoch=2 train_loss=0.0071 val_mrr@5=1.0000 val_loss=0.3376
+2026-12-25 20:42:50,256 randneg lr=3e-05 epoch=3 train_loss=0.0021 val_mrr@5=1.0000 val_loss=0.3161
+2026-12-25 20:42:50,389 preferred on validation: {'config': 'randneg', 'lr': 3e-05, 'epochs': 3, 'train_loss': 0.0021, 'val_mrr_at_5': 1.0, 'val_loss': 0.3161}
+2026-12-25 20:42:57,678 final hardneg lr=3e-05 epoch=1 train_loss=0.4536 on 64 pairs
+2026-12-25 20:43:02,592 final hardneg lr=3e-05 epoch=2 train_loss=0.3024 on 64 pairs
+2026-12-25 20:43:07,476 final hardneg lr=3e-05 epoch=3 train_loss=0.1259 on 64 pairs
+2026-12-25 20:43:14,982 final randneg lr=3e-05 epoch=1 train_loss=0.1308 on 64 pairs
+2026-12-25 20:43:19,778 final randneg lr=3e-05 epoch=2 train_loss=0.0481 on 64 pairs
+2026-12-25 20:43:24,584 final randneg lr=3e-05 epoch=3 train_loss=0.0080 on 64 pairs
+2026-12-25 20:43:24,767 saved reports/reranker_settings.json

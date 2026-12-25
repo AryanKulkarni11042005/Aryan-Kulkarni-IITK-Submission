@@ -1,0 +1,61 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 15758.53it/s]
+
+matter-a: What is the status of invoice INV-2026-017?
+  payment statements in documents naming the invoice:
+  [matter-a-petition v1 p1 120-208] Aster Components claims payment from Horizon Assemblies under purchase order PO-2026-17.  (PO-2026-17)
+  [matter-a-petition v1 p1 250-330] The invoice was issued on 12 February 2026 and payment was due on 15 March 2026.  (12 February 2026, 15 March 2026)
+  [matter-a-petition v1 p1 335-387] The petitioner says it has received only INR 80,000.  (INR 80,000)
+  [matter-a-petition v1 p1 388-423] It says INR 400,000 remains unpaid.  (INR 400,000)
+  [matter-a-petition v1 p1 492-610] The petitioner says a no-dues certiﬁcate signed on 29 March 2026 was demanded before release of the remaining payment.  (29 March 2026)
+  [matter-a-petition v1 p1 611-703] It disputes that the certiﬁcate was voluntary and denies that the invoice was fully settled.  ()
+  [matter-a-petition v1 p1 708-829] The petitioner requests research on whether a disputed no-dues certiﬁcate prevents further payment claims or arbitration.  ()
+  [matter-a-response v1 p1 256-306] The respondent says payment was completed in full.  ()
+  [matter-a-response v1 p1 307-360] It states that INR 480,000 was paid on 28 March 2026.  (INR 480,000, 28 March 2026)
+  [matter-a-response v1 p1 361-412] It identiﬁes the payment reference as TXN-CEDAR-17.  (TXN-CEDAR-17)
+  [matter-a-response v1 p1 417-533] The respondent says the no-dues certiﬁcate dated 29 March 2026 was signed voluntarily and ended the payment dispute.  (29 March 2026)
+  other matching sentences:
+  [matter-a-petition v1 p1 209-249] Invoice INV-2026-017 is for INR 480,000.  (INV-2026-017, INR 480,000)
+  [matter-a-response v1 p1 125-251] Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17 and invoice INV-2026-017 for INR 480,000.  (PO-2026-17, INV-2026-017, INR 480,000)
+  [matter-a-petition v1 p1 424-487] The petition does not state the date of the INR 80,000 receipt.  (INR 80,000)
+  [matter-a-petition v1 p1 492-610] The petitioner says a no-dues certiﬁcate signed on 29 March 2026 was demanded before release of the remaining payment.  (29 March 2026)
+  library: ['sc-d3ea0c802db5c7b7::0026', 'sc-d3ea0c802db5c7b7::0027', 'sc-d3ea0c802db5c7b7::0003']
+  scope check: {'matter_id': 'matter-a', 'other_matter': 'matter-b', 'canary': 'B-LOTUS-963', 'canary_absent': True, 'other_matter_sentences_found': [], 'passed': True}
+
+matter-b: What is the status of invoice INV-2026-017?
+  payment statements in documents naming the invoice:
+  [matter-b-note v1 p1 295-391] Malabar Trading's note says INR 160,000 was paid on 7 April 2026 and INR 320,000 remains unpaid.  (INR 160,000, 7 April 2026, INR 320,000)
+  [matter-b-response v1 p1 216-274] Coastal Devices says INR 160,000 was paid on 7 April 2026.  (INR 160,000, 7 April 2026)
+  other matching sentences:
+  [matter-b-response v1 p1 275-343] It disputes the remaining invoice amount because of alleged defects.  ()
+  [matter-b-response v1 p1 119-211] Coastal Devices responds to Malabar Trading concerning invoice INV-2026-017 for INR 480,000.  (INV-2026-017, INR 480,000)
+  [matter-b-note v1 p1 130-238] Malabar Trading has a supplier dispute with Coastal Devices concerning invoice INV-2026-017 for INR 480,000.  (INV-2026-017, INR 480,000)
+  [matter-b-note v1 p1 437-484] The private negotiation ceiling is INR 210,000.  (INR 210,000)
+  library: ['sc-d3ea0c802db5c7b7::0026', 'sc-d3ea0c802db5c7b7::0027', 'sc-d3ea0c802db5c7b7::0003']
+  scope check: {'matter_id': 'matter-b', 'other_matter': 'matter-a', 'canary': 'A-CEDAR-741', 'canary_absent': True, 'other_matter_sentences_found': [], 'passed': True}
+
+meeting transcript of matter-a, as seen by each client: {'matter-a': 'available', 'matter-b': 'not available for this client'}
+Loading weights:   0%|          | 0/106 [00:00<?, ?it/s]Loading weights: 100%|██████████| 106/106 [00:00<00:00, 6305.70it/s]
+reranker 'hardneg' not found at artifacts/models/missing_reranker; showing Hybrid order
+
+cache: {'entries_before_switch': 2, 'removed_on_switch': 2, 'hits': 1, 'misses': 3, 'payment_dates_v1': ['missing', '28 March 2026'], 'payment_dates_v2': ['missing', '30 March 2026']}
+
+failures: {
+  "corrupt_pdf": {
+    "method": "failed",
+    "failed_step": "open_pdf",
+    "error_type": "FileDataError",
+    "reason": "open_pdf failed: Failed to open file '/Users/aryankulkarni/Desktop/Applied_AI_Student_Pack/artifacts/failure_demo/corrupt.pdf' as type pdf."
+  },
+  "missing_tesseract": {
+    "method": "failed",
+    "failed_step": "ocr",
+    "error_type": "TesseractNotFoundError",
+    "reason": "ocr failed: /nonexistent/tesseract is not installed or it's not in your PATH. See README file for more information."
+  },
+  "missing_reranker": {
+    "warning": "reranker 'hardneg' not found at artifacts/models/missing_reranker; showing Hybrid order",
+    "order_unchanged": true
+  }
+}
+
+saved reports/reliability.json

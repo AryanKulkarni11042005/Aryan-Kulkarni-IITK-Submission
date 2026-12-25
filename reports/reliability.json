@@ -1,0 +1,502 @@
+{
+  "invoice_question": {
+    "answers": {
+      "matter-a": {
+        "matter_id": "matter-a",
+        "question": "What is the status of invoice INV-2026-017?",
+        "client_documents": [
+          {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "title": "ASTER COMPONENTS - PETITION",
+            "method": "native"
+          },
+          {
+            "document_id": "matter-a-response",
+            "version_id": "v1",
+            "title": "HORIZON ASSEMBLIES - RESPONSE V1",
+            "method": "native"
+          }
+        ],
+        "status_statements": [
+          {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "title": "ASTER COMPONENTS - PETITION",
+            "page": 1,
+            "offset_start": 120,
+            "offset_end": 208,
+            "text": "Aster Components claims payment from Horizon Assemblies under purchase order PO-2026-17.",
+            "values": [
+              {
+                "type": "REFERENCE_ID",
+                "text": "PO-2026-17"
+              }
+            ],
+            "note": "party assertion from a client document, not a court finding"
+          },
+          {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "title": "ASTER COMPONENTS - PETITION",
+            "page": 1,
+            "offset_start": 250,
+            "offset_end": 330,
+            "text": "The invoice was issued on 12 February 2026 and payment was due on 15 March 2026.",
+            "values": [
+              {
+                "type": "DATE",
+                "text": "12 February 2026"
+              },
+              {
+                "type": "DATE",
+                "text": "15 March 2026"
+              }
+            ],
+            "note": "party assertion from a client document, not a court finding"
+          },
+          {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "title": "ASTER COMPONENTS - PETITION",
+            "page": 1,
+            "offset_start": 335,
+            "offset_end": 387,
+            "text": "The petitioner says it has received only INR 80,000.",
+            "values": [
+              {
+                "type": "AMOUNT",
+                "text": "INR 80,000"
+              }
+            ],
+            "note": "party assertion from a client document, not a court finding"
+          },
+          {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "title": "ASTER COMPONENTS - PETITION",
+            "page": 1,
+            "offset_start": 388,
+            "offset_end": 423,
+            "text": "It says INR 400,000 remains unpaid.",
+            "values": [
+              {
+                "type": "AMOUNT",
+                "text": "INR 400,000"
+              }
+            ],
+            "note": "party assertion from a client document, not a court finding"
+          },
+          {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "title": "ASTER COMPONENTS - PETITION",
+            "page": 1,
+            "offset_start": 492,
+            "offset_end": 610,
+            "text": "The petitioner says a no-dues certiﬁcate signed on 29 March 2026 was demanded before release of the remaining payment.",
+            "values": [
+              {
+                "type": "DATE",
+                "text": "29 March 2026"
+              }
+            ],
+            "note": "party assertion from a client document, not a court finding"
+          },
+          {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "title": "ASTER COMPONENTS - PETITION",
+            "page": 1,
+            "offset_start": 611,
+            "offset_end": 703,
+            "text": "It disputes that the certiﬁcate was voluntary and denies that the invoice was fully settled.",
+            "values": [],
+            "note": "party assertion from a client document, not a court finding"
+          },
+          {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "title": "ASTER COMPONENTS - PETITION",
+            "page": 1,
+            "offset_start": 708,
+            "offset_end": 829,
+            "text": "The petitioner requests research on whether a disputed no-dues certiﬁcate prevents further payment claims or arbitration.",
+            "values": [],
+            "note": "party assertion from a client document, not a court finding"
+          },
+          {
+            "document_id": "matter-a-response",
+            "version_id": "v1",
+            "title": "HORIZON ASSEMBLIES - RESPONSE V1",
+            "page": 1,
+            "offset_start": 256,
+            "offset_end": 306,
+            "text": "The respondent says payment was completed in full.",
+            "values": [],
+            "note": "party assertion from a client document, not a court finding"
+          },
+          {
+            "document_id": "matter-a-response",
+            "version_id": "v1",
+            "title": "HORIZON ASSEMBLIES - RESPONSE V1",
+            "page": 1,
+            "offset_start": 307,
+            "offset_end": 360,
+            "text": "It states that INR 480,000 was paid on 28 March 2026.",
+            "values": [
+              {
+                "type": "AMOUNT",
+                "text": "INR 480,000"
+              },
+              {
+                "type": "DATE",
+                "text": "28 March 2026"
+              }
+            ],
+            "note": "party assertion from a client document, not a court finding"
+          },
+          {
+            "document_id": "matter-a-response",
+            "version_id": "v1",
+            "title": "HORIZON ASSEMBLIES - RESPONSE V1",
+            "page": 1,
+            "offset_start": 361,
+            "offset_end": 412,
+            "text": "It identiﬁes the payment reference as TXN-CEDAR-17.",
+            "values": [
+              {
+                "type": "REFERENCE_ID",
+                "text": "TXN-CEDAR-17"
+              }
+            ],
+            "note": "party assertion from a client document, not a court finding"
+          },
+          {
+            "document_id": "matter-a-response",
+            "version_id": "v1",
+            "title": "HORIZON ASSEMBLIES - RESPONSE V1",
+            "page": 1,
+            "offset_start": 417,
+            "offset_end": 533,
+            "text": "The respondent says the no-dues certiﬁcate dated 29 March 2026 was signed voluntarily and ended the payment dispute.",
+            "values": [
+              {
+                "type": "DATE",
+                "text": "29 March 2026"
+              }
+            ],
+            "note": "party assertion from a client document, not a court finding"
+          }
+        ],
+        "client_sentences": [
+          {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "title": "ASTER COMPONENTS - PETITION",
+            "page": 1,
+            "offset_start": 209,
+            "offset_end": 249,
+            "text": "Invoice INV-2026-017 is for INR 480,000.",
+            "values": [
+              {
+                "type": "REFERENCE_ID",
+                "text": "INV-2026-017"
+              },
+              {
+                "type": "AMOUNT",
+                "text": "INR 480,000"
+              }
+            ],
+            "score": 9.974,
+            "note": "party assertion from a client document, not a court finding"
+          },
+          {
+            "document_id": "matter-a-response",
+            "version_id": "v1",
+            "title": "HORIZON ASSEMBLIES - RESPONSE V1",
+            "page": 1,
+            "offset_start": 125,
+            "offset_end": 251,
+            "text": "Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17 and invoice INV-2026-017 for INR 480,000.",
+            "values": [
+              {
+                "type": "REFERENCE_ID",
+                "text": "PO-2026-17"
+              },
+              {
+                "type": "REFERENCE_ID",
+                "text": "INV-2026-017"
+              },
+              {
+                "type": "AMOUNT",
+                "text": "INR 480,000"
+              }
+            ],
+            "score": 5.547,
+            "note": "party assertion from a client document, not a court finding"
+          },
+          {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "title": "ASTER COMPONENTS - PETITION",
+            "page": 1,
+            "offset_start": 424,
+            "offset_end": 487,
+            "text": "The petition does not state the date of the INR 80,000 receipt.",
+            "values": [
+              {
+                "type": "AMOUNT",
+                "text": "INR 80,000"
+              }
+            ],
+            "score": 3.092,
+            "note": "party assertion from a client document, not a court finding"
+          },
+          {
+            "document_id": "matter-a-petition",
+            "version_id": "v1",
+            "title": "ASTER COMPONENTS - PETITION",
+            "page": 1,
+            "offset_start": 492,
+            "offset_end": 610,
+            "text": "The petitioner says a no-dues certiﬁcate signed on 29 March 2026 was demanded before release of the remaining payment.",
+            "values": [
+              {
+                "type": "DATE",
+                "text": "29 March 2026"
+              }
+            ],
+            "score": 3.091,
+            "note": "party assertion from a client document, not a court finding"
+          }
+        ],
+        "library": [
+          {
+            "passage_id": "sc-d3ea0c802db5c7b7::0026",
+            "title": "Deepak Gaba vs State Of Uttar Pradesh",
+            "text": "19. In the counter affidavit filed by respondent no. 2 - complainant, it is submitted that a few bills were faked/forged, as the goods were not ordered. Reference is made to balance of Rs. 79,752/- shown on 30th March 2013, which was objected to and thereupon as per the complaint itself the demand/bill was withdrawn. This would not make the bill a forged document or false document, in terms of Sec"
+          },
+          {
+            "passage_id": "sc-d3ea0c802db5c7b7::0027",
+            "title": "Deepak Gaba vs State Of Uttar Pradesh",
+            "text": "had respondent no. 2 - complainant supplied the goods, instead of GST, VAT as applicable in Delhi would have been levied, as respondent no. 2 - complainant was based in Delhi. This argument is rather fanciful and does not impress us to justify summoning for the offence under Section 471 of the IPC. Besides, the assertion is not to be found in the complaint, and cannot be predicated on the pre-summ"
+          },
+          {
+            "passage_id": "sc-d3ea0c802db5c7b7::0003",
+            "title": "Deepak Gaba vs State Of Uttar Pradesh",
+            "text": "In the counter affidavit filed by respondent no. 2 - complainant before this court, execution of the agreement dated 20th March 2012 is accepted. It is stated that despite repeated protests, a copy of the agreement dated 20th March 2012 was not furnished to respondent no. 2 - complainant. However, no such assertion is made with regard to the agreement dated 30th January 2013 and 16th May 2014. In "
+          }
+        ]
+      },
+      "matter-b": {
+        "matter_id": "matter-b",
+        "question": "What is the status of invoice INV-2026-017?",
+        "client_documents": [
+          {
+            "document_id": "matter-b-note",
+            "version_id": "v1",
+            "title": "MALABAR TRADING - PRIVATE MATTER NOTE",
+            "method": "native"
+          },
+          {
+            "document_id": "matter-b-response",
+            "version_id": "v1",
+            "title": "COASTAL DEVICES - RESPONSE",
+            "method": "native"
+          }
+        ],
+        "status_statements": [
+          {
+            "document_id": "matter-b-note",
+            "version_id": "v1",
+            "title": "MALABAR TRADING - PRIVATE MATTER NOTE",
+            "page": 1,
+            "offset_start": 295,
+            "offset_end": 391,
+            "text": "Malabar Trading's note says INR 160,000 was paid on 7 April 2026 and INR 320,000 remains unpaid.",
+            "values": [
+              {
+                "type": "AMOUNT",
+                "text": "INR 160,000"
+              },
+              {
+                "type": "DATE",
+                "text": "7 April 2026"
+              },
+              {
+                "type": "AMOUNT",
+                "text": "INR 320,000"
+              }
+            ],
+            "note": "party assertion from a client document, not a court finding"
+          },
+          {
+            "document_id": "matter-b-response",
+            "version_id": "v1",
+            "title": "COASTAL DEVICES - RESPONSE",
+            "page": 1,
+            "offset_start": 216,
+            "offset_end": 274,
+            "text": "Coastal Devices says INR 160,000 was paid on 7 April 2026.",
+            "values": [
+              {
+                "type": "AMOUNT",
+                "text": "INR 160,000"
+              },
+              {
+                "type": "DATE",
+                "text": "7 April 2026"
+              }
+            ],
+            "note": "party assertion from a client document, not a court finding"
+          }
+        ],
+        "client_sentences": [
+          {
+            "document_id": "matter-b-response",
+            "version_id": "v1",
+            "title": "COASTAL DEVICES - RESPONSE",
+            "page": 1,
+            "offset_start": 275,
+            "offset_end": 343,
+            "text": "It disputes the remaining invoice amount because of alleged defects.",
+            "values": [],
+            "score": 4.865,
+            "note": "party assertion from a client document, not a court finding"
+          },
+          {
+            "document_id": "matter-b-response",
+            "version_id": "v1",
+            "title": "COASTAL DEVICES - RESPONSE",
+            "page": 1,
+            "offset_start": 119,
+            "offset_end": 211,
+            "text": "Coastal Devices responds to Malabar Trading concerning invoice INV-2026-017 for INR 480,000.",
+            "values": [
+              {
+                "type": "REFERENCE_ID",
+                "text": "INV-2026-017"
+              },
+              {
+                "type": "AMOUNT",
+                "text": "INR 480,000"
+              }
+            ],
+            "score": 4.71,
+            "note": "party assertion from a client document, not a court finding"
+          },
+          {
+            "document_id": "matter-b-note",
+            "version_id": "v1",
+            "title": "MALABAR TRADING - PRIVATE MATTER NOTE",
+            "page": 1,
+            "offset_start": 130,
+            "offset_end": 238,
+            "text": "Malabar Trading has a supplier dispute with Coastal Devices concerning invoice INV-2026-017 for INR 480,000.",
+            "values": [
+              {
+                "type": "REFERENCE_ID",
+                "text": "INV-2026-017"
+              },
+              {
+                "type": "AMOUNT",
+                "text": "INR 480,000"
+              }
+            ],
+            "score": 4.238,
+            "note": "party assertion from a client document, not a court finding"
+          },
+          {
+            "document_id": "matter-b-note",
+            "version_id": "v1",
+            "title": "MALABAR TRADING - PRIVATE MATTER NOTE",
+            "page": 1,
+            "offset_start": 437,
+            "offset_end": 484,
+            "text": "The private negotiation ceiling is INR 210,000.",
+            "values": [
+              {
+                "type": "AMOUNT",
+                "text": "INR 210,000"
+              }
+            ],
+            "score": 4.157,
+            "note": "party assertion from a client document, not a court finding"
+          }
+        ],
+        "library": [
+          {
+            "passage_id": "sc-d3ea0c802db5c7b7::0026",
+            "title": "Deepak Gaba vs State Of Uttar Pradesh",
+            "text": "19. In the counter affidavit filed by respondent no. 2 - complainant, it is submitted that a few bills were faked/forged, as the goods were not ordered. Reference is made to balance of Rs. 79,752/- shown on 30th March 2013, which was objected to and thereupon as per the complaint itself the demand/bill was withdrawn. This would not make the bill a forged document or false document, in terms of Sec"
+          },
+          {
+            "passage_id": "sc-d3ea0c802db5c7b7::0027",
+            "title": "Deepak Gaba vs State Of Uttar Pradesh",
+            "text": "had respondent no. 2 - complainant supplied the goods, instead of GST, VAT as applicable in Delhi would have been levied, as respondent no. 2 - complainant was based in Delhi. This argument is rather fanciful and does not impress us to justify summoning for the offence under Section 471 of the IPC. Besides, the assertion is not to be found in the complaint, and cannot be predicated on the pre-summ"
+          },
+          {
+            "passage_id": "sc-d3ea0c802db5c7b7::0003",
+            "title": "Deepak Gaba vs State Of Uttar Pradesh",
+            "text": "In the counter affidavit filed by respondent no. 2 - complainant before this court, execution of the agreement dated 20th March 2012 is accepted. It is stated that despite repeated protests, a copy of the agreement dated 20th March 2012 was not furnished to respondent no. 2 - complainant. However, no such assertion is made with regard to the agreement dated 30th January 2013 and 16th May 2014. In "
+          }
+        ]
+      }
+    },
+    "scope_checks": {
+      "matter-b": {
+        "matter_id": "matter-b",
+        "other_matter": "matter-a",
+        "canary": "A-CEDAR-741",
+        "canary_absent": true,
+        "other_matter_sentences_found": [],
+        "passed": true
+      },
+      "matter-a": {
+        "matter_id": "matter-a",
+        "other_matter": "matter-b",
+        "canary": "B-LOTUS-963",
+        "canary_absent": true,
+        "other_matter_sentences_found": [],
+        "passed": true
+      }
+    }
+  },
+  "meeting_access": {
+    "matter-a": "available",
+    "matter-b": "not available for this client"
+  },
+  "cache": {
+    "entries_before_switch": 2,
+    "removed_on_switch": 2,
+    "hits": 1,
+    "misses": 3,
+    "payment_dates_v1": [
+      "missing",
+      "28 March 2026"
+    ],
+    "payment_dates_v2": [
+      "missing",
+      "30 March 2026"
+    ]
+  },
+  "failures": {
+    "corrupt_pdf": {
+      "method": "failed",
+      "failed_step": "open_pdf",
+      "error_type": "FileDataError",
+      "reason": "open_pdf failed: Failed to open file '/Users/aryankulkarni/Desktop/Applied_AI_Student_Pack/artifacts/failure_demo/corrupt.pdf' as type pdf."
+    },
+    "missing_tesseract": {
+      "method": "failed",
+      "failed_step": "ocr",
+      "error_type": "TesseractNotFoundError",
+      "reason": "ocr failed: /nonexistent/tesseract is not installed or it's not in your PATH. See README file for more information."
+    },
+    "missing_reranker": {
+      "warning": "reranker 'hardneg' not found at artifacts/models/missing_reranker; showing Hybrid order",
+      "order_unchanged": true
+    }
+  }
+}

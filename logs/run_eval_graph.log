@@ -1,0 +1,61 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 12514.12it/s]
+graph: 94 nodes, 79 edges
+query view        off R@5  off MRR   on R@5   on MRR
+Q01   passage        1.00     0.20     1.00     0.20
+Q01   document       1.00     0.25     1.00     0.25
+Q07   passage        1.00     0.25     1.00     0.25
+Q07   document       1.00     1.00     1.00     1.00
+Q09   passage        1.00     1.00     1.00     1.00
+Q09   document       1.00     1.00     1.00     1.00
+
+example path: {
+  "section": "contract_act:s74",
+  "passage_id": "statute-contract-extract::0014",
+  "score": 3,
+  "from_query": false,
+  "via_documents": [
+    "sc-26aa2adfaf277f30",
+    "sc-2438a5933b0f5db1",
+    "sc-7e4e483983b04ca5"
+  ],
+  "heading": "74. Compensation for breach of contract where penalty stipulated for.—",
+  "heading_offsets": [
+    11960,
+    12030
+  ],
+  "mentions": [
+    {
+      "document_id": "sc-26aa2adfaf277f30",
+      "supports": [
+        {
+          "passage_id": "sc-26aa2adfaf277f30::0003",
+          "offset_start": 2933,
+          "offset_end": 3149,
+          "sentence": "In the view of the High Court, to forfeiture of a sum deposited by way of security for due performance of a contract, where the amount forfeited is not unreasonable, Section 74 of the Contract Act has no application."
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30::0003",
+          "offset_start": 3219,
+          "offset_end": 3939,
+          "sentence": "Balkishan Dass did not purport to overrule the previous \"trend of authorities\" to the effect that earnest money deposited by way of security for the due performance of a contract does not constitute penalty contemplated under Section 74 of the Indian Contract Act, that even if it be held that the security deposited in the case was a stipulation by way of penalty, the Government was entitled to receive from the plaintiff reasonable compensation not exceeding that amount, whether or not actual damage or loss was proved to have been caused, and that even in the absence of evidence to prove the actual damage or loss caused to the Government \"there were circumstances in the case with indicated that the amount of Rs."
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30::0006",
+          "offset_start": 6282,
+          "offset_end": 6799,
+          "sentence": "Section 74 of the Contract Act provides: When a contract has been broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the contract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, whether or not actual damage or loss is proved to have been caused thereby, to receive from the party who has broken the contract reasonable compensation not exceeding the amount so named or, as the case may be, the penalty stipulated for...."
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30::0006",
+          "offset_start": 6800,
+          "offset_end": 7056,
+          "sentence": "There is authority, no doubt coloured by the view which was taken in English cases, that Section 74 of the Contract Act has no application to cases of deposit for due performance of a contract which is stipulated to be forfeited for breach: Natesa Aiyar v."
+        },
+        {
+          "passage_id": "sc-26aa2adfaf277f30::0007",
+          "offset_start": 7369,
+          "offset_end": 7615,
+          "sentence": "526: Section 74 of the Indian Contract Act dea
+
+unsuccessful path attempt: 2026-12-25 21:04:11,014 unsuccessful path: contract_act:s56 (from ['sc-8fcec41b4f558d04']) has no text_in edge; the section is not in any supplied statute extract
+saved reports/graph_eval.json

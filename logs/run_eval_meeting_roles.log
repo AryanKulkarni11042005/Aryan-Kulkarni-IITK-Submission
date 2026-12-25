@@ -1,0 +1,43 @@
+Loading weights:   0%|          | 0/101 [00:00<?, ?it/s]Loading weights: 100%|██████████| 101/101 [00:00<00:00, 9629.80it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: distilroberta-base
+Key                         | Status     | 
+----------------------------+------------+-
+lm_head.layer_norm.weight   | UNEXPECTED | 
+lm_head.layer_norm.bias     | UNEXPECTED | 
+lm_head.bias                | UNEXPECTED | 
+roberta.pooler.dense.bias   | UNEXPECTED | 
+roberta.pooler.dense.weight | UNEXPECTED | 
+lm_head.dense.weight        | UNEXPECTED | 
+lm_head.dense.bias          | UNEXPECTED | 
+classifier.out_proj.bias    | MISSING    | 
+classifier.out_proj.weight  | MISSING    | 
+classifier.dense.weight     | MISSING    | 
+classifier.dense.bias       | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+[transformers] The new embeddings will be initialized from a multivariate normal distribution that has old embeddings' mean and covariance. As described in this article: https://nlp.stanford.edu/~johnhew/vocab-expansion.html. To disable this, use `mean_resizing=False`
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|██████████| 105/105 [00:00<00:00, 5812.05it/s]
+
+label                  support  init P  init R init F1    ft P    ft R   ft F1
+OTHER                       34    0.00    0.00    0.00    0.58    0.85    0.69
+FACT                        41    0.00    0.00    0.00    0.71    0.49    0.58
+LEGAL_REFERENCE             16    0.00    0.00    0.00    1.00    1.00    1.00
+LEGAL_INTERPRETATION        13    0.00    0.00    0.00    1.00    1.00    1.00
+DOCUMENT_STATUS             16    0.00    0.00    0.00    0.54    0.44    0.48
+ACTION_ITEM                 58    0.00    0.00    0.00    0.96    0.93    0.95
+DECISION                    37    0.00    0.00    0.00    0.72    0.70    0.71
+RECOMMENDATION              45    0.13    1.00    0.24    0.84    0.84    0.84
+OPEN_QUESTION               24    0.00    0.00    0.00    0.96    0.92    0.94
+RISK                        14    0.00    0.00    0.00    0.88    1.00    0.93
+SCHEDULED_EVENT             16    0.00    0.00    0.00    1.00    1.00    1.00
+DEADLINE                    23    0.00    0.00    0.00    0.92    1.00    0.96
+macro-F1                                        0.0196                  0.8404
+
+most common fine-tuned confusions:
+  FACT -> OTHER (7): legal-meeting-011 S002 Gauri: I was on the floor.
+  DOCUMENT_STATUS -> FACT (6): matter-a-meeting S004 Nisha: Neither document includes a court finding resolving that difference.
+  FACT -> DOCUMENT_STATUS (5): matter-a-meeting S005 Meera: The invoice total is INR 480,000.
+
+Saved reports/meeting_eval.json and predictions/meeting_public_eval_{initial,finetuned}.jsonl

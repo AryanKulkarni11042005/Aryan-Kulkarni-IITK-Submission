@@ -1,0 +1,2227 @@
+{
+  "k": 5,
+  "petition_question": {
+    "query_id": "Q10",
+    "question": "Find law on whether a disputed no-dues certificate prevents further payment claims or arbitration, where it is disputed that the certificate was voluntary and it is denied that the invoice was fully settled.",
+    "document_id": "matter-a-petition",
+    "version_id": "v1",
+    "triggers": [
+      {
+        "text": "The petitioner says a no-dues certiﬁcate signed on 29 March 2026 was demanded before\nrelease of the remaining payment.",
+        "page": 1,
+        "offset_start": 492,
+        "offset_end": 610,
+        "cues": [
+          "demanded",
+          "no-dues"
+        ]
+      },
+      {
+        "text": "It disputes that the certiﬁcate was voluntary and denies that\nthe invoice was fully settled.",
+        "page": 1,
+        "offset_start": 611,
+        "offset_end": 703,
+        "cues": [
+          "disputes",
+          "denies",
+          "voluntary"
+        ]
+      },
+      {
+        "text": "The petitioner requests research on whether a disputed no-dues certiﬁcate prevents further\npayment claims or arbitration.",
+        "page": 1,
+        "offset_start": 708,
+        "offset_end": 829,
+        "cues": [
+          "requests research",
+          "whether",
+          "no-dues",
+          "arbitration"
+        ]
+      }
+    ]
+  },
+  "misleading_match_candidates": [
+    {
+      "passage_id": "sc-ab2a746e4d3deaf9::0031",
+      "hybrid_rank": 5,
+      "shared_words": [
+        "arbitration",
+        "certificate",
+        "claims",
+        "fully",
+        "payment",
+        "settled"
+      ],
+      "text": "When a contract has been fully performed, there is a discharge of the contract by performance, and the contract comes to an end. In regard to such a discharged contract, nothing remains - neither any right to seek performance nor any obligation to perform. In short, there cannot be any dispute. Cons"
+    },
+    {
+      "passage_id": "sc-d49d61fc4803b680::0006",
+      "hybrid_rank": 4,
+      "shared_words": [
+        "arbitration",
+        "certificate",
+        "claims",
+        "dues"
+      ],
+      "text": "6.0 Submitted to appoint arbitrator/s for the four contract packages at para 1.0 above, please.\" The appellant thereafter by its letter dated 13th February, 1992 replied thereto stating: \"My client acting upon the notice, though defective, takes it that all your claims are disputed ones and hence ar"
+    },
+    {
+      "passage_id": "sc-d49d61fc4803b680::0019",
+      "hybrid_rank": 14,
+      "shared_words": [
+        "arbitration",
+        "claims",
+        "payment",
+        "settled"
+      ],
+      "text": "The full and final satisfaction was acknowledged by a separate receipt in writing. In that situation the following finding was recorded: \"Thus there is accord and satisfaction by final settlement of the claims. The subsequent allegation of coercion is an afterthought and a devise to get over the set"
+    }
+  ],
+  "document_level": {
+    "rule": "Results are deduplicated by document_id, keeping the highest-ranked passage of each document, before taking the top 5. A result matches a reference when document_id is equal. Each reference document is counted once.",
+    "queries": {
+      "Q01": {
+        "sparse": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.3333333333333333,
+          "top5_document_ids": [
+            "sc-26aa2adfaf277f30",
+            "sc-7e4e483983b04ca5",
+            "sc-796c056cd27c4167",
+            "sc-2438a5933b0f5db1",
+            "sc-1de9278f634d1c5c"
+          ],
+          "top5_passage_ids": [
+            "sc-26aa2adfaf277f30::0007",
+            "sc-7e4e483983b04ca5::0012",
+            "sc-796c056cd27c4167::0023",
+            "sc-2438a5933b0f5db1::0059",
+            "sc-1de9278f634d1c5c::0016"
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": "2005-12-31",
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 2719,
+            "excluded_missing_metadata": 30,
+            "kept": 3160
+          },
+          "latency_ms": 14.6
+        },
+        "dense": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.25,
+          "top5_document_ids": [
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-7e4e483983b04ca5",
+            "sc-796c056cd27c4167",
+            "sc-c99fe723734e332b"
+          ],
+          "top5_passage_ids": [
+            "sc-2438a5933b0f5db1::0080",
+            "sc-26aa2adfaf277f30::0007",
+            "sc-7e4e483983b04ca5::0012",
+            "sc-796c056cd27c4167::0025",
+            "sc-c99fe723734e332b::0020"
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": "2005-12-31",
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 2719,
+            "excluded_missing_metadata": 30,
+            "kept": 3160
+          },
+          "latency_ms": 16.7
+        },
+        "hybrid": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.25,
+          "top5_document_ids": [
+            "sc-26aa2adfaf277f30",
+            "sc-7e4e483983b04ca5",
+            "sc-2438a5933b0f5db1",
+            "sc-796c056cd27c4167"
+          ],
+          "top5_passage_ids": [
+            "sc-26aa2adfaf277f30::0007",
+            "sc-7e4e483983b04ca5::0012",
+            "sc-2438a5933b0f5db1::0080",
+            "sc-796c056cd27c4167::0023"
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": "2005-12-31",
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 2719,
+            "excluded_missing_metadata": 30,
+            "kept": 3160
+          },
+          "latency_ms": 25.8
+        }
+      },
+      "Q02": {
+        "sparse": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.25,
+          "top5_document_ids": [
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-796c056cd27c4167",
+            "sc-7e4e483983b04ca5"
+          ],
+          "top5_passage_ids": [
+            "sc-2438a5933b0f5db1::0056",
+            "sc-26aa2adfaf277f30::0012",
+            "sc-796c056cd27c4167::0024",
+            "sc-7e4e483983b04ca5::0011"
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": "2005-12-31",
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 2719,
+            "excluded_missing_metadata": 30,
+            "kept": 3160
+          },
+          "latency_ms": 18.8
+        },
+        "dense": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.3333333333333333,
+          "top5_document_ids": [
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-7e4e483983b04ca5",
+            "sc-796c056cd27c4167"
+          ],
+          "top5_passage_ids": [
+            "sc-2438a5933b0f5db1::0081",
+            "sc-26aa2adfaf277f30::0012",
+            "sc-7e4e483983b04ca5::0017",
+            "sc-796c056cd27c4167::0024"
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": "2005-12-31",
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 2719,
+            "excluded_missing_metadata": 30,
+            "kept": 3160
+          },
+          "latency_ms": 17.9
+        },
+        "hybrid": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.25,
+          "top5_document_ids": [
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-796c056cd27c4167",
+            "sc-7e4e483983b04ca5"
+          ],
+          "top5_passage_ids": [
+            "sc-2438a5933b0f5db1::0056",
+            "sc-26aa2adfaf277f30::0012",
+            "sc-796c056cd27c4167::0024",
+            "sc-7e4e483983b04ca5::0017"
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": "2005-12-31",
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 2719,
+            "excluded_missing_metadata": 30,
+            "kept": 3160
+          },
+          "latency_ms": 29.3
+        }
+      },
+      "Q03": {
+        "sparse": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_document_ids": [
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-796c056cd27c4167",
+            "sc-7e4e483983b04ca5"
+          ],
+          "top5_passage_ids": [
+            "sc-2438a5933b0f5db1::0085",
+            "sc-26aa2adfaf277f30::0012",
+            "sc-796c056cd27c4167::0021",
+            "sc-7e4e483983b04ca5::0016"
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": "2005-12-31",
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 2719,
+            "excluded_missing_metadata": 30,
+            "kept": 3160
+          },
+          "latency_ms": 22.5
+        },
+        "dense": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "top5_document_ids": [
+            "sc-26aa2adfaf277f30",
+            "sc-2438a5933b0f5db1",
+            "sc-7e4e483983b04ca5",
+            "sc-796c056cd27c4167",
+            "sc-d23901aaee6e01cd"
+          ],
+          "top5_passage_ids": [
+            "sc-26aa2adfaf277f30::0012",
+            "sc-2438a5933b0f5db1::0085",
+            "sc-7e4e483983b04ca5::0003",
+            "sc-796c056cd27c4167::0030",
+            "sc-d23901aaee6e01cd::0001"
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": "2005-12-31",
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 2719,
+            "excluded_missing_metadata": 30,
+            "kept": 3160
+          },
+          "latency_ms": 19.0
+        },
+        "hybrid": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_document_ids": [
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-7e4e483983b04ca5",
+            "sc-d23901aaee6e01cd",
+            "sc-796c056cd27c4167"
+          ],
+          "top5_passage_ids": [
+            "sc-2438a5933b0f5db1::0085",
+            "sc-26aa2adfaf277f30::0012",
+            "sc-7e4e483983b04ca5::0016",
+            "sc-d23901aaee6e01cd::0001",
+            "sc-796c056cd27c4167::0021"
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": "2005-12-31",
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 2719,
+            "excluded_missing_metadata": 30,
+            "kept": 3160
+          },
+          "latency_ms": 33.2
+        }
+      },
+      "Q04": {
+        "sparse": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "top5_document_ids": [
+            "sc-ab2a746e4d3deaf9",
+            "sc-efbf193a24e75f12",
+            "sc-d49d61fc4803b680"
+          ],
+          "top5_passage_ids": [
+            "sc-ab2a746e4d3deaf9::0049",
+            "sc-efbf193a24e75f12::0013",
+            "sc-d49d61fc4803b680::0001"
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": null,
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 0,
+            "excluded_missing_metadata": 30,
+            "kept": 5879
+          },
+          "latency_ms": 21.0
+        },
+        "dense": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_document_ids": [
+            "sc-efbf193a24e75f12",
+            "sc-ab2a746e4d3deaf9",
+            "sc-d49d61fc4803b680",
+            "sc-4c4284c9c3e39208",
+            "sc-2438a5933b0f5db1"
+          ],
+          "top5_passage_ids": [
+            "sc-efbf193a24e75f12::0013",
+            "sc-ab2a746e4d3deaf9::0047",
+            "sc-d49d61fc4803b680::0021",
+            "sc-4c4284c9c3e39208::0003",
+            "sc-2438a5933b0f5db1::0089"
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": null,
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 0,
+            "excluded_missing_metadata": 30,
+            "kept": 5879
+          },
+          "latency_ms": 17.5
+        },
+        "hybrid": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_document_ids": [
+            "sc-efbf193a24e75f12",
+            "sc-ab2a746e4d3deaf9",
+            "sc-d49d61fc4803b680",
+            "sc-4c4284c9c3e39208"
+          ],
+          "top5_passage_ids": [
+            "sc-efbf193a24e75f12::0013",
+            "sc-ab2a746e4d3deaf9::0049",
+            "sc-d49d61fc4803b680::0010",
+            "sc-4c4284c9c3e39208::0003"
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": null,
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 0,
+            "excluded_missing_metadata": 30,
+            "kept": 5879
+          },
+          "latency_ms": 35.7
+        }
+      },
+      "Q05": {
+        "sparse": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_document_ids": [
+            "sc-4c4284c9c3e39208",
+            "sc-d49d61fc4803b680",
+            "sc-1efc9b85b708eafe",
+            "sc-2438a5933b0f5db1",
+            "sc-71a194b827fe7b96"
+          ],
+          "top5_passage_ids": [
+            "sc-4c4284c9c3e39208::0008",
+            "sc-d49d61fc4803b680::0018",
+            "sc-1efc9b85b708eafe::0016",
+            "sc-2438a5933b0f5db1::0073",
+            "sc-71a194b827fe7b96::0027"
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": "2005-12-31",
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 2719,
+            "excluded_missing_metadata": 30,
+            "kept": 3160
+          },
+          "latency_ms": 19.4
+        },
+        "dense": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_document_ids": [
+            "sc-4c4284c9c3e39208",
+            "sc-d49d61fc4803b680",
+            "sc-2438a5933b0f5db1",
+            "sc-f779aac6b4d00d4a",
+            "sc-52db978f071281c1"
+          ],
+          "top5_passage_ids": [
+            "sc-4c4284c9c3e39208::0008",
+            "sc-d49d61fc4803b680::0015",
+            "sc-2438a5933b0f5db1::0089",
+            "sc-f779aac6b4d00d4a::0010",
+            "sc-52db978f071281c1::0002"
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": "2005-12-31",
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 2719,
+            "excluded_missing_metadata": 30,
+            "kept": 3160
+          },
+          "latency_ms": 16.2
+        },
+        "hybrid": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_document_ids": [
+            "sc-4c4284c9c3e39208",
+            "sc-d49d61fc4803b680",
+            "sc-f779aac6b4d00d4a",
+            "sc-71a194b827fe7b96",
+            "sc-136cc12d6adecfe4"
+          ],
+          "top5_passage_ids": [
+            "sc-4c4284c9c3e39208::0008",
+            "sc-d49d61fc4803b680::0015",
+            "sc-f779aac6b4d00d4a::0013",
+            "sc-71a194b827fe7b96::0027",
+            "sc-136cc12d6adecfe4::0001"
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": "2005-12-31",
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 2719,
+            "excluded_missing_metadata": 30,
+            "kept": 3160
+          },
+          "latency_ms": 33.5
+        }
+      },
+      "Q06": {
+        "sparse": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_document_ids": [
+            "sc-abaf0e20b5b849c1",
+            "sc-2a0201a6338e4e2f",
+            "sc-d49d61fc4803b680",
+            "sc-45e5c37cca63743f",
+            "sc-f62189e6648a7486"
+          ],
+          "top5_passage_ids": [
+            "sc-abaf0e20b5b849c1::0047",
+            "sc-2a0201a6338e4e2f::0008",
+            "sc-d49d61fc4803b680::0017",
+            "sc-45e5c37cca63743f::0092",
+            "sc-f62189e6648a7486::0006"
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": null,
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 0,
+            "excluded_missing_metadata": 30,
+            "kept": 5879
+          },
+          "latency_ms": 16.5
+        },
+        "dense": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_document_ids": [
+            "sc-abaf0e20b5b849c1",
+            "sc-f779aac6b4d00d4a",
+            "sc-ab2a746e4d3deaf9",
+            "sc-2a0201a6338e4e2f",
+            "sc-52db978f071281c1"
+          ],
+          "top5_passage_ids": [
+            "sc-abaf0e20b5b849c1::0050",
+            "sc-f779aac6b4d00d4a::0013",
+            "sc-ab2a746e4d3deaf9::0012",
+            "sc-2a0201a6338e4e2f::0008",
+            "sc-52db978f071281c1::0007"
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": null,
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 0,
+            "excluded_missing_metadata": 30,
+            "kept": 5879
+          },
+          "latency_ms": 17.1
+        },
+        "hybrid": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_document_ids": [
+            "sc-abaf0e20b5b849c1",
+            "sc-2a0201a6338e4e2f",
+            "sc-4c4284c9c3e39208",
+            "sc-f779aac6b4d00d4a",
+            "sc-ab2a746e4d3deaf9"
+          ],
+          "top5_passage_ids": [
+            "sc-abaf0e20b5b849c1::0048",
+            "sc-2a0201a6338e4e2f::0008",
+            "sc-4c4284c9c3e39208::0005",
+            "sc-f779aac6b4d00d4a::0020",
+            "sc-ab2a746e4d3deaf9::0012"
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": null,
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 0,
+            "excluded_missing_metadata": 30,
+            "kept": 5879
+          },
+          "latency_ms": 30.6
+        }
+      },
+      "Q07": {
+        "sparse": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_document_ids": [
+            "sc-8fcec41b4f558d04",
+            "sc-03d72be4fab2889e",
+            "sc-e81b93f8b137786f",
+            "sc-af6eccb2791bee1c",
+            "sc-e091b892fd595c25"
+          ],
+          "top5_passage_ids": [
+            "sc-8fcec41b4f558d04::0020",
+            "sc-03d72be4fab2889e::0047",
+            "sc-e81b93f8b137786f::0005",
+            "sc-af6eccb2791bee1c::0024",
+            "sc-e091b892fd595c25::0004"
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": "2005-12-31",
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 2719,
+            "excluded_missing_metadata": 30,
+            "kept": 3160
+          },
+          "latency_ms": 14.3
+        },
+        "dense": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_document_ids": [
+            "sc-8fcec41b4f558d04",
+            "sc-03d72be4fab2889e",
+            "sc-46177ea269acd6e5",
+            "sc-dbf4fc5fb3102d53",
+            "sc-eca0bff456758075"
+          ],
+          "top5_passage_ids": [
+            "sc-8fcec41b4f558d04::0017",
+            "sc-03d72be4fab2889e::0011",
+            "sc-46177ea269acd6e5::0043",
+            "sc-dbf4fc5fb3102d53::0041",
+            "sc-eca0bff456758075::0005"
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": "2005-12-31",
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 2719,
+            "excluded_missing_metadata": 30,
+            "kept": 3160
+          },
+          "latency_ms": 15.7
+        },
+        "hybrid": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_document_ids": [
+            "sc-8fcec41b4f558d04",
+            "sc-03d72be4fab2889e",
+            "sc-4ac8e2ee879b7a76"
+          ],
+          "top5_passage_ids": [
+            "sc-8fcec41b4f558d04::0020",
+            "sc-03d72be4fab2889e::0064",
+            "sc-4ac8e2ee879b7a76::0004"
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": "2005-12-31",
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 2719,
+            "excluded_missing_metadata": 30,
+            "kept": 3160
+          },
+          "latency_ms": 25.9
+        }
+      },
+      "Q08": {
+        "sparse": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_document_ids": [
+            "sc-cda23a965265eca6",
+            "sc-f779aac6b4d00d4a",
+            "sc-6bad088d09bc41c0",
+            "sc-649bcb272dd36a69",
+            "sc-4c4284c9c3e39208"
+          ],
+          "top5_passage_ids": [
+            "sc-cda23a965265eca6::0014",
+            "sc-f779aac6b4d00d4a::0020",
+            "sc-6bad088d09bc41c0::0036",
+            "sc-649bcb272dd36a69::0023",
+            "sc-4c4284c9c3e39208::0006"
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": "2005-12-31",
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 2719,
+            "excluded_missing_metadata": 30,
+            "kept": 3160
+          },
+          "latency_ms": 15.0
+        },
+        "dense": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_document_ids": [
+            "sc-cda23a965265eca6",
+            "sc-71a194b827fe7b96",
+            "sc-8dc1834aef48911f",
+            "sc-2438a5933b0f5db1",
+            "sc-d49d61fc4803b680"
+          ],
+          "top5_passage_ids": [
+            "sc-cda23a965265eca6::0014",
+            "sc-71a194b827fe7b96::0039",
+            "sc-8dc1834aef48911f::0025",
+            "sc-2438a5933b0f5db1::0008",
+            "sc-d49d61fc4803b680::0022"
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": "2005-12-31",
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 2719,
+            "excluded_missing_metadata": 30,
+            "kept": 3160
+          },
+          "latency_ms": 15.6
+        },
+        "hybrid": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_document_ids": [
+            "sc-cda23a965265eca6",
+            "sc-f779aac6b4d00d4a",
+            "sc-71a194b827fe7b96",
+            "sc-4c4284c9c3e39208",
+            "sc-d49d61fc4803b680"
+          ],
+          "top5_passage_ids": [
+            "sc-cda23a965265eca6::0014",
+            "sc-f779aac6b4d00d4a::0020",
+            "sc-71a194b827fe7b96::0039",
+            "sc-4c4284c9c3e39208::0006",
+            "sc-d49d61fc4803b680::0023"
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": "2005-12-31",
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 2719,
+            "excluded_missing_metadata": 30,
+            "kept": 3160
+          },
+          "latency_ms": 25.6
+        }
+      },
+      "Q09": {
+        "sparse": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_document_ids": [
+            "statute-contract-extract",
+            "statute-arbitration-extract",
+            "statute-limitation-extract"
+          ],
+          "top5_passage_ids": [
+            "statute-contract-extract::0014",
+            "statute-arbitration-extract::0004",
+            "statute-limitation-extract::0002"
+          ],
+          "filter_report": {
+            "filters": {
+              "court": null,
+              "decision_date_to": null,
+              "document_type": "statutory_extract"
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 5879,
+            "excluded_missing_metadata": 0,
+            "kept": 30
+          },
+          "latency_ms": 23.3
+        },
+        "dense": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_document_ids": [
+            "statute-contract-extract",
+            "statute-limitation-extract",
+            "statute-arbitration-extract"
+          ],
+          "top5_passage_ids": [
+            "statute-contract-extract::0002",
+            "statute-limitation-extract::0001",
+            "statute-arbitration-extract::0000"
+          ],
+          "filter_report": {
+            "filters": {
+              "court": null,
+              "decision_date_to": null,
+              "document_type": "statutory_extract"
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 5879,
+            "excluded_missing_metadata": 0,
+            "kept": 30
+          },
+          "latency_ms": 16.9
+        },
+        "hybrid": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_document_ids": [
+            "statute-contract-extract",
+            "statute-limitation-extract",
+            "statute-arbitration-extract"
+          ],
+          "top5_passage_ids": [
+            "statute-contract-extract::0014",
+            "statute-limitation-extract::0001",
+            "statute-arbitration-extract::0003"
+          ],
+          "filter_report": {
+            "filters": {
+              "court": null,
+              "decision_date_to": null,
+              "document_type": "statutory_extract"
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 5879,
+            "excluded_missing_metadata": 0,
+            "kept": 30
+          },
+          "latency_ms": 35.8
+        }
+      },
+      "Q10": {
+        "sparse": {
+          "recall_at_5": 0.5,
+          "mrr_at_5": 0.5,
+          "top5_document_ids": [
+            "sc-2438a5933b0f5db1",
+            "sc-ab2a746e4d3deaf9",
+            "sc-1960f26d3bf0e07d",
+            "sc-d49d61fc4803b680",
+            "sc-c99fe723734e332b"
+          ],
+          "top5_passage_ids": [
+            "sc-2438a5933b0f5db1::0089",
+            "sc-ab2a746e4d3deaf9::0031",
+            "sc-1960f26d3bf0e07d::0013",
+            "sc-d49d61fc4803b680::0006",
+            "sc-c99fe723734e332b::0034"
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": null,
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 0,
+            "excluded_missing_metadata": 30,
+            "kept": 5879
+          },
+          "latency_ms": 34.9
+        },
+        "dense": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_document_ids": [
+            "sc-efbf193a24e75f12",
+            "sc-4c4284c9c3e39208",
+            "sc-ab2a746e4d3deaf9",
+            "sc-abaf0e20b5b849c1",
+            "sc-d49d61fc4803b680"
+          ],
+          "top5_passage_ids": [
+            "sc-efbf193a24e75f12::0015",
+            "sc-4c4284c9c3e39208::0003",
+            "sc-ab2a746e4d3deaf9::0047",
+            "sc-abaf0e20b5b849c1::0030",
+            "sc-d49d61fc4803b680::0030"
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": null,
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 0,
+            "excluded_missing_metadata": 30,
+            "kept": 5879
+          },
+          "latency_ms": 16.0
+        },
+        "hybrid": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_document_ids": [
+            "sc-ab2a746e4d3deaf9",
+            "sc-2438a5933b0f5db1",
+            "sc-d49d61fc4803b680",
+            "sc-efbf193a24e75f12",
+            "sc-4c4284c9c3e39208"
+          ],
+          "top5_passage_ids": [
+            "sc-ab2a746e4d3deaf9::0051",
+            "sc-2438a5933b0f5db1::0089",
+            "sc-d49d61fc4803b680::0006",
+            "sc-efbf193a24e75f12::0013",
+            "sc-4c4284c9c3e39208::0003"
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": null,
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 0,
+            "excluded_missing_metadata": 30,
+            "kept": 5879
+          },
+          "latency_ms": 45.7
+        }
+      }
+    },
+    "averages": {
+      "sparse": {
+        "recall_at_5": 0.95,
+        "mrr_at_5": 0.7583333333333333
+      },
+      "dense": {
+        "recall_at_5": 1.0,
+        "mrr_at_5": 0.8083333333333332
+      },
+      "hybrid": {
+        "recall_at_5": 1.0,
+        "mrr_at_5": 0.85
+      }
+    }
+  },
+  "passage_level": {
+    "rule": "No deduplication. A result matches a reference when document_id and text_sha256 are equal and the character overlap of [offset_start, offset_end) covers at least 0.5 of the reference span. Each reference is counted once.",
+    "min_overlap": 0.5,
+    "queries": {
+      "Q01": {
+        "sparse": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.3333333333333333,
+          "top5_document_ids": [
+            "sc-26aa2adfaf277f30",
+            "sc-7e4e483983b04ca5",
+            "sc-796c056cd27c4167",
+            "sc-2438a5933b0f5db1",
+            "sc-2438a5933b0f5db1"
+          ],
+          "top5_passage_ids": [
+            "sc-26aa2adfaf277f30::0007",
+            "sc-7e4e483983b04ca5::0012",
+            "sc-796c056cd27c4167::0023",
+            "sc-2438a5933b0f5db1::0059",
+            "sc-2438a5933b0f5db1::0080"
+          ],
+          "missed_references": [],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": "2005-12-31",
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 2719,
+            "excluded_missing_metadata": 30,
+            "kept": 3160
+          },
+          "latency_ms": 14.4
+        },
+        "dense": {
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "top5_document_ids": [
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-7e4e483983b04ca5",
+            "sc-796c056cd27c4167",
+            "sc-26aa2adfaf277f30"
+          ],
+          "top5_passage_ids": [
+            "sc-2438a5933b0f5db1::0080",
+            "sc-26aa2adfaf277f30::0007",
+            "sc-7e4e483983b04ca5::0012",
+            "sc-796c056cd27c4167::0025",
+            "sc-26aa2adfaf277f30::0006"
+          ],
+          "missed_references": [
+            0
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": "2005-12-31",
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 2719,
+            "excluded_missing_metadata": 30,
+            "kept": 3160
+          },
+          "latency_ms": 13.8
+        },
+        "hybrid": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.2,
+          "top5_document_ids": [
+            "sc-26aa2adfaf277f30",
+            "sc-7e4e483983b04ca5",
+            "sc-2438a5933b0f5db1",
+            "sc-2438a5933b0f5db1",
+            "sc-796c056cd27c4167"
+          ],
+          "top5_passage_ids": [
+            "sc-26aa2adfaf277f30::0007",
+            "sc-7e4e483983b04ca5::0012",
+            "sc-2438a5933b0f5db1::0080",
+            "sc-2438a5933b0f5db1::0059",
+            "sc-796c056cd27c4167::0023"
+          ],
+          "missed_references": [],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": "2005-12-31",
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 2719,
+            "excluded_missing_metadata": 30,
+            "kept": 3160
+          },
+          "latency_ms": 25.1
+        }
+      },
+      "Q02": {
+        "sparse": {
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "top5_document_ids": [
+            "sc-2438a5933b0f5db1",
+            "sc-2438a5933b0f5db1",
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-796c056cd27c4167"
+          ],
+          "top5_passage_ids": [
+            "sc-2438a5933b0f5db1::0056",
+            "sc-2438a5933b0f5db1::0080",
+            "sc-2438a5933b0f5db1::0057",
+            "sc-26aa2adfaf277f30::0012",
+            "sc-796c056cd27c4167::0024"
+          ],
+          "missed_references": [
+            0
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": "2005-12-31",
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 2719,
+            "excluded_missing_metadata": 30,
+            "kept": 3160
+          },
+          "latency_ms": 19.8
+        },
+        "dense": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.3333333333333333,
+          "top5_document_ids": [
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-7e4e483983b04ca5",
+            "sc-2438a5933b0f5db1",
+            "sc-2438a5933b0f5db1"
+          ],
+          "top5_passage_ids": [
+            "sc-2438a5933b0f5db1::0081",
+            "sc-26aa2adfaf277f30::0012",
+            "sc-7e4e483983b04ca5::0017",
+            "sc-2438a5933b0f5db1::0085",
+            "sc-2438a5933b0f5db1::0056"
+          ],
+          "missed_references": [],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": "2005-12-31",
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 2719,
+            "excluded_missing_metadata": 30,
+            "kept": 3160
+          },
+          "latency_ms": 14.5
+        },
+        "hybrid": {
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "top5_document_ids": [
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-2438a5933b0f5db1",
+            "sc-2438a5933b0f5db1",
+            "sc-2438a5933b0f5db1"
+          ],
+          "top5_passage_ids": [
+            "sc-2438a5933b0f5db1::0056",
+            "sc-26aa2adfaf277f30::0012",
+            "sc-2438a5933b0f5db1::0057",
+            "sc-2438a5933b0f5db1::0081",
+            "sc-2438a5933b0f5db1::0079"
+          ],
+          "missed_references": [
+            0
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": "2005-12-31",
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 2719,
+            "excluded_missing_metadata": 30,
+            "kept": 3160
+          },
+          "latency_ms": 30.9
+        }
+      },
+      "Q03": {
+        "sparse": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_document_ids": [
+            "sc-2438a5933b0f5db1",
+            "sc-2438a5933b0f5db1",
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-2438a5933b0f5db1"
+          ],
+          "top5_passage_ids": [
+            "sc-2438a5933b0f5db1::0085",
+            "sc-2438a5933b0f5db1::0054",
+            "sc-2438a5933b0f5db1::0093",
+            "sc-26aa2adfaf277f30::0012",
+            "sc-2438a5933b0f5db1::0053"
+          ],
+          "missed_references": [],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": "2005-12-31",
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 2719,
+            "excluded_missing_metadata": 30,
+            "kept": 3160
+          },
+          "latency_ms": 21.5
+        },
+        "dense": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5,
+          "top5_document_ids": [
+            "sc-26aa2adfaf277f30",
+            "sc-2438a5933b0f5db1",
+            "sc-7e4e483983b04ca5",
+            "sc-7e4e483983b04ca5",
+            "sc-2438a5933b0f5db1"
+          ],
+          "top5_passage_ids": [
+            "sc-26aa2adfaf277f30::0012",
+            "sc-2438a5933b0f5db1::0085",
+            "sc-7e4e483983b04ca5::0003",
+            "sc-7e4e483983b04ca5::0016",
+            "sc-2438a5933b0f5db1::0053"
+          ],
+          "missed_references": [],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": "2005-12-31",
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 2719,
+            "excluded_missing_metadata": 30,
+            "kept": 3160
+          },
+          "latency_ms": 15.2
+        },
+        "hybrid": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_document_ids": [
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-2438a5933b0f5db1",
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30"
+          ],
+          "top5_passage_ids": [
+            "sc-2438a5933b0f5db1::0085",
+            "sc-26aa2adfaf277f30::0012",
+            "sc-2438a5933b0f5db1::0054",
+            "sc-2438a5933b0f5db1::0053",
+            "sc-26aa2adfaf277f30::0011"
+          ],
+          "missed_references": [],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": "2005-12-31",
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 2719,
+            "excluded_missing_metadata": 30,
+            "kept": 3160
+          },
+          "latency_ms": 35.4
+        }
+      },
+      "Q04": {
+        "sparse": {
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "top5_document_ids": [
+            "sc-ab2a746e4d3deaf9",
+            "sc-efbf193a24e75f12",
+            "sc-efbf193a24e75f12",
+            "sc-ab2a746e4d3deaf9",
+            "sc-ab2a746e4d3deaf9"
+          ],
+          "top5_passage_ids": [
+            "sc-ab2a746e4d3deaf9::0049",
+            "sc-efbf193a24e75f12::0013",
+            "sc-efbf193a24e75f12::0015",
+            "sc-ab2a746e4d3deaf9::0047",
+            "sc-ab2a746e4d3deaf9::0046"
+          ],
+          "missed_references": [
+            0
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": null,
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 0,
+            "excluded_missing_metadata": 30,
+            "kept": 5879
+          },
+          "latency_ms": 22.8
+        },
+        "dense": {
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "top5_document_ids": [
+            "sc-efbf193a24e75f12",
+            "sc-efbf193a24e75f12",
+            "sc-efbf193a24e75f12",
+            "sc-efbf193a24e75f12",
+            "sc-ab2a746e4d3deaf9"
+          ],
+          "top5_passage_ids": [
+            "sc-efbf193a24e75f12::0013",
+            "sc-efbf193a24e75f12::0015",
+            "sc-efbf193a24e75f12::0012",
+            "sc-efbf193a24e75f12::0009",
+            "sc-ab2a746e4d3deaf9::0047"
+          ],
+          "missed_references": [
+            0
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": null,
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 0,
+            "excluded_missing_metadata": 30,
+            "kept": 5879
+          },
+          "latency_ms": 15.5
+        },
+        "hybrid": {
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "top5_document_ids": [
+            "sc-efbf193a24e75f12",
+            "sc-efbf193a24e75f12",
+            "sc-ab2a746e4d3deaf9",
+            "sc-ab2a746e4d3deaf9",
+            "sc-efbf193a24e75f12"
+          ],
+          "top5_passage_ids": [
+            "sc-efbf193a24e75f12::0013",
+            "sc-efbf193a24e75f12::0015",
+            "sc-ab2a746e4d3deaf9::0049",
+            "sc-ab2a746e4d3deaf9::0047",
+            "sc-efbf193a24e75f12::0012"
+          ],
+          "missed_references": [
+            0
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": null,
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 0,
+            "excluded_missing_metadata": 30,
+            "kept": 5879
+          },
+          "latency_ms": 32.8
+        }
+      },
+      "Q05": {
+        "sparse": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_document_ids": [
+            "sc-4c4284c9c3e39208",
+            "sc-4c4284c9c3e39208",
+            "sc-d49d61fc4803b680",
+            "sc-4c4284c9c3e39208",
+            "sc-d49d61fc4803b680"
+          ],
+          "top5_passage_ids": [
+            "sc-4c4284c9c3e39208::0008",
+            "sc-4c4284c9c3e39208::0007",
+            "sc-d49d61fc4803b680::0018",
+            "sc-4c4284c9c3e39208::0002",
+            "sc-d49d61fc4803b680::0016"
+          ],
+          "missed_references": [],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": "2005-12-31",
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 2719,
+            "excluded_missing_metadata": 30,
+            "kept": 3160
+          },
+          "latency_ms": 23.0
+        },
+        "dense": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_document_ids": [
+            "sc-4c4284c9c3e39208",
+            "sc-4c4284c9c3e39208",
+            "sc-d49d61fc4803b680",
+            "sc-4c4284c9c3e39208",
+            "sc-2438a5933b0f5db1"
+          ],
+          "top5_passage_ids": [
+            "sc-4c4284c9c3e39208::0008",
+            "sc-4c4284c9c3e39208::0003",
+            "sc-d49d61fc4803b680::0015",
+            "sc-4c4284c9c3e39208::0007",
+            "sc-2438a5933b0f5db1::0089"
+          ],
+          "missed_references": [],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": "2005-12-31",
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 2719,
+            "excluded_missing_metadata": 30,
+            "kept": 3160
+          },
+          "latency_ms": 14.7
+        },
+        "hybrid": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_document_ids": [
+            "sc-4c4284c9c3e39208",
+            "sc-4c4284c9c3e39208",
+            "sc-d49d61fc4803b680",
+            "sc-d49d61fc4803b680",
+            "sc-4c4284c9c3e39208"
+          ],
+          "top5_passage_ids": [
+            "sc-4c4284c9c3e39208::0008",
+            "sc-4c4284c9c3e39208::0007",
+            "sc-d49d61fc4803b680::0015",
+            "sc-d49d61fc4803b680::0018",
+            "sc-4c4284c9c3e39208::0002"
+          ],
+          "missed_references": [],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": "2005-12-31",
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 2719,
+            "excluded_missing_metadata": 30,
+            "kept": 3160
+          },
+          "latency_ms": 29.9
+        }
+      },
+      "Q06": {
+        "sparse": {
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "top5_document_ids": [
+            "sc-abaf0e20b5b849c1",
+            "sc-abaf0e20b5b849c1",
+            "sc-abaf0e20b5b849c1",
+            "sc-abaf0e20b5b849c1",
+            "sc-abaf0e20b5b849c1"
+          ],
+          "top5_passage_ids": [
+            "sc-abaf0e20b5b849c1::0047",
+            "sc-abaf0e20b5b849c1::0048",
+            "sc-abaf0e20b5b849c1::0052",
+            "sc-abaf0e20b5b849c1::0024",
+            "sc-abaf0e20b5b849c1::0054"
+          ],
+          "missed_references": [
+            0
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": null,
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 0,
+            "excluded_missing_metadata": 30,
+            "kept": 5879
+          },
+          "latency_ms": 18.6
+        },
+        "dense": {
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "top5_document_ids": [
+            "sc-abaf0e20b5b849c1",
+            "sc-abaf0e20b5b849c1",
+            "sc-abaf0e20b5b849c1",
+            "sc-abaf0e20b5b849c1",
+            "sc-f779aac6b4d00d4a"
+          ],
+          "top5_passage_ids": [
+            "sc-abaf0e20b5b849c1::0050",
+            "sc-abaf0e20b5b849c1::0048",
+            "sc-abaf0e20b5b849c1::0045",
+            "sc-abaf0e20b5b849c1::0054",
+            "sc-f779aac6b4d00d4a::0013"
+          ],
+          "missed_references": [
+            0
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": null,
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 0,
+            "excluded_missing_metadata": 30,
+            "kept": 5879
+          },
+          "latency_ms": 14.6
+        },
+        "hybrid": {
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "top5_document_ids": [
+            "sc-abaf0e20b5b849c1",
+            "sc-abaf0e20b5b849c1",
+            "sc-abaf0e20b5b849c1",
+            "sc-abaf0e20b5b849c1",
+            "sc-abaf0e20b5b849c1"
+          ],
+          "top5_passage_ids": [
+            "sc-abaf0e20b5b849c1::0048",
+            "sc-abaf0e20b5b849c1::0054",
+            "sc-abaf0e20b5b849c1::0052",
+            "sc-abaf0e20b5b849c1::0046",
+            "sc-abaf0e20b5b849c1::0005"
+          ],
+          "missed_references": [
+            0
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": null,
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 0,
+            "excluded_missing_metadata": 30,
+            "kept": 5879
+          },
+          "latency_ms": 29.8
+        }
+      },
+      "Q07": {
+        "sparse": {
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "top5_document_ids": [
+            "sc-8fcec41b4f558d04",
+            "sc-8fcec41b4f558d04",
+            "sc-8fcec41b4f558d04",
+            "sc-8fcec41b4f558d04",
+            "sc-03d72be4fab2889e"
+          ],
+          "top5_passage_ids": [
+            "sc-8fcec41b4f558d04::0020",
+            "sc-8fcec41b4f558d04::0000",
+            "sc-8fcec41b4f558d04::0017",
+            "sc-8fcec41b4f558d04::0027",
+            "sc-03d72be4fab2889e::0047"
+          ],
+          "missed_references": [
+            0
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": "2005-12-31",
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 2719,
+            "excluded_missing_metadata": 30,
+            "kept": 3160
+          },
+          "latency_ms": 14.1
+        },
+        "dense": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.25,
+          "top5_document_ids": [
+            "sc-8fcec41b4f558d04",
+            "sc-8fcec41b4f558d04",
+            "sc-8fcec41b4f558d04",
+            "sc-8fcec41b4f558d04",
+            "sc-8fcec41b4f558d04"
+          ],
+          "top5_passage_ids": [
+            "sc-8fcec41b4f558d04::0017",
+            "sc-8fcec41b4f558d04::0020",
+            "sc-8fcec41b4f558d04::0027",
+            "sc-8fcec41b4f558d04::0018",
+            "sc-8fcec41b4f558d04::0016"
+          ],
+          "missed_references": [],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": "2005-12-31",
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 2719,
+            "excluded_missing_metadata": 30,
+            "kept": 3160
+          },
+          "latency_ms": 13.7
+        },
+        "hybrid": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.25,
+          "top5_document_ids": [
+            "sc-8fcec41b4f558d04",
+            "sc-8fcec41b4f558d04",
+            "sc-8fcec41b4f558d04",
+            "sc-8fcec41b4f558d04",
+            "sc-03d72be4fab2889e"
+          ],
+          "top5_passage_ids": [
+            "sc-8fcec41b4f558d04::0020",
+            "sc-8fcec41b4f558d04::0017",
+            "sc-8fcec41b4f558d04::0027",
+            "sc-8fcec41b4f558d04::0018",
+            "sc-03d72be4fab2889e::0064"
+          ],
+          "missed_references": [],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": "2005-12-31",
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 2719,
+            "excluded_missing_metadata": 30,
+            "kept": 3160
+          },
+          "latency_ms": 26.5
+        }
+      },
+      "Q08": {
+        "sparse": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.3333333333333333,
+          "top5_document_ids": [
+            "sc-cda23a965265eca6",
+            "sc-cda23a965265eca6",
+            "sc-cda23a965265eca6",
+            "sc-f779aac6b4d00d4a",
+            "sc-cda23a965265eca6"
+          ],
+          "top5_passage_ids": [
+            "sc-cda23a965265eca6::0014",
+            "sc-cda23a965265eca6::0016",
+            "sc-cda23a965265eca6::0013",
+            "sc-f779aac6b4d00d4a::0020",
+            "sc-cda23a965265eca6::0018"
+          ],
+          "missed_references": [],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": "2005-12-31",
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 2719,
+            "excluded_missing_metadata": 30,
+            "kept": 3160
+          },
+          "latency_ms": 16.5
+        },
+        "dense": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.2,
+          "top5_document_ids": [
+            "sc-cda23a965265eca6",
+            "sc-cda23a965265eca6",
+            "sc-cda23a965265eca6",
+            "sc-cda23a965265eca6",
+            "sc-cda23a965265eca6"
+          ],
+          "top5_passage_ids": [
+            "sc-cda23a965265eca6::0014",
+            "sc-cda23a965265eca6::0016",
+            "sc-cda23a965265eca6::0015",
+            "sc-cda23a965265eca6::0021",
+            "sc-cda23a965265eca6::0013"
+          ],
+          "missed_references": [],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": "2005-12-31",
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 2719,
+            "excluded_missing_metadata": 30,
+            "kept": 3160
+          },
+          "latency_ms": 14.5
+        },
+        "hybrid": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.3333333333333333,
+          "top5_document_ids": [
+            "sc-cda23a965265eca6",
+            "sc-cda23a965265eca6",
+            "sc-cda23a965265eca6",
+            "sc-cda23a965265eca6",
+            "sc-cda23a965265eca6"
+          ],
+          "top5_passage_ids": [
+            "sc-cda23a965265eca6::0014",
+            "sc-cda23a965265eca6::0016",
+            "sc-cda23a965265eca6::0013",
+            "sc-cda23a965265eca6::0017",
+            "sc-cda23a965265eca6::0028"
+          ],
+          "missed_references": [],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": "2005-12-31",
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 2719,
+            "excluded_missing_metadata": 30,
+            "kept": 3160
+          },
+          "latency_ms": 25.6
+        }
+      },
+      "Q09": {
+        "sparse": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_document_ids": [
+            "statute-contract-extract",
+            "statute-contract-extract",
+            "statute-contract-extract",
+            "statute-contract-extract",
+            "statute-contract-extract"
+          ],
+          "top5_passage_ids": [
+            "statute-contract-extract::0014",
+            "statute-contract-extract::0017",
+            "statute-contract-extract::0009",
+            "statute-contract-extract::0016",
+            "statute-contract-extract::0002"
+          ],
+          "missed_references": [],
+          "filter_report": {
+            "filters": {
+              "court": null,
+              "decision_date_to": null,
+              "document_type": "statutory_extract"
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 5879,
+            "excluded_missing_metadata": 0,
+            "kept": 30
+          },
+          "latency_ms": 25.4
+        },
+        "dense": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.3333333333333333,
+          "top5_document_ids": [
+            "statute-contract-extract",
+            "statute-contract-extract",
+            "statute-contract-extract",
+            "statute-contract-extract",
+            "statute-contract-extract"
+          ],
+          "top5_passage_ids": [
+            "statute-contract-extract::0002",
+            "statute-contract-extract::0006",
+            "statute-contract-extract::0014",
+            "statute-contract-extract::0017",
+            "statute-contract-extract::0008"
+          ],
+          "missed_references": [],
+          "filter_report": {
+            "filters": {
+              "court": null,
+              "decision_date_to": null,
+              "document_type": "statutory_extract"
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 5879,
+            "excluded_missing_metadata": 0,
+            "kept": 30
+          },
+          "latency_ms": 14.5
+        },
+        "hybrid": {
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "top5_document_ids": [
+            "statute-contract-extract",
+            "statute-contract-extract",
+            "statute-contract-extract",
+            "statute-contract-extract",
+            "statute-contract-extract"
+          ],
+          "top5_passage_ids": [
+            "statute-contract-extract::0014",
+            "statute-contract-extract::0002",
+            "statute-contract-extract::0017",
+            "statute-contract-extract::0006",
+            "statute-contract-extract::0009"
+          ],
+          "missed_references": [],
+          "filter_report": {
+            "filters": {
+              "court": null,
+              "decision_date_to": null,
+              "document_type": "statutory_extract"
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 5879,
+            "excluded_missing_metadata": 0,
+            "kept": 30
+          },
+          "latency_ms": 36.9
+        }
+      },
+      "Q10": {
+        "sparse": {
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "top5_document_ids": [
+            "sc-2438a5933b0f5db1",
+            "sc-ab2a746e4d3deaf9",
+            "sc-1960f26d3bf0e07d",
+            "sc-d49d61fc4803b680",
+            "sc-c99fe723734e332b"
+          ],
+          "top5_passage_ids": [
+            "sc-2438a5933b0f5db1::0089",
+            "sc-ab2a746e4d3deaf9::0031",
+            "sc-1960f26d3bf0e07d::0013",
+            "sc-d49d61fc4803b680::0006",
+            "sc-c99fe723734e332b::0034"
+          ],
+          "missed_references": [
+            0,
+            1
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": null,
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 0,
+            "excluded_missing_metadata": 30,
+            "kept": 5879
+          },
+          "latency_ms": 36.0
+        },
+        "dense": {
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "top5_document_ids": [
+            "sc-efbf193a24e75f12",
+            "sc-4c4284c9c3e39208",
+            "sc-ab2a746e4d3deaf9",
+            "sc-ab2a746e4d3deaf9",
+            "sc-ab2a746e4d3deaf9"
+          ],
+          "top5_passage_ids": [
+            "sc-efbf193a24e75f12::0015",
+            "sc-4c4284c9c3e39208::0003",
+            "sc-ab2a746e4d3deaf9::0047",
+            "sc-ab2a746e4d3deaf9::0049",
+            "sc-ab2a746e4d3deaf9::0051"
+          ],
+          "missed_references": [
+            0,
+            1
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": null,
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 0,
+            "excluded_missing_metadata": 30,
+            "kept": 5879
+          },
+          "latency_ms": 15.9
+        },
+        "hybrid": {
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0,
+          "top5_document_ids": [
+            "sc-ab2a746e4d3deaf9",
+            "sc-2438a5933b0f5db1",
+            "sc-ab2a746e4d3deaf9",
+            "sc-d49d61fc4803b680",
+            "sc-ab2a746e4d3deaf9"
+          ],
+          "top5_passage_ids": [
+            "sc-ab2a746e4d3deaf9::0051",
+            "sc-2438a5933b0f5db1::0089",
+            "sc-ab2a746e4d3deaf9::0047",
+            "sc-d49d61fc4803b680::0006",
+            "sc-ab2a746e4d3deaf9::0031"
+          ],
+          "missed_references": [
+            0,
+            1
+          ],
+          "filter_report": {
+            "filters": {
+              "court": "Supreme Court of India",
+              "decision_date_to": null,
+              "document_type": null
+            },
+            "candidates_before": 5909,
+            "excluded_by_value": 0,
+            "excluded_missing_metadata": 30,
+            "kept": 5879
+          },
+          "latency_ms": 45.1
+        }
+      }
+    },
+    "averages": {
+      "sparse": {
+        "recall_at_5": 0.5,
+        "mrr_at_5": 0.36666666666666664
+      },
+      "dense": {
+        "recall_at_5": 0.6,
+        "mrr_at_5": 0.26166666666666666
+      },
+      "hybrid": {
+        "recall_at_5": 0.6,
+        "mrr_at_5": 0.37833333333333335
+      }
+    },
+    "split_reference_misses": [
+      {
+        "query_id": "Q01",
+        "method": "dense",
+        "reference_index": 0,
+        "passages": [
+          {
+            "passage_id": "sc-796c056cd27c4167::0022",
+            "coverage": 0.49,
+            "rank": 54
+          },
+          {
+            "passage_id": "sc-796c056cd27c4167::0023",
+            "coverage": 0.51,
+            "rank": 8
+          }
+        ]
+      },
+      {
+        "query_id": "Q04",
+        "method": "sparse",
+        "reference_index": 0,
+        "passages": [
+          {
+            "passage_id": "sc-efbf193a24e75f12::0015",
+            "coverage": 0.44,
+            "rank": 3
+          },
+          {
+            "passage_id": "sc-efbf193a24e75f12::0016",
+            "coverage": 0.55,
+            "rank": 19
+          }
+        ]
+      },
+      {
+        "query_id": "Q04",
+        "method": "dense",
+        "reference_index": 0,
+        "passages": [
+          {
+            "passage_id": "sc-efbf193a24e75f12::0015",
+            "coverage": 0.44,
+            "rank": 2
+          },
+          {
+            "passage_id": "sc-efbf193a24e75f12::0016",
+            "coverage": 0.55,
+            "rank": 33
+          }
+        ]
+      },
+      {
+        "query_id": "Q04",
+        "method": "hybrid",
+        "reference_index": 0,
+        "passages": [
+          {
+            "passage_id": "sc-efbf193a24e75f12::0015",
+            "coverage": 0.44,
+            "rank": 2
+          },
+          {
+            "passage_id": "sc-efbf193a24e75f12::0016",
+            "coverage": 0.55,
+            "rank": 19
+          }
+        ]
+      },
+      {
+        "query_id": "Q06",
+        "method": "sparse",
+        "reference_index": 0,
+        "passages": [
+          {
+            "passage_id": "sc-abaf0e20b5b849c1::0055",
+            "coverage": 0.29,
+            "rank": 12
+          },
+          {
+            "passage_id": "sc-abaf0e20b5b849c1::0056",
+            "coverage": 0.71,
+            "rank": 3286
+          }
+        ]
+      },
+      {
+        "query_id": "Q06",
+        "method": "dense",
+        "reference_index": 0,
+        "passages": [
+          {
+            "passage_id": "sc-abaf0e20b5b849c1::0055",
+            "coverage": 0.29,
+            "rank": 190
+          },
+          {
+            "passage_id": "sc-abaf0e20b5b849c1::0056",
+            "coverage": 0.71,
+            "rank": 1777
+          }
+        ]
+      },
+      {
+        "query_id": "Q06",
+        "method": "hybrid",
+        "reference_index": 0,
+        "passages": [
+          {
+            "passage_id": "sc-abaf0e20b5b849c1::0055",
+            "coverage": 0.29,
+            "rank": 40
+          },
+          {
+            "passage_id": "sc-abaf0e20b5b849c1::0056",
+            "coverage": 0.71,
+            "rank": null
+          }
+        ]
+      },
+      {
+        "query_id": "Q07",
+        "method": "sparse",
+        "reference_index": 0,
+        "passages": [
+          {
+            "passage_id": "sc-8fcec41b4f558d04::0017",
+            "coverage": 0.07,
+            "rank": 3
+          },
+          {
+            "passage_id": "sc-8fcec41b4f558d04::0018",
+            "coverage": 0.93,
+            "rank": 8
+          }
+        ]
+      },
+      {
+        "query_id": "Q10",
+        "method": "sparse",
+        "reference_index": 0,
+        "passages": [
+          {
+            "passage_id": "sc-ab2a746e4d3deaf9::0064",
+            "coverage": 0.9,
+            "rank": 1243
+          },
+          {
+            "passage_id": "sc-ab2a746e4d3deaf9::0065",
+            "coverage": 0.09,
+            "rank": 593
+          }
+        ]
+      },
+      {
+        "query_id": "Q10",
+        "method": "sparse",
+        "reference_index": 1,
+        "passages": [
+          {
+            "passage_id": "sc-efbf193a24e75f12::0015",
+            "coverage": 0.44,
+            "rank": 43
+          },
+          {
+            "passage_id": "sc-efbf193a24e75f12::0016",
+            "coverage": 0.55,
+            "rank": 1135
+          }
+        ]
+      },
+      {
+        "query_id": "Q10",
+        "method": "dense",
+        "reference_index": 0,
+        "passages": [
+          {
+            "passage_id": "sc-ab2a746e4d3deaf9::0064",
+            "coverage": 0.9,
+            "rank": 223
+          },
+          {
+            "passage_id": "sc-ab2a746e4d3deaf9::0065",
+            "coverage": 0.09,
+            "rank": 388
+          }
+        ]
+      },
+      {
+        "query_id": "Q10",
+        "method": "dense",
+        "reference_index": 1,
+        "passages": [
+          {
+            "passage_id": "sc-efbf193a24e75f12::0015",
+            "coverage": 0.44,
+            "rank": 1
+          },
+          {
+            "passage_id": "sc-efbf193a24e75f12::0016",
+            "coverage": 0.55,
+            "rank": 44
+          }
+        ]
+      },
+      {
+        "query_id": "Q10",
+        "method": "hybrid",
+        "reference_index": 0,
+        "passages": [
+          {
+            "passage_id": "sc-ab2a746e4d3deaf9::0064",
+            "coverage": 0.9,
+            "rank": null
+          },
+          {
+            "passage_id": "sc-ab2a746e4d3deaf9::0065",
+            "coverage": 0.09,
+            "rank": null
+          }
+        ]
+      },
+      {
+        "query_id": "Q10",
+        "method": "hybrid",
+        "reference_index": 1,
+        "passages": [
+          {
+            "passage_id": "sc-efbf193a24e75f12::0015",
+            "coverage": 0.44,
+            "rank": 10
+          },
+          {
+            "passage_id": "sc-efbf193a24e75f12::0016",
+            "coverage": 0.55,
+            "rank": 78
+          }
+        ]
+      }
+    ]
+  }
+}

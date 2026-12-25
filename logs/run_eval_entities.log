@@ -1,0 +1,52 @@
+
+matter-a-petition v1 (page 1, native): 12 entities
+  ORG           'Aster Components'                       p1 120-136  spacy
+  ORG           'Horizon Assemblies'                     p1 157-175  spacy
+  REFERENCE_ID  'PO-2026-17'                             p1 197-207  rule
+  REFERENCE_ID  'INV-2026-017'                           p1 217-229  rule
+  AMOUNT        'INR 480,000'                            p1 237-248  rule
+  DATE          '12 February 2026'                       p1 276-292  rule
+  DATE          '15 March 2026'                          p1 316-329  rule
+  AMOUNT        'INR 80,000'                             p1 376-386  rule
+  AMOUNT        'INR 400,000'                            p1 396-407  rule
+  AMOUNT        'INR 80,000'                             p1 468-478  rule
+  DATE          '29 March 2026'                          p1 543-556  rule
+  REFERENCE_ID  'A-CEDAR-741'                            p1 934-945  rule
+
+matter-a-response v1 (page 1, native): 10 entities
+  ORG           'Horizon Assemblies'                     p1 125-143  spacy
+  ORG           'Aster Components'                       p1 156-172  spacy
+  REFERENCE_ID  'PO-2026-17'                             p1 199-209  rule
+  REFERENCE_ID  'INV-2026-017'                           p1 222-234  rule
+  AMOUNT        'INR 480,000'                            p1 239-250  rule
+  AMOUNT        'INR 480,000'                            p1 322-333  rule
+  DATE          '28 March 2026'                          p1 346-359  rule
+  REFERENCE_ID  'TXN-CEDAR-17'                           p1 399-411  rule
+  DATE          '29 March 2026'                          p1 466-479  rule
+  REFERENCE_ID  'A-CEDAR-741'                            p1 786-797  rule
+
+matter-a-response v2 (page 1, native): 12 entities
+  ORG           'Horizon Assemblies'                     p1 125-143  spacy
+  ORG           'Aster Components'                       p1 156-172  spacy
+  REFERENCE_ID  'PO-2026-17'                             p1 199-209  rule
+  REFERENCE_ID  'INV-2026-017'                           p1 222-234  rule
+  AMOUNT        'INR 480,000'                            p1 239-250  rule
+  AMOUNT        'INR 480,000'                            p1 322-333  rule
+  DATE          '30 March 2026'                          p1 346-359  rule
+  REFERENCE_ID  'TXN-CEDAR-17'                           p1 399-411  rule
+  DATE          '29 March 2026'                          p1 466-479  rule
+  REFERENCE_ID  'A-CEDAR-741'                            p1 786-797  rule
+  DATE          '28 March 2026'                          p1 879-892  rule
+  DATE          '30 March 2026'                          p1 896-909  rule
+
+controlled-ocr-en v1 (page 1, ocr): 3 entities
+  REFERENCE_ID  'OCR-2026-004'                           p1 101-113  rule
+  AMOUNT        'INR 480,000'                            p1 137-148  rule
+  AMOUNT        'INR 80,000'                             p1 174-184  rule
+
+controlled-ocr-hi v1 (page 1, ocr): 2 entities
+  AMOUNT        '4,80,000 रुपये'                         p1 147-161  rule
+  AMOUNT        '80,000 रुपये'                           p1 177-189  rule
+
+Saved reports/entities.json
+Kept existing reports/entity_check.json

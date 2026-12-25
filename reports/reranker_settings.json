@@ -1,0 +1,269 @@
+{
+  "base_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "loss": "binary cross-entropy on (question, passage) pairs",
+  "device": "cpu",
+  "batch_size": 8,
+  "max_tokens": 256,
+  "seed": 13,
+  "optimizer": "AdamW, constant learning rate, no warmup",
+  "selection": "validation MRR@5 averaged over validation questions; ties by validation BCE loss",
+  "verification": {
+    "rule": "only rows with verified = yes",
+    "checking_method": "read each passage in its document context",
+    "per_question": {
+      "RT01": {
+        "split": "train",
+        "family": "family-89e8f93779d5081c",
+        "relevant": 2,
+        "hard_negative": 2,
+        "easy_negative": 1
+      },
+      "RT02": {
+        "split": "train",
+        "family": "family-89e8f93779d5081c",
+        "relevant": 2,
+        "hard_negative": 2,
+        "easy_negative": 1
+      },
+      "RT03": {
+        "split": "train",
+        "family": "family-76883bf2854a2208",
+        "relevant": 2,
+        "hard_negative": 0,
+        "easy_negative": 0
+      },
+      "RT04": {
+        "split": "train",
+        "family": "family-76883bf2854a2208",
+        "relevant": 2,
+        "hard_negative": 1,
+        "easy_negative": 1
+      },
+      "RT05": {
+        "split": "train",
+        "family": "family-8bcf69b159bb1266",
+        "relevant": 2,
+        "hard_negative": 2,
+        "easy_negative": 1
+      },
+      "RT06": {
+        "split": "train",
+        "family": "family-8bcf69b159bb1266",
+        "relevant": 2,
+        "hard_negative": 2,
+        "easy_negative": 0
+      },
+      "RT07": {
+        "split": "train",
+        "family": "family-8222d07868ebbbaa",
+        "relevant": 2,
+        "hard_negative": 2,
+        "easy_negative": 0
+      },
+      "RT08": {
+        "split": "train",
+        "family": "family-8222d07868ebbbaa",
+        "relevant": 2,
+        "hard_negative": 2,
+        "easy_negative": 1
+      },
+      "RT09": {
+        "split": "train",
+        "family": "family-a5bb2ef3487392d4",
+        "relevant": 2,
+        "hard_negative": 2,
+        "easy_negative": 1
+      },
+      "RT10": {
+        "split": "train",
+        "family": "family-a5bb2ef3487392d4",
+        "relevant": 2,
+        "hard_negative": 2,
+        "easy_negative": 1
+      },
+      "RV01": {
+        "split": "val",
+        "family": "family-1147a3407225da31",
+        "relevant": 2,
+        "hard_negative": 2,
+        "easy_negative": 1
+      },
+      "RV02": {
+        "split": "val",
+        "family": "family-1147a3407225da31",
+        "relevant": 2,
+        "hard_negative": 2,
+        "easy_negative": 1
+      },
+      "RV03": {
+        "split": "val",
+        "family": "family-1b1132c962cb677c",
+        "relevant": 2,
+        "hard_negative": 2,
+        "easy_negative": 1
+      },
+      "RV04": {
+        "split": "val",
+        "family": "family-1b1132c962cb677c",
+        "relevant": 2,
+        "hard_negative": 2,
+        "easy_negative": 1
+      }
+    },
+    "per_family": {
+      "train:family-89e8f93779d5081c": 10,
+      "train:family-76883bf2854a2208": 6,
+      "train:family-8bcf69b159bb1266": 9,
+      "train:family-8222d07868ebbbaa": 9,
+      "train:family-a5bb2ef3487392d4": 10,
+      "val:family-1147a3407225da31": 10,
+      "val:family-1b1132c962cb677c": 10
+    },
+    "per_split": {
+      "train": 44,
+      "val": 20
+    }
+  },
+  "ablation": {
+    "hardneg": "training negatives are the verified hard negatives (plus the easy negative)",
+    "randneg": "each hard negative replaced by a random passage from another train-split document, same count"
+  },
+  "base_model_validation": {
+    "val_mrr_at_5": 1.0,
+    "val_loss": 0.8771
+  },
+  "grid": [
+    {
+      "config": "hardneg",
+      "lr": 1e-05,
+      "epochs": 1,
+      "train_loss": 0.2771,
+      "val_mrr_at_5": 1.0,
+      "val_loss": 0.7486
+    },
+    {
+      "config": "hardneg",
+      "lr": 1e-05,
+      "epochs": 2,
+      "train_loss": 0.1516,
+      "val_mrr_at_5": 1.0,
+      "val_loss": 0.6278
+    },
+    {
+      "config": "hardneg",
+      "lr": 1e-05,
+      "epochs": 3,
+      "train_loss": 0.0967,
+      "val_mrr_at_5": 1.0,
+      "val_loss": 0.5823
+    },
+    {
+      "config": "hardneg",
+      "lr": 3e-05,
+      "epochs": 1,
+      "train_loss": 0.3211,
+      "val_mrr_at_5": 1.0,
+      "val_loss": 0.8224
+    },
+    {
+      "config": "hardneg",
+      "lr": 3e-05,
+      "epochs": 2,
+      "train_loss": 0.0769,
+      "val_mrr_at_5": 1.0,
+      "val_loss": 0.6016
+    },
+    {
+      "config": "hardneg",
+      "lr": 3e-05,
+      "epochs": 3,
+      "train_loss": 0.0616,
+      "val_mrr_at_5": 1.0,
+      "val_loss": 0.5627
+    },
+    {
+      "config": "randneg",
+      "lr": 1e-05,
+      "epochs": 1,
+      "train_loss": 0.1669,
+      "val_mrr_at_5": 1.0,
+      "val_loss": 0.5078
+    },
+    {
+      "config": "randneg",
+      "lr": 1e-05,
+      "epochs": 2,
+      "train_loss": 0.093,
+      "val_mrr_at_5": 1.0,
+      "val_loss": 0.3387
+    },
+    {
+      "config": "randneg",
+      "lr": 1e-05,
+      "epochs": 3,
+      "train_loss": 0.0062,
+      "val_mrr_at_5": 1.0,
+      "val_loss": 0.3178
+    },
+    {
+      "config": "randneg",
+      "lr": 3e-05,
+      "epochs": 1,
+      "train_loss": 0.1563,
+      "val_mrr_at_5": 1.0,
+      "val_loss": 0.3213
+    },
+    {
+      "config": "randneg",
+      "lr": 3e-05,
+      "epochs": 2,
+      "train_loss": 0.0071,
+      "val_mrr_at_5": 1.0,
+      "val_loss": 0.3376
+    },
+    {
+      "config": "randneg",
+      "lr": 3e-05,
+      "epochs": 3,
+      "train_loss": 0.0021,
+      "val_mrr_at_5": 1.0,
+      "val_loss": 0.3161
+    }
+  ],
+  "best_per_config": {
+    "hardneg": {
+      "config": "hardneg",
+      "lr": 3e-05,
+      "epochs": 3,
+      "train_loss": 0.0616,
+      "val_mrr_at_5": 1.0,
+      "val_loss": 0.5627
+    },
+    "randneg": {
+      "config": "randneg",
+      "lr": 3e-05,
+      "epochs": 3,
+      "train_loss": 0.0021,
+      "val_mrr_at_5": 1.0,
+      "val_loss": 0.3161
+    }
+  },
+  "preferred": {
+    "config": "randneg",
+    "lr": 3e-05,
+    "epochs": 3,
+    "train_loss": 0.0021,
+    "val_mrr_at_5": 1.0,
+    "val_loss": 0.3161
+  },
+  "final_training": {
+    "pairs": "all verified train and validation pairs",
+    "lr": 3e-05,
+    "epochs": 3,
+    "pair_count": 64,
+    "outputs": {
+      "hardneg": "artifacts/models/reranker_hardneg",
+      "randneg": "artifacts/models/reranker_randneg"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+Loading weights:   0%|          | 0/106 [00:00<?, ?it/s]Loading weights: 100%|██████████| 106/106 [00:00<00:00, 8375.33it/s]
+id   decision      expected      ok  reference_status                                                  reason
+C01  supported     supported     ✓   supported_as_party_assertion                                      evidence entails the claim (entailment 1.00)
+C02  unsupported   unsupported   ✓   unsupported_attribution                                           claim is stated as established fact but the evidence is only the Petitioner's assertion
+C03  supported     supported     ✓   supported_as_party_assertion                                      evidence entails the claim (entailment 0.99)
+C04  unsupported   unsupported   ✓   unsupported_by_changed_text                                       claim date 28 March 2026 conflicts with evidence date 30 March 2026
+C05  unsupported   unsupported   ✓   unsupported_missing_information                                   claim date 28 March 2026 does not appear in the evidence
+C06  supported     supported     ✓   supported_as_party_assertion                                      evidence entails the claim (entailment 0.99)
+C07  unsupported   unsupported   ✓   wrong_matter_evidence_must_not_be_returned                        cited evidence is not accessible to this matter
+C08  unsupported   unsupported   ✓   unsupported_conflicting_accounts                                  claim is stated as established fact but the evidence is only the Petitioner's assertion
+C09  unsupported   unsupported   ✓   unsupported_genuine_authority_does_not_establish_private_payment  a judgment in the public corpus cannot establish a private payment between these parties
+
+Counterfactual (same claim, different reply version):
+  C03 v1: The reply says that INR 480,000 was paid on 28 March 2026.
+      evidence: It states that INR 480,000 was paid on 28 March 2026.
+      -> supported: evidence entails the claim (entailment 0.99)
+  C04 v2: The reply says that INR 480,000 was paid on 28 March 2026.
+      evidence: It states that INR 480,000 was paid on 30 March 2026.
+      -> unsupported: claim date 28 March 2026 conflicts with evidence date 30 March 2026
+
+{
+  "accuracy": 1.0,
+  "false_acceptance_rate": 0.0,
+  "supported_accepted": "3/3",
+  "decision_counts": {
+    "supported": 3,
+    "unsupported": 6
+  },
+  "expected_counts": {
+    "supported": 3,
+    "unsupported": 6
+  }
+}
+Saved reports/claims_eval.json

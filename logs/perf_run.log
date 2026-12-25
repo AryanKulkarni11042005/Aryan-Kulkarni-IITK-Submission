@@ -1,0 +1,6 @@
+variant   cold median  cold mean  warm median  warm mean     load  peak MiB
+before          312.6      341.4        285.5      320.2   1397.0     941.1
+after            48.1       53.8         42.6       44.3   1392.6     728.7
+hybrid search alone (after, warm): {'median_ms': 30.8, 'mean_ms': 32.4}
+identical answer sentences before/after: 10/10
+saved reports/perf.json

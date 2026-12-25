@@ -1,0 +1,16 @@
+records covered:  244
+words covered:    1000000
+passage words:    1000000
+passages:         5909
+passage words min/median/max: 20 / 179 / 300
+  judgment: 5879
+  statutory_extract: 30
+statute passages per pdf_page:
+  statute-arbitration-extract p9: 4
+  statute-arbitration-extract p10: 4
+  statute-contract-extract p29: 4
+  statute-contract-extract p30: 7
+  statute-contract-extract p31: 5
+  statute-contract-extract p32: 3
+  statute-limitation-extract p10: 3
+Saved artifacts/passages.jsonl

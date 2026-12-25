@@ -1,0 +1,15 @@
+controlled-ocr-en
+  method:           ocr
+  reason:           native text empty or too short, likely an image-only page
+  reference length: 318
+  edit count:       0
+  CER:              0.00%
+  missing critical: none
+controlled-ocr-hi
+  method:           ocr
+  reason:           native text empty or too short, likely an image-only page
+  reference length: 307
+  edit count:       4
+  CER:              1.30%
+  missing critical: ['OCR-2026-004']
+Saved reports/ocr_eval.json

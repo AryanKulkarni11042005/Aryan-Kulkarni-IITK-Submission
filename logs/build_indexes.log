@@ -1,0 +1,14 @@
+sparse (BM25)
+  records covered: 244
+  words covered:   1,000,000
+  passages:        5,909
+  build time:      0.4 s
+dense (bge-small-en-v1.5)
+  records covered: 244
+  words covered:   1,000,000
+  passages:        5,909
+  build time:      163.1 s
+sentence vectors for answers: 156.9 s
+real 326.21
+user 621.09
+sys 12.77

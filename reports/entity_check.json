@@ -1,0 +1,35 @@
+{
+  "note": "Fill 'expected' by hand from the page itself, not from any reference file.",
+  "documents": [
+    {
+      "document_id": "matter-a-petition",
+      "version_id": "v1",
+      "page": 1,
+      "expected": []
+    },
+    {
+      "document_id": "matter-a-response",
+      "version_id": "v1",
+      "page": 1,
+      "expected": []
+    },
+    {
+      "document_id": "matter-a-response",
+      "version_id": "v2",
+      "page": 1,
+      "expected": []
+    },
+    {
+      "document_id": "controlled-ocr-en",
+      "version_id": "v1",
+      "page": 1,
+      "expected": []
+    },
+    {
+      "document_id": "controlled-ocr-hi",
+      "version_id": "v1",
+      "page": 1,
+      "expected": []
+    }
+  ]
+}

@@ -1,0 +1,729 @@
+2026-12-25 21:04:05,585 ambiguous: sc-03d72be4fab2889e::0003 'Sections 276C, 277, 278' with acts named ['income_tax_act', 'wealth_tax_act']; skipped
+2026-12-25 21:04:05,585 ambiguous: sc-03d72be4fab2889e::0003 'Section 278B' with acts named ['income_tax_act', 'wealth_tax_act']; skipped
+2026-12-25 21:04:05,585 ambiguous: sc-03d72be4fab2889e::0003 'Section 35' with acts named ['income_tax_act', 'wealth_tax_act']; skipped
+2026-12-25 21:04:05,586 ambiguous: sc-03d72be4fab2889e::0010 'Section 11' with acts named []; skipped
+2026-12-25 21:04:05,586 ambiguous: sc-03d72be4fab2889e::0010 'Section 7' with acts named []; skipped
+2026-12-25 21:04:05,586 ambiguous: sc-03d72be4fab2889e::0018 'Section 50' with acts named ['fera_act', 'foreign_exchange_regulation_act', 'income_tax_act_and_wealth_tax_act']; skipped
+2026-12-25 21:04:05,586 ambiguous: sc-03d72be4fab2889e::0020 'Section 13' with acts named []; skipped
+2026-12-25 21:04:05,586 ambiguous: sc-03d72be4fab2889e::0020 'section 18' with acts named []; skipped
+2026-12-25 21:04:05,586 ambiguous: sc-03d72be4fab2889e::0020 'Section 18A' with acts named []; skipped
+2026-12-25 21:04:05,586 ambiguous: sc-03d72be4fab2889e::0020 'section 19' with acts named []; skipped
+2026-12-25 21:04:05,586 ambiguous: sc-03d72be4fab2889e::0020 'section 44' with acts named []; skipped
+2026-12-25 21:04:05,586 ambiguous: sc-03d72be4fab2889e::0020 'sections 57 and 58' with acts named []; skipped
+2026-12-25 21:04:05,586 ambiguous: sc-03d72be4fab2889e::0025 'Section 11' with acts named []; skipped
+2026-12-25 21:04:05,587 ambiguous: sc-03d72be4fab2889e::0029 'Section 62' with acts named []; skipped
+2026-12-25 21:04:05,587 ambiguous: sc-03d72be4fab2889e::0029 'Section 62' with acts named []; skipped
+2026-12-25 21:04:05,587 ambiguous: sc-03d72be4fab2889e::0034 'Sections 277 and 278 of the Act' with acts named ['companies_act', 'girls_act']; skipped
+2026-12-25 21:04:05,587 ambiguous: sc-03d72be4fab2889e::0034 'Section 277 and 278' with acts named ['companies_act', 'girls_act']; skipped
+2026-12-25 21:04:05,587 ambiguous: sc-03d72be4fab2889e::0034 'Section 277' with acts named ['companies_act', 'girls_act']; skipped
+2026-12-25 21:04:05,587 ambiguous: sc-03d72be4fab2889e::0034 'Section 3(1)' with acts named ['companies_act', 'girls_act']; skipped
+2026-12-25 21:04:05,587 ambiguous: sc-03d72be4fab2889e::0035 'Section 3(1)' with acts named []; skipped
+2026-12-25 21:04:05,587 ambiguous: sc-03d72be4fab2889e::0035 'Section 3(1)' with acts named []; skipped
+2026-12-25 21:04:05,587 ambiguous: sc-03d72be4fab2889e::0038 'Section 16 of the Act' with acts named []; skipped
+2026-12-25 21:04:05,587 ambiguous: sc-03d72be4fab2889e::0038 'Section 16 of the Act' with acts named []; skipped
+2026-12-25 21:04:05,587 ambiguous: sc-03d72be4fab2889e::0040 'Section 5' with acts named []; skipped
+2026-12-25 21:04:05,587 ambiguous: sc-03d72be4fab2889e::0040 'Section 6' with acts named []; skipped
+2026-12-25 21:04:05,587 ambiguous: sc-03d72be4fab2889e::0040 'Section 5' with acts named []; skipped
+2026-12-25 21:04:05,587 ambiguous: sc-03d72be4fab2889e::0045 'Section 420' with acts named []; skipped
+2026-12-25 21:04:05,587 ambiguous: sc-03d72be4fab2889e::0045 'Section 417' with acts named []; skipped
+2026-12-25 21:04:05,587 ambiguous: sc-03d72be4fab2889e::0046 'Section 417' with acts named []; skipped
+2026-12-25 21:04:05,587 ambiguous: sc-03d72be4fab2889e::0046 'Section 420' with acts named []; skipped
+2026-12-25 21:04:05,588 ambiguous: sc-03d72be4fab2889e::0052 'Section 13' with acts named []; skipped
+2026-12-25 21:04:05,588 ambiguous: sc-03d72be4fab2889e::0052 'section 18' with acts named []; skipped
+2026-12-25 21:04:05,588 ambiguous: sc-03d72be4fab2889e::0052 'Section 18A' with acts named []; skipped
+2026-12-25 21:04:05,588 ambiguous: sc-03d72be4fab2889e::0052 'Section 19' with acts named []; skipped
+2026-12-25 21:04:05,588 ambiguous: sc-03d72be4fab2889e::0052 'Section 44' with acts named []; skipped
+2026-12-25 21:04:05,588 ambiguous: sc-03d72be4fab2889e::0052 'Sections 57 and 58' with acts named []; skipped
+2026-12-25 21:04:05,588 ambiguous: sc-03d72be4fab2889e::0055 'Section 56 of the Act' with acts named []; skipped
+2026-12-25 21:04:05,588 ambiguous: sc-03d72be4fab2889e::0056 'Section 56' with acts named []; skipped
+2026-12-25 21:04:05,588 ambiguous: sc-03d72be4fab2889e::0056 'Section 56' with acts named []; skipped
+2026-12-25 21:04:05,588 ambiguous: sc-03d72be4fab2889e::0059 'Section 56' with acts named []; skipped
+2026-12-25 21:04:05,588 ambiguous: sc-03d72be4fab2889e::0059 'Section 56' with acts named []; skipped
+2026-12-25 21:04:05,588 ambiguous: sc-03d72be4fab2889e::0059 'Section 56' with acts named []; skipped
+2026-12-25 21:04:05,588 ambiguous: sc-03d72be4fab2889e::0059 'Section 56' with acts named []; skipped
+2026-12-25 21:04:05,588 ambiguous: sc-03d72be4fab2889e::0059 'Section 56' with acts named []; skipped
+2026-12-25 21:04:05,588 ambiguous: sc-03d72be4fab2889e::0060 'Section 56' with acts named []; skipped
+2026-12-25 21:04:05,588 ambiguous: sc-03d72be4fab2889e::0060 'Section 56' with acts named []; skipped
+2026-12-25 21:04:05,588 ambiguous: sc-03d72be4fab2889e::0062 'Section 56' with acts named []; skipped
+2026-12-25 21:04:05,588 ambiguous: sc-03d72be4fab2889e::0062 'Section 56 of the Act' with acts named []; skipped
+2026-12-25 21:04:05,588 ambiguous: sc-03d72be4fab2889e::0063 'Section 56 of the Act' with acts named []; skipped
+2026-12-25 21:04:05,588 ambiguous: sc-03d72be4fab2889e::0063 'Section 56 of the Act' with acts named []; skipped
+2026-12-25 21:04:05,588 ambiguous: sc-03d72be4fab2889e::0064 'Section 56' with acts named []; skipped
+2026-12-25 21:04:05,588 ambiguous: sc-2438a5933b0f5db1::0001 'Sections 28' with acts named []; skipped
+2026-12-25 21:04:05,588 ambiguous: sc-2438a5933b0f5db1::0001 'Section 34 of the Act' with acts named []; skipped
+2026-12-25 21:04:05,588 ambiguous: sc-2438a5933b0f5db1::0001 'Section 34' with acts named []; skipped
+2026-12-25 21:04:05,588 ambiguous: sc-2438a5933b0f5db1::0001 'Section 34' with acts named []; skipped
+2026-12-25 21:04:05,588 ambiguous: sc-2438a5933b0f5db1::0003 'Section 75' with acts named []; skipped
+2026-12-25 21:04:05,588 ambiguous: sc-2438a5933b0f5db1::0003 'Section 81' with acts named []; skipped
+2026-12-25 21:04:05,588 ambiguous: sc-2438a5933b0f5db1::0003 'Section 34 of the Act' with acts named []; skipped
+2026-12-25 21:04:05,589 ambiguous: sc-2438a5933b0f5db1::0003 'section 2' with acts named []; skipped
+2026-12-25 21:04:05,589 ambiguous: sc-2438a5933b0f5db1::0003 'section 2' with acts named []; skipped
+2026-12-25 21:04:05,589 ambiguous: sc-2438a5933b0f5db1::0006 'Sections 20, 21 and 22' with acts named []; skipped
+2026-12-25 21:04:05,589 ambiguous: sc-2438a5933b0f5db1::0006 'Sections 23, 24 and 25' with acts named []; skipped
+2026-12-25 21:04:05,589 ambiguous: sc-2438a5933b0f5db1::0006 'Section 24' with acts named []; skipped
+2026-12-25 21:04:05,589 ambiguous: sc-2438a5933b0f5db1::0007 'Sections 28 and 31' with acts named []; skipped
+2026-12-25 21:04:05,589 ambiguous: sc-2438a5933b0f5db1::0007 'Sections 28 and 31' with acts named []; skipped
+2026-12-25 21:04:05,589 ambiguous: sc-2438a5933b0f5db1::0009 'section 30' with acts named []; skipped
+2026-12-25 21:04:05,589 ambiguous: sc-2438a5933b0f5db1::0009 'section 20' with acts named []; skipped
+2026-12-25 21:04:05,589 ambiguous: sc-2438a5933b0f5db1::0013 'Sections 24, 28' with acts named ['contract_act', 'transfer_of_property_act']; skipped
+2026-12-25 21:04:05,589 ambiguous: sc-2438a5933b0f5db1::0013 'Section 28' with acts named ['contract_act', 'transfer_of_property_act']; skipped
+2026-12-25 21:04:05,589 ambiguous: sc-2438a5933b0f5db1::0014 'Section 31(3)' with acts named ['contract_act', 'transfer_of_property_act']; skipped
+2026-12-25 21:04:05,589 ambiguous: sc-2438a5933b0f5db1::0014 'Section 34' with acts named ['contract_act', 'transfer_of_property_act']; skipped
+2026-12-25 21:04:05,589 ambiguous: sc-2438a5933b0f5db1::0015 'Section 34' with acts named []; skipped
+2026-12-25 21:04:05,589 ambiguous: sc-2438a5933b0f5db1::0016 'Section 34' with acts named []; skipped
+2026-12-25 21:04:05,589 ambiguous: sc-2438a5933b0f5db1::0016 'section 2' with acts named []; skipped
+2026-12-25 21:04:05,589 ambiguous: sc-2438a5933b0f5db1::0016 'Section 34' with acts named []; skipped
+2026-12-25 21:04:05,589 ambiguous: sc-2438a5933b0f5db1::0023 'Section 7(1)' with acts named []; skipped
+2026-12-25 21:04:05,589 ambiguous: sc-2438a5933b0f5db1::0024 'Section 7(1)' with acts named ['foreign_awards_act', 'protocol_and_convention_act']; skipped
+2026-12-25 21:04:05,589 ambiguous: sc-2438a5933b0f5db1::0024 'Section 7(1)' with acts named ['foreign_awards_act', 'protocol_and_convention_act']; skipped
+2026-12-25 21:04:05,589 ambiguous: sc-2438a5933b0f5db1::0024 'Section 7(1)' with acts named ['foreign_awards_act', 'protocol_and_convention_act']; skipped
+2026-12-25 21:04:05,590 ambiguous: sc-2438a5933b0f5db1::0025 'Section 7(1)' with acts named ['foreign_awards_act', 'since_the_foreign_awards_act']; skipped
+2026-12-25 21:04:05,590 ambiguous: sc-2438a5933b0f5db1::0025 'Section 7(1)' with acts named ['foreign_awards_act', 'since_the_foreign_awards_act']; skipped
+2026-12-25 21:04:05,590 ambiguous: sc-2438a5933b0f5db1::0026 'Section 7(1)' with acts named []; skipped
+2026-12-25 21:04:05,590 ambiguous: sc-2438a5933b0f5db1::0028 'Section 34' with acts named []; skipped
+2026-12-25 21:04:05,590 ambiguous: sc-2438a5933b0f5db1::0028 'Section 48' with acts named []; skipped
+2026-12-25 21:04:05,590 ambiguous: sc-2438a5933b0f5db1::0028 'Section 48 (1)' with acts named []; skipped
+2026-12-25 21:04:05,590 ambiguous: sc-2438a5933b0f5db1::0028 'Section 34' with acts named []; skipped
+2026-12-25 21:04:05,590 ambiguous: sc-2438a5933b0f5db1::0029 'Section 34' with acts named []; skipped
+2026-12-25 21:04:05,590 ambiguous: sc-2438a5933b0f5db1::0031 'Section 28(3) of the Act' with acts named []; skipped
+2026-12-25 21:04:05,590 ambiguous: sc-2438a5933b0f5db1::0033 'Section 73' with acts named []; skipped
+2026-12-25 21:04:05,590 ambiguous: sc-2438a5933b0f5db1::0033 'section 70(2)' with acts named []; skipped
+2026-12-25 21:04:05,590 ambiguous: sc-2438a5933b0f5db1::0034 'section 33' with acts named []; skipped
+2026-12-25 21:04:05,590 ambiguous: sc-2438a5933b0f5db1::0034 'section 67' with acts named []; skipped
+2026-12-25 21:04:05,590 ambiguous: sc-2438a5933b0f5db1::0035 'Section 69' with acts named []; skipped
+2026-12-25 21:04:05,590 ambiguous: sc-2438a5933b0f5db1::0035 'Section 70' with acts named []; skipped
+2026-12-25 21:04:05,590 ambiguous: sc-2438a5933b0f5db1::0037 'Sections 24, 28' with acts named []; skipped
+2026-12-25 21:04:05,590 ambiguous: sc-2438a5933b0f5db1::0037 'Section 34' with acts named []; skipped
+2026-12-25 21:04:05,590 ambiguous: sc-2438a5933b0f5db1::0037 'Section 13(5) of the Act' with acts named []; skipped
+2026-12-25 21:04:05,590 ambiguous: sc-2438a5933b0f5db1::0037 'Section 16' with acts named []; skipped
+2026-12-25 21:04:05,590 ambiguous: sc-2438a5933b0f5db1::0037 'Section 34' with acts named []; skipped
+2026-12-25 21:04:05,590 ambiguous: sc-2438a5933b0f5db1::0040 'Section 34' with acts named []; skipped
+2026-12-25 21:04:05,590 ambiguous: sc-2438a5933b0f5db1::0040 'Section 34' with acts named []; skipped
+2026-12-25 21:04:05,590 ambiguous: sc-2438a5933b0f5db1::0046 'Section 28(3)' with acts named []; skipped
+2026-12-25 21:04:05,591 ambiguous: sc-2438a5933b0f5db1::0059 'S. 74' with acts named []; skipped
+2026-12-25 21:04:05,591 ambiguous: sc-2438a5933b0f5db1::0060 'S. 74' with acts named []; skipped
+2026-12-25 21:04:05,591 ambiguous: sc-2438a5933b0f5db1::0068 'Section 28(3) of the Act' with acts named []; skipped
+2026-12-25 21:04:05,592 ambiguous: sc-2438a5933b0f5db1::0080 'Section 74' with acts named []; skipped
+2026-12-25 21:04:05,592 ambiguous: sc-2438a5933b0f5db1::0080 'Section 74' with acts named []; skipped
+2026-12-25 21:04:05,592 ambiguous: sc-2438a5933b0f5db1::0090 'Section 28(3)' with acts named []; skipped
+2026-12-25 21:04:05,592 ambiguous: sc-2438a5933b0f5db1::0091 'Section 34(2) of the Act' with acts named []; skipped
+2026-12-25 21:04:05,593 ambiguous: sc-26aa2adfaf277f30::0008 'Section 74' with acts named []; skipped
+2026-12-25 21:04:05,593 ambiguous: sc-26aa2adfaf277f30::0010 'Section 74' with acts named []; skipped
+2026-12-25 21:04:05,593 ambiguous: sc-26aa2adfaf277f30::0010 'Section 74' with acts named []; skipped
+2026-12-25 21:04:05,593 ambiguous: sc-4ac8e2ee879b7a76::0001 'section16(3)' with acts named []; skipped
+2026-12-25 21:04:05,593 ambiguous: sc-4ac8e2ee879b7a76::0001 's. 16(3)' with acts named []; skipped
+2026-12-25 21:04:05,593 ambiguous: sc-4ac8e2ee879b7a76::0001 's. 9(2)' with acts named []; skipped
+2026-12-25 21:04:05,593 ambiguous: sc-4ac8e2ee879b7a76::0002 's. 9' with acts named []; skipped
+2026-12-25 21:04:05,593 ambiguous: sc-4ac8e2ee879b7a76::0003 'section 9' with acts named []; skipped
+2026-12-25 21:04:05,593 ambiguous: sc-4ac8e2ee879b7a76::0003 's. 9(4)' with acts named []; skipped
+2026-12-25 21:04:05,593 ambiguous: sc-4ac8e2ee879b7a76::0003 's. 9' with acts named []; skipped
+2026-12-25 21:04:05,593 ambiguous: sc-4ac8e2ee879b7a76::0003 'Section 9' with acts named []; skipped
+2026-12-25 21:04:05,593 ambiguous: sc-4ac8e2ee879b7a76::0003 'Section 9(4)' with acts named []; skipped
+2026-12-25 21:04:05,593 ambiguous: sc-4ac8e2ee879b7a76::0003 's. 16(3)' with acts named []; skipped
+2026-12-25 21:04:05,593 ambiguous: sc-4ac8e2ee879b7a76::0003 's. 9' with acts named []; skipped
+2026-12-25 21:04:05,593 ambiguous: sc-4ac8e2ee879b7a76::0004 'Section 27' with acts named []; skipped
+2026-12-25 21:04:05,593 ambiguous: sc-4ac8e2ee879b7a76::0004 's. 9(4) of the Act' with acts named []; skipped
+2026-12-25 21:04:05,593 ambiguous: sc-4ac8e2ee879b7a76::0004 's. 9(2)' with acts named []; skipped
+2026-12-25 21:04:05,593 ambiguous: sc-4ac8e2ee879b7a76::0005 'S. 16(3)' with acts named []; skipped
+2026-12-25 21:04:05,593 ambiguous: sc-4ac8e2ee879b7a76::0005 's. 1' with acts named []; skipped
+2026-12-25 21:04:05,593 ambiguous: sc-4ac8e2ee879b7a76::0005 's. 66' with acts named []; skipped
+2026-12-25 21:04:05,593 ambiguous: sc-4ac8e2ee879b7a76::0005 'S. 16(3)' with acts named []; skipped
+2026-12-25 21:04:05,593 ambiguous: sc-4ac8e2ee879b7a76::0006 'section 1' with acts named []; skipped
+2026-12-25 21:04:05,593 ambiguous: sc-4ac8e2ee879b7a76::0006 'section 16 (3)' with acts named []; skipped
+2026-12-25 21:04:05,593 ambiguous: sc-4ac8e2ee879b7a76::0006 'section 9(2)' with acts named []; skipped
+2026-12-25 21:04:05,593 ambiguous: sc-4ac8e2ee879b7a76::0007 's. 9(2) of the Act' with acts named []; skipped
+2026-12-25 21:04:05,593 ambiguous: sc-4ac8e2ee879b7a76::0008 's. 9 of the Act' with acts named []; skipped
+2026-12-25 21:04:05,594 ambiguous: sc-4ac8e2ee879b7a76::0009 'section 9 of the Act' with acts named []; skipped
+2026-12-25 21:04:05,594 ambiguous: sc-4ac8e2ee879b7a76::0009 's. 9 of the Act' with acts named []; skipped
+2026-12-25 21:04:05,594 ambiguous: sc-4ac8e2ee879b7a76::0010 's. 9' with acts named []; skipped
+2026-12-25 21:04:05,594 ambiguous: sc-4ac8e2ee879b7a76::0010 's. 9' with acts named []; skipped
+2026-12-25 21:04:05,594 ambiguous: sc-4ac8e2ee879b7a76::0010 's. 16(3)' with acts named []; skipped
+2026-12-25 21:04:05,594 ambiguous: sc-4ac8e2ee879b7a76::0010 'Section 16(3)' with acts named []; skipped
+2026-12-25 21:04:05,594 ambiguous: sc-4ac8e2ee879b7a76::0011 's. 9 (4)' with acts named []; skipped
+2026-12-25 21:04:05,594 ambiguous: sc-4ac8e2ee879b7a76::0011 's. 9' with acts named []; skipped
+2026-12-25 21:04:05,594 ambiguous: sc-4ac8e2ee879b7a76::0011 's. 9' with acts named []; skipped
+2026-12-25 21:04:05,594 ambiguous: sc-4ac8e2ee879b7a76::0012 's. 9' with acts named []; skipped
+2026-12-25 21:04:05,594 ambiguous: sc-4ac8e2ee879b7a76::0012 's. 16 (3)' with acts named []; skipped
+2026-12-25 21:04:05,594 ambiguous: sc-4ac8e2ee879b7a76::0012 'Section 6 of the Act' with acts named []; skipped
+2026-12-25 21:04:05,594 ambiguous: sc-4ac8e2ee879b7a76::0012 'Section 3' with acts named []; skipped
+2026-12-25 21:04:05,594 ambiguous: sc-4ac8e2ee879b7a76::0012 's. 4' with acts named []; skipped
+2026-12-25 21:04:05,594 ambiguous: sc-4ac8e2ee879b7a76::0012 's. 2' with acts named []; skipped
+2026-12-25 21:04:05,594 ambiguous: sc-4ac8e2ee879b7a76::0012 's. 4' with acts named []; skipped
+2026-12-25 21:04:05,594 ambiguous: sc-4ac8e2ee879b7a76::0012 'Section 9' with acts named []; skipped
+2026-12-25 21:04:05,594 ambiguous: sc-4ac8e2ee879b7a76::0013 's. 9 (4)' with acts named []; skipped
+2026-12-25 21:04:05,594 ambiguous: sc-4ac8e2ee879b7a76::0013 's. 16 (3)' with acts named []; skipped
+2026-12-25 21:04:05,594 ambiguous: sc-4ac8e2ee879b7a76::0013 'S. 9' with acts named []; skipped
+2026-12-25 21:04:05,594 ambiguous: sc-4ac8e2ee879b7a76::0013 'Section 27' with acts named []; skipped
+2026-12-25 21:04:05,594 ambiguous: sc-4ac8e2ee879b7a76::0014 's. 9' with acts named []; skipped
+2026-12-25 21:04:05,594 ambiguous: sc-4ac8e2ee879b7a76::0015 'Section 27' with acts named []; skipped
+2026-12-25 21:04:05,594 ambiguous: sc-4ac8e2ee879b7a76::0015 's. 9(2)' with acts named []; skipped
+2026-12-25 21:04:05,594 ambiguous: sc-796c056cd27c4167::0003 's. 2(12)' with acts named []; skipped
+2026-12-25 21:04:05,595 ambiguous: sc-796c056cd27c4167::0023 's. 74' with acts named []; skipped
+2026-12-25 21:04:05,595 ambiguous: sc-796c056cd27c4167::0024 's. 74' with acts named []; skipped
+2026-12-25 21:04:05,595 ambiguous: sc-796c056cd27c4167::0025 's. 74' with acts named []; skipped
+2026-12-25 21:04:05,595 ambiguous: sc-796c056cd27c4167::0027 's. 74' with acts named []; skipped
+2026-12-25 21:04:05,595 ambiguous: sc-796c056cd27c4167::0027 's. 74' with acts named []; skipped
+2026-12-25 21:04:05,595 ambiguous: sc-796c056cd27c4167::0028 'Section 74' with acts named []; skipped
+2026-12-25 21:04:05,595 ambiguous: sc-796c056cd27c4167::0036 's. 2(12)' with acts named []; skipped
+2026-12-25 21:04:05,596 ambiguous: sc-7e4e483983b04ca5::0003 's. 74' with acts named []; skipped
+2026-12-25 21:04:05,596 ambiguous: sc-7e4e483983b04ca5::0013 's. 74' with acts named []; skipped
+2026-12-25 21:04:05,596 ambiguous: sc-7e4e483983b04ca5::0014 's. 74' with acts named []; skipped
+2026-12-25 21:04:05,597 ambiguous: sc-8fcec41b4f558d04::0006 'S. 826' with acts named []; skipped
+2026-12-25 21:04:05,597 ambiguous: sc-8fcec41b4f558d04::0010 'section 79' with acts named []; skipped
+2026-12-25 21:04:05,597 ambiguous: sc-8fcec41b4f558d04::0016 'Section 56' with acts named ['chapter_iv_of_the_indian_contract_act', 'contract_act']; skipped
+2026-12-25 21:04:05,597 ambiguous: sc-8fcec41b4f558d04::0021 'S. 826' with acts named []; skipped
+2026-12-25 21:04:05,597 ambiguous: sc-8fcec41b4f558d04::0029 'section 9' with acts named []; skipped
+2026-12-25 21:04:05,598 ambiguous: sc-eca0bff456758075::0002 's. 2(9) of the Act' with acts named []; skipped
+2026-12-25 21:04:05,598 ambiguous: sc-eca0bff456758075::0003 'S. 2(5)' with acts named []; skipped
+2026-12-25 21:04:05,598 ambiguous: sc-eca0bff456758075::0004 's. 2(9) of the Act' with acts named []; skipped
+2026-12-25 21:04:05,598 ambiguous: sc-eca0bff456758075::0004 's. 2(5)' with acts named []; skipped
+2026-12-25 21:04:05,598 ambiguous: sc-eca0bff456758075::0005 'Sections 32' with acts named []; skipped
+2026-12-25 21:04:05,598 ambiguous: sc-eca0bff456758075::0005 'ss. 5 and 6' with acts named []; skipped
+2026-12-25 21:04:05,598 ambiguous: sc-eca0bff456758075::0006 's. 7' with acts named []; skipped
+2026-12-25 21:04:05,598 ambiguous: sc-eca0bff456758075::0006 's. 7' with acts named []; skipped
+2026-12-25 21:04:05,598 ambiguous: sc-eca0bff456758075::0009 'section 88D of the Act' with acts named []; skipped
+2026-12-25 21:04:05,599 ambiguous: sc-eca0bff456758075::0016 'ss. 5, 6, 7, 8, 9, 17A, 31A' with acts named []; skipped
+2026-12-25 21:04:05,599 ambiguous: sc-eca0bff456758075::0019 'S. 5' with acts named []; skipped
+2026-12-25 21:04:05,599 ambiguous: sc-eca0bff456758075::0030 's. 2(5)' with acts named []; skipped
+2026-12-25 21:04:05,599 ambiguous: sc-eca0bff456758075::0031 's. 2(00)' with acts named []; skipped
+2026-12-25 21:04:05,599 ambiguous: sc-eca0bff456758075::0035 's. 2(5)' with acts named []; skipped
+2026-12-25 21:04:05,599 ambiguous: sc-eca0bff456758075::0036 's. 2(5)' with acts named []; skipped
+2026-12-25 21:04:05,599 ambiguous: sc-eca0bff456758075::0036 's. 2(13)' with acts named []; skipped
+2026-12-25 21:04:05,599 ambiguous: sc-eca0bff456758075::0036 's. 2(20)' with acts named []; skipped
+2026-12-25 21:04:05,599 ambiguous: sc-eca0bff456758075::0036 's. 111' with acts named []; skipped
+2026-12-25 21:04:05,600 ambiguous: sc-eca0bff456758075::0039 's. 65' with acts named []; skipped
+2026-12-25 21:04:05,600 ambiguous: sc-eca0bff456758075::0039 's. 68' with acts named []; skipped
+2026-12-25 21:04:05,600 ambiguous: sc-eca0bff456758075::0039 's. 73' with acts named []; skipped
+2026-12-25 21:04:05,600 ambiguous: sc-eca0bff456758075::0039 'Section 73' with acts named []; skipped
+2026-12-25 21:04:05,600 ambiguous: sc-eca0bff456758075::0039 'section 56' with acts named []; skipped
+2026-12-25 21:04:05,600 ambiguous: sc-eca0bff456758075::0040 'section 56' with acts named []; skipped
+2026-12-25 21:04:05,600 ambiguous: sc-eca0bff456758075::0040 's. 73' with acts named []; skipped
+2026-12-25 21:04:05,600 ambiguous: sc-eca0bff456758075::0041 's. 2(10)' with acts named []; skipped
+2026-12-25 21:04:05,600 ambiguous: sc-eca0bff456758075::0044 's. 6' with acts named []; skipped
+2026-12-25 21:04:05,600 ambiguous: sc-eca0bff456758075::0044 'ss. 32' with acts named []; skipped
+2026-12-25 21:04:05,600 ambiguous: sc-eca0bff456758075::0044 'Section 34' with acts named []; skipped
+2026-12-25 21:04:05,600 ambiguous: sc-eca0bff456758075::0044 's. 31' with acts named []; skipped
+2026-12-25 21:04:05,600 ambiguous: sc-eca0bff456758075::0045 's. 36' with acts named []; skipped
+2026-12-25 21:04:05,600 ambiguous: sc-eca0bff456758075::0045 's. 7' with acts named []; skipped
+2026-12-25 21:04:05,600 ambiguous: sc-eca0bff456758075::0045 'ss. 5 and 6 of the Act' with acts named []; skipped
+2026-12-25 21:04:05,600 ambiguous: sc-eca0bff456758075::0052 'ss. 32' with acts named []; skipped
+2026-12-25 21:04:05,600 ambiguous: sc-eca0bff456758075::0054 's. 32E' with acts named []; skipped
+2026-12-25 21:04:05,600 ambiguous: sc-eca0bff456758075::0054 'S. 32G' with acts named []; skipped
+2026-12-25 21:04:05,600 ambiguous: sc-eca0bff456758075::0055 'ss. 32' with acts named []; skipped
+2026-12-25 21:04:05,600 ambiguous: sc-eca0bff456758075::0055 'S. 321' with acts named []; skipped
+2026-12-25 21:04:05,600 ambiguous: sc-eca0bff456758075::0055 'Section 32J' with acts named []; skipped
+2026-12-25 21:04:05,600 ambiguous: sc-eca0bff456758075::0055 'Section 32K' with acts named []; skipped
+2026-12-25 21:04:05,600 ambiguous: sc-eca0bff456758075::0055 'S. 32L' with acts named []; skipped
+2026-12-25 21:04:05,600 ambiguous: sc-eca0bff456758075::0055 's. 32M' with acts named []; skipped
+2026-12-25 21:04:05,600 ambiguous: sc-eca0bff456758075::0056 'Section 32N' with acts named []; skipped
+2026-12-25 21:04:05,600 ambiguous: sc-eca0bff456758075::0056 'Section 32P' with acts named []; skipped
+2026-12-25 21:04:05,600 ambiguous: sc-eca0bff456758075::0056 's. 320' with acts named []; skipped
+2026-12-25 21:04:05,600 ambiguous: sc-eca0bff456758075::0056 's. 32R' with acts named []; skipped
+2026-12-25 21:04:05,601 ambiguous: sc-eca0bff456758075::0060 's. 32M' with acts named []; skipped
+2026-12-25 21:04:05,601 ambiguous: sc-eca0bff456758075::0065 'Section 7' with acts named []; skipped
+2026-12-25 21:04:05,601 ambiguous: sc-eca0bff456758075::0065 'ss. 5 and 6 of the Act' with acts named []; skipped
+2026-12-25 21:04:05,601 ambiguous: sc-eca0bff456758075::0065 'Sections 5, 6 and 7 of the Act' with acts named []; skipped
+2026-12-25 21:04:05,601 ambiguous: sc-eca0bff456758075::0066 'section 5' with acts named []; skipped
+2026-12-25 21:04:05,601 ambiguous: sc-eca0bff456758075::0066 'sections 5 and 6' with acts named []; skipped
+2026-12-25 21:04:05,601 ambiguous: sc-eca0bff456758075::0066 'section 5' with acts named []; skipped
+2026-12-25 21:04:05,601 ambiguous: sc-eca0bff456758075::0067 's. 7' with acts named []; skipped
+2026-12-25 21:04:05,601 ambiguous: sc-eca0bff456758075::0069 'Sections 5 and 6' with acts named []; skipped
+2026-12-25 21:04:05,601 ambiguous: sc-eca0bff456758075::0070 'ss. 5 and 6 of the Act' with acts named []; skipped
+2026-12-25 21:04:05,601 ambiguous: sc-eca0bff456758075::0070 's. 7' with acts named []; skipped
+2026-12-25 21:04:05,601 ambiguous: sc-eca0bff456758075::0071 's. 7' with acts named []; skipped
+2026-12-25 21:04:05,601 ambiguous: sc-eca0bff456758075::0071 's. 7' with acts named []; skipped
+2026-12-25 21:04:05,601 ambiguous: sc-eca0bff456758075::0072 's. 7' with acts named []; skipped
+2026-12-25 21:04:05,601 ambiguous: sc-eca0bff456758075::0072 's. 7 of the Act' with acts named []; skipped
+2026-12-25 21:04:05,601 ambiguous: sc-eca0bff456758075::0073 's. 7' with acts named []; skipped
+2026-12-25 21:04:05,601 ambiguous: sc-eca0bff456758075::0075 'S. 552' with acts named []; skipped
+2026-12-25 21:04:05,601 ambiguous: sc-eca0bff456758075::0076 'S. 150' with acts named []; skipped
+2026-12-25 21:04:05,601 ambiguous: sc-eca0bff456758075::0077 's. 7 of the Act' with acts named []; skipped
+2026-12-25 21:04:05,601 ambiguous: statute-arbitration-extract::0000 'section 25' with acts named []; skipped
+2026-12-25 21:04:05,601 ambiguous: statute-arbitration-extract::0000 'section 32' with acts named []; skipped
+2026-12-25 21:04:05,601 ambiguous: statute-arbitration-extract::0003 's. 3' with acts named []; skipped
+2026-12-25 21:04:05,602 ambiguous: statute-arbitration-extract::0005 'section 8A' with acts named []; skipped
+2026-12-25 21:04:05,602 ambiguous: statute-arbitration-extract::0005 'section 8B' with acts named []; skipped
+2026-12-25 21:04:05,602 ambiguous: statute-arbitration-extract::0005 'section 8' with acts named []; skipped
+2026-12-25 21:04:05,602 ambiguous: statute-arbitration-extract::0006 'sections 9' with acts named []; skipped
+2026-12-25 21:04:05,602 ambiguous: statute-arbitration-extract::0006 'sections 9' with acts named []; skipped
+2026-12-25 21:04:05,602 ambiguous: statute-arbitration-extract::0007 's. 4' with acts named []; skipped
+2026-12-25 21:04:05,602 ambiguous: statute-arbitration-extract::0007 's. 4' with acts named []; skipped
+2026-12-25 21:04:05,602 ambiguous: statute-contract-extract::0015 's. 4' with acts named []; skipped
+2026-12-25 21:04:05,602 ambiguous: statute-contract-extract::0015 's. 74' with acts named []; skipped
+2026-12-25 21:04:05,602 ambiguous: statute-contract-extract::0018 's. 65' with acts named []; skipped
+2026-12-25 21:04:05,602 ambiguous: statute-contract-extract::0018 's. 65' with acts named []; skipped
+2026-12-25 21:04:05,602 ambiguous: statute-contract-extract::0018 's. 65' with acts named []; skipped
+2026-12-25 21:04:05,602 ambiguous: statute-contract-extract::0018 's. 65' with acts named []; skipped
+2026-12-25 21:04:05,602 ambiguous: statute-contract-extract::0018 's. 65' with acts named []; skipped
+2026-12-25 21:04:05,602 ambiguous: statute-contract-extract::0018 's. 65' with acts named []; skipped
+2026-12-25 21:04:05,602 ambiguous: statute-contract-extract::0018 's. 65' with acts named []; skipped
+2026-12-25 21:04:05,602 ambiguous: statute-contract-extract::0018 's. 65' with acts named []; skipped
+2026-12-25 21:04:05,602 ambiguous: statute-contract-extract::0018 's. 65' with acts named []; skipped
+2026-12-25 21:04:05,602 ambiguous: statute-contract-extract::0018 's. 65' with acts named []; skipped
+2026-12-25 21:04:05,602 ambiguous: statute-contract-extract::0018 's. 65' with acts named []; skipped
+2026-12-25 21:04:05,602 ambiguous: statute-contract-extract::0018 's. 65' with acts named []; skipped
+2026-12-25 21:04:05,602 ambiguous: statute-contract-extract::0018 's. 4' with acts named []; skipped
+2026-12-25 21:04:05,617 ambiguous: sc-796c056cd27c4167::0003 's. 2(12)' with acts named []; skipped
+2026-12-25 21:04:05,618 ambiguous: sc-796c056cd27c4167::0023 's. 74' with acts named []; skipped
+2026-12-25 21:04:05,618 ambiguous: sc-796c056cd27c4167::0024 's. 74' with acts named []; skipped
+2026-12-25 21:04:05,618 ambiguous: sc-796c056cd27c4167::0025 's. 74' with acts named []; skipped
+2026-12-25 21:04:05,618 ambiguous: sc-796c056cd27c4167::0027 's. 74' with acts named []; skipped
+2026-12-25 21:04:05,618 ambiguous: sc-796c056cd27c4167::0027 's. 74' with acts named []; skipped
+2026-12-25 21:04:05,618 ambiguous: sc-796c056cd27c4167::0028 'Section 74' with acts named []; skipped
+2026-12-25 21:04:05,618 ambiguous: sc-796c056cd27c4167::0036 's. 2(12)' with acts named []; skipped
+2026-12-25 21:04:05,619 ambiguous: sc-26aa2adfaf277f30::0008 'Section 74' with acts named []; skipped
+2026-12-25 21:04:05,619 ambiguous: sc-26aa2adfaf277f30::0010 'Section 74' with acts named []; skipped
+2026-12-25 21:04:05,619 ambiguous: sc-26aa2adfaf277f30::0010 'Section 74' with acts named []; skipped
+2026-12-25 21:04:05,619 ambiguous: sc-7e4e483983b04ca5::0003 's. 74' with acts named []; skipped
+2026-12-25 21:04:05,620 ambiguous: sc-7e4e483983b04ca5::0013 's. 74' with acts named []; skipped
+2026-12-25 21:04:05,620 ambiguous: sc-7e4e483983b04ca5::0014 's. 74' with acts named []; skipped
+2026-12-25 21:04:05,620 ambiguous: sc-2438a5933b0f5db1::0001 'Sections 28' with acts named []; skipped
+2026-12-25 21:04:05,620 ambiguous: sc-2438a5933b0f5db1::0001 'Section 34 of the Act' with acts named []; skipped
+2026-12-25 21:04:05,620 ambiguous: sc-2438a5933b0f5db1::0001 'Section 34' with acts named []; skipped
+2026-12-25 21:04:05,620 ambiguous: sc-2438a5933b0f5db1::0001 'Section 34' with acts named []; skipped
+2026-12-25 21:04:05,620 ambiguous: sc-2438a5933b0f5db1::0003 'Section 75' with acts named []; skipped
+2026-12-25 21:04:05,620 ambiguous: sc-2438a5933b0f5db1::0003 'Section 81' with acts named []; skipped
+2026-12-25 21:04:05,620 ambiguous: sc-2438a5933b0f5db1::0003 'Section 34 of the Act' with acts named []; skipped
+2026-12-25 21:04:05,620 ambiguous: sc-2438a5933b0f5db1::0003 'section 2' with acts named []; skipped
+2026-12-25 21:04:05,620 ambiguous: sc-2438a5933b0f5db1::0003 'section 2' with acts named []; skipped
+2026-12-25 21:04:05,621 ambiguous: sc-2438a5933b0f5db1::0006 'Sections 20, 21 and 22' with acts named []; skipped
+2026-12-25 21:04:05,621 ambiguous: sc-2438a5933b0f5db1::0006 'Sections 23, 24 and 25' with acts named []; skipped
+2026-12-25 21:04:05,621 ambiguous: sc-2438a5933b0f5db1::0006 'Section 24' with acts named []; skipped
+2026-12-25 21:04:05,621 ambiguous: sc-2438a5933b0f5db1::0007 'Sections 28 and 31' with acts named []; skipped
+2026-12-25 21:04:05,621 ambiguous: sc-2438a5933b0f5db1::0007 'Sections 28 and 31' with acts named []; skipped
+2026-12-25 21:04:05,621 ambiguous: sc-2438a5933b0f5db1::0009 'section 30' with acts named []; skipped
+2026-12-25 21:04:05,621 ambiguous: sc-2438a5933b0f5db1::0009 'section 20' with acts named []; skipped
+2026-12-25 21:04:05,621 ambiguous: sc-2438a5933b0f5db1::0013 'Sections 24, 28' with acts named ['contract_act', 'transfer_of_property_act']; skipped
+2026-12-25 21:04:05,621 ambiguous: sc-2438a5933b0f5db1::0013 'Section 28' with acts named ['contract_act', 'transfer_of_property_act']; skipped
+2026-12-25 21:04:05,621 ambiguous: sc-2438a5933b0f5db1::0014 'Section 31(3)' with acts named ['contract_act', 'transfer_of_property_act']; skipped
+2026-12-25 21:04:05,621 ambiguous: sc-2438a5933b0f5db1::0014 'Section 34' with acts named ['contract_act', 'transfer_of_property_act']; skipped
+2026-12-25 21:04:05,621 ambiguous: sc-2438a5933b0f5db1::0015 'Section 34' with acts named []; skipped
+2026-12-25 21:04:05,621 ambiguous: sc-2438a5933b0f5db1::0016 'Section 34' with acts named []; skipped
+2026-12-25 21:04:05,621 ambiguous: sc-2438a5933b0f5db1::0016 'section 2' with acts named []; skipped
+2026-12-25 21:04:05,621 ambiguous: sc-2438a5933b0f5db1::0016 'Section 34' with acts named []; skipped
+2026-12-25 21:04:05,622 ambiguous: sc-2438a5933b0f5db1::0023 'Section 7(1)' with acts named []; skipped
+2026-12-25 21:04:05,622 ambiguous: sc-2438a5933b0f5db1::0024 'Section 7(1)' with acts named ['foreign_awards_act', 'protocol_and_convention_act']; skipped
+2026-12-25 21:04:05,622 ambiguous: sc-2438a5933b0f5db1::0024 'Section 7(1)' with acts named ['foreign_awards_act', 'protocol_and_convention_act']; skipped
+2026-12-25 21:04:05,622 ambiguous: sc-2438a5933b0f5db1::0024 'Section 7(1)' with acts named ['foreign_awards_act', 'protocol_and_convention_act']; skipped
+2026-12-25 21:04:05,622 ambiguous: sc-2438a5933b0f5db1::0025 'Section 7(1)' with acts named ['foreign_awards_act', 'since_the_foreign_awards_act']; skipped
+2026-12-25 21:04:05,622 ambiguous: sc-2438a5933b0f5db1::0025 'Section 7(1)' with acts named ['foreign_awards_act', 'since_the_foreign_awards_act']; skipped
+2026-12-25 21:04:05,622 ambiguous: sc-2438a5933b0f5db1::0026 'Section 7(1)' with acts named []; skipped
+2026-12-25 21:04:05,622 ambiguous: sc-2438a5933b0f5db1::0028 'Section 34' with acts named []; skipped
+2026-12-25 21:04:05,622 ambiguous: sc-2438a5933b0f5db1::0028 'Section 48' with acts named []; skipped
+2026-12-25 21:04:05,622 ambiguous: sc-2438a5933b0f5db1::0028 'Section 48 (1)' with acts named []; skipped
+2026-12-25 21:04:05,622 ambiguous: sc-2438a5933b0f5db1::0028 'Section 34' with acts named []; skipped
+2026-12-25 21:04:05,622 ambiguous: sc-2438a5933b0f5db1::0029 'Section 34' with acts named []; skipped
+2026-12-25 21:04:05,622 ambiguous: sc-2438a5933b0f5db1::0031 'Section 28(3) of the Act' with acts named []; skipped
+2026-12-25 21:04:05,622 ambiguous: sc-2438a5933b0f5db1::0033 'Section 73' with acts named []; skipped
+2026-12-25 21:04:05,622 ambiguous: sc-2438a5933b0f5db1::0033 'section 70(2)' with acts named []; skipped
+2026-12-25 21:04:05,622 ambiguous: sc-2438a5933b0f5db1::0034 'section 33' with acts named []; skipped
+2026-12-25 21:04:05,622 ambiguous: sc-2438a5933b0f5db1::0034 'section 67' with acts named []; skipped
+2026-12-25 21:04:05,622 ambiguous: sc-2438a5933b0f5db1::0035 'Section 69' with acts named []; skipped
+2026-12-25 21:04:05,622 ambiguous: sc-2438a5933b0f5db1::0035 'Section 70' with acts named []; skipped
+2026-12-25 21:04:05,623 ambiguous: sc-2438a5933b0f5db1::0037 'Sections 24, 28' with acts named []; skipped
+2026-12-25 21:04:05,623 ambiguous: sc-2438a5933b0f5db1::0037 'Section 34' with acts named []; skipped
+2026-12-25 21:04:05,623 ambiguous: sc-2438a5933b0f5db1::0037 'Section 13(5) of the Act' with acts named []; skipped
+2026-12-25 21:04:05,623 ambiguous: sc-2438a5933b0f5db1::0037 'Section 16' with acts named []; skipped
+2026-12-25 21:04:05,623 ambiguous: sc-2438a5933b0f5db1::0037 'Section 34' with acts named []; skipped
+2026-12-25 21:04:05,623 ambiguous: sc-2438a5933b0f5db1::0040 'Section 34' with acts named []; skipped
+2026-12-25 21:04:05,623 ambiguous: sc-2438a5933b0f5db1::0040 'Section 34' with acts named []; skipped
+2026-12-25 21:04:05,623 ambiguous: sc-2438a5933b0f5db1::0046 'Section 28(3)' with acts named []; skipped
+2026-12-25 21:04:05,624 ambiguous: sc-2438a5933b0f5db1::0059 'S. 74' with acts named []; skipped
+2026-12-25 21:04:05,624 ambiguous: sc-2438a5933b0f5db1::0060 'S. 74' with acts named []; skipped
+2026-12-25 21:04:05,624 ambiguous: sc-2438a5933b0f5db1::0068 'Section 28(3) of the Act' with acts named []; skipped
+2026-12-25 21:04:05,624 ambiguous: sc-2438a5933b0f5db1::0080 'Section 74' with acts named []; skipped
+2026-12-25 21:04:05,624 ambiguous: sc-2438a5933b0f5db1::0080 'Section 74' with acts named []; skipped
+2026-12-25 21:04:05,625 ambiguous: sc-2438a5933b0f5db1::0090 'Section 28(3)' with acts named []; skipped
+2026-12-25 21:04:05,625 ambiguous: sc-2438a5933b0f5db1::0091 'Section 34(2) of the Act' with acts named []; skipped
+2026-12-25 21:04:05,626 ambiguous: sc-8fcec41b4f558d04::0006 'S. 826' with acts named []; skipped
+2026-12-25 21:04:05,626 ambiguous: sc-8fcec41b4f558d04::0010 'section 79' with acts named []; skipped
+2026-12-25 21:04:05,626 ambiguous: sc-8fcec41b4f558d04::0016 'Section 56' with acts named ['chapter_iv_of_the_indian_contract_act', 'contract_act']; skipped
+2026-12-25 21:04:05,626 ambiguous: sc-8fcec41b4f558d04::0021 'S. 826' with acts named []; skipped
+2026-12-25 21:04:05,627 ambiguous: sc-8fcec41b4f558d04::0029 'section 9' with acts named []; skipped
+2026-12-25 21:04:05,628 ambiguous: sc-03d72be4fab2889e::0003 'Sections 276C, 277, 278' with acts named ['income_tax_act', 'wealth_tax_act']; skipped
+2026-12-25 21:04:05,628 ambiguous: sc-03d72be4fab2889e::0003 'Section 278B' with acts named ['income_tax_act', 'wealth_tax_act']; skipped
+2026-12-25 21:04:05,628 ambiguous: sc-03d72be4fab2889e::0003 'Section 35' with acts named ['income_tax_act', 'wealth_tax_act']; skipped
+2026-12-25 21:04:05,628 ambiguous: sc-03d72be4fab2889e::0010 'Section 11' with acts named []; skipped
+2026-12-25 21:04:05,628 ambiguous: sc-03d72be4fab2889e::0010 'Section 7' with acts named []; skipped
+2026-12-25 21:04:05,628 ambiguous: sc-03d72be4fab2889e::0018 'Section 50' with acts named ['fera_act', 'foreign_exchange_regulation_act', 'income_tax_act_and_wealth_tax_act']; skipped
+2026-12-25 21:04:05,628 ambiguous: sc-03d72be4fab2889e::0020 'Section 13' with acts named []; skipped
+2026-12-25 21:04:05,628 ambiguous: sc-03d72be4fab2889e::0020 'section 18' with acts named []; skipped
+2026-12-25 21:04:05,628 ambiguous: sc-03d72be4fab2889e::0020 'Section 18A' with acts named []; skipped
+2026-12-25 21:04:05,628 ambiguous: sc-03d72be4fab2889e::0020 'section 19' with acts named []; skipped
+2026-12-25 21:04:05,628 ambiguous: sc-03d72be4fab2889e::0020 'section 44' with acts named []; skipped
+2026-12-25 21:04:05,628 ambiguous: sc-03d72be4fab2889e::0020 'sections 57 and 58' with acts named []; skipped
+2026-12-25 21:04:05,629 ambiguous: sc-03d72be4fab2889e::0025 'Section 11' with acts named []; skipped
+2026-12-25 21:04:05,629 ambiguous: sc-03d72be4fab2889e::0029 'Section 62' with acts named []; skipped
+2026-12-25 21:04:05,629 ambiguous: sc-03d72be4fab2889e::0029 'Section 62' with acts named []; skipped
+2026-12-25 21:04:05,629 ambiguous: sc-03d72be4fab2889e::0034 'Sections 277 and 278 of the Act' with acts named ['companies_act', 'girls_act']; skipped
+2026-12-25 21:04:05,629 ambiguous: sc-03d72be4fab2889e::0034 'Section 277 and 278' with acts named ['companies_act', 'girls_act']; skipped
+2026-12-25 21:04:05,629 ambiguous: sc-03d72be4fab2889e::0034 'Section 277' with acts named ['companies_act', 'girls_act']; skipped
+2026-12-25 21:04:05,629 ambiguous: sc-03d72be4fab2889e::0034 'Section 3(1)' with acts named ['companies_act', 'girls_act']; skipped
+2026-12-25 21:04:05,629 ambiguous: sc-03d72be4fab2889e::0035 'Section 3(1)' with acts named []; skipped
+2026-12-25 21:04:05,629 ambiguous: sc-03d72be4fab2889e::0035 'Section 3(1)' with acts named []; skipped
+2026-12-25 21:04:05,630 ambiguous: sc-03d72be4fab2889e::0038 'Section 16 of the Act' with acts named []; skipped
+2026-12-25 21:04:05,630 ambiguous: sc-03d72be4fab2889e::0038 'Section 16 of the Act' with acts named []; skipped
+2026-12-25 21:04:05,630 ambiguous: sc-03d72be4fab2889e::0040 'Section 5' with acts named []; skipped
+2026-12-25 21:04:05,630 ambiguous: sc-03d72be4fab2889e::0040 'Section 6' with acts named []; skipped
+2026-12-25 21:04:05,630 ambiguous: sc-03d72be4fab2889e::0040 'Section 5' with acts named []; skipped
+2026-12-25 21:04:05,630 ambiguous: sc-03d72be4fab2889e::0045 'Section 420' with acts named []; skipped
+2026-12-25 21:04:05,630 ambiguous: sc-03d72be4fab2889e::0045 'Section 417' with acts named []; skipped
+2026-12-25 21:04:05,630 ambiguous: sc-03d72be4fab2889e::0046 'Section 417' with acts named []; skipped
+2026-12-25 21:04:05,630 ambiguous: sc-03d72be4fab2889e::0046 'Section 420' with acts named []; skipped
+2026-12-25 21:04:05,630 ambiguous: sc-03d72be4fab2889e::0052 'Section 13' with acts named []; skipped
+2026-12-25 21:04:05,630 ambiguous: sc-03d72be4fab2889e::0052 'section 18' with acts named []; skipped
+2026-12-25 21:04:05,630 ambiguous: sc-03d72be4fab2889e::0052 'Section 18A' with acts named []; skipped
+2026-12-25 21:04:05,630 ambiguous: sc-03d72be4fab2889e::0052 'Section 19' with acts named []; skipped
+2026-12-25 21:04:05,630 ambiguous: sc-03d72be4fab2889e::0052 'Section 44' with acts named []; skipped
+2026-12-25 21:04:05,630 ambiguous: sc-03d72be4fab2889e::0052 'Sections 57 and 58' with acts named []; skipped
+2026-12-25 21:04:05,630 ambiguous: sc-03d72be4fab2889e::0055 'Section 56 of the Act' with acts named []; skipped
+2026-12-25 21:04:05,630 ambiguous: sc-03d72be4fab2889e::0056 'Section 56' with acts named []; skipped
+2026-12-25 21:04:05,630 ambiguous: sc-03d72be4fab2889e::0056 'Section 56' with acts named []; skipped
+2026-12-25 21:04:05,631 ambiguous: sc-03d72be4fab2889e::0059 'Section 56' with acts named []; skipped
+2026-12-25 21:04:05,631 ambiguous: sc-03d72be4fab2889e::0059 'Section 56' with acts named []; skipped
+2026-12-25 21:04:05,631 ambiguous: sc-03d72be4fab2889e::0059 'Section 56' with acts named []; skipped
+2026-12-25 21:04:05,631 ambiguous: sc-03d72be4fab2889e::0059 'Section 56' with acts named []; skipped
+2026-12-25 21:04:05,631 ambiguous: sc-03d72be4fab2889e::0059 'Section 56' with acts named []; skipped
+2026-12-25 21:04:05,631 ambiguous: sc-03d72be4fab2889e::0060 'Section 56' with acts named []; skipped
+2026-12-25 21:04:05,631 ambiguous: sc-03d72be4fab2889e::0060 'Section 56' with acts named []; skipped
+2026-12-25 21:04:05,631 ambiguous: sc-03d72be4fab2889e::0062 'Section 56' with acts named []; skipped
+2026-12-25 21:04:05,631 ambiguous: sc-03d72be4fab2889e::0062 'Section 56 of the Act' with acts named []; skipped
+2026-12-25 21:04:05,631 ambiguous: sc-03d72be4fab2889e::0063 'Section 56 of the Act' with acts named []; skipped
+2026-12-25 21:04:05,631 ambiguous: sc-03d72be4fab2889e::0063 'Section 56 of the Act' with acts named []; skipped
+2026-12-25 21:04:05,631 ambiguous: sc-03d72be4fab2889e::0064 'Section 56' with acts named []; skipped
+2026-12-25 21:04:05,631 ambiguous: sc-4ac8e2ee879b7a76::0001 'section16(3)' with acts named []; skipped
+2026-12-25 21:04:05,631 ambiguous: sc-4ac8e2ee879b7a76::0001 's. 16(3)' with acts named []; skipped
+2026-12-25 21:04:05,631 ambiguous: sc-4ac8e2ee879b7a76::0001 's. 9(2)' with acts named []; skipped
+2026-12-25 21:04:05,631 ambiguous: sc-4ac8e2ee879b7a76::0002 's. 9' with acts named []; skipped
+2026-12-25 21:04:05,631 ambiguous: sc-4ac8e2ee879b7a76::0003 'section 9' with acts named []; skipped
+2026-12-25 21:04:05,631 ambiguous: sc-4ac8e2ee879b7a76::0003 's. 9(4)' with acts named []; skipped
+2026-12-25 21:04:05,631 ambiguous: sc-4ac8e2ee879b7a76::0003 's. 9' with acts named []; skipped
+2026-12-25 21:04:05,631 ambiguous: sc-4ac8e2ee879b7a76::0003 'Section 9' with acts named []; skipped
+2026-12-25 21:04:05,631 ambiguous: sc-4ac8e2ee879b7a76::0003 'Section 9(4)' with acts named []; skipped
+2026-12-25 21:04:05,631 ambiguous: sc-4ac8e2ee879b7a76::0003 's. 16(3)' with acts named []; skipped
+2026-12-25 21:04:05,631 ambiguous: sc-4ac8e2ee879b7a76::0003 's. 9' with acts named []; skipped
+2026-12-25 21:04:05,631 ambiguous: sc-4ac8e2ee879b7a76::0004 'Section 27' with acts named []; skipped
+2026-12-25 21:04:05,631 ambiguous: sc-4ac8e2ee879b7a76::0004 's. 9(4) of the Act' with acts named []; skipped
+2026-12-25 21:04:05,632 ambiguous: sc-4ac8e2ee879b7a76::0004 's. 9(2)' with acts named []; skipped
+2026-12-25 21:04:05,632 ambiguous: sc-4ac8e2ee879b7a76::0005 'S. 16(3)' with acts named []; skipped
+2026-12-25 21:04:05,632 ambiguous: sc-4ac8e2ee879b7a76::0005 's. 1' with acts named []; skipped
+2026-12-25 21:04:05,632 ambiguous: sc-4ac8e2ee879b7a76::0005 's. 66' with acts named []; skipped
+2026-12-25 21:04:05,632 ambiguous: sc-4ac8e2ee879b7a76::0005 'S. 16(3)' with acts named []; skipped
+2026-12-25 21:04:05,632 ambiguous: sc-4ac8e2ee879b7a76::0006 'section 1' with acts named []; skipped
+2026-12-25 21:04:05,632 ambiguous: sc-4ac8e2ee879b7a76::0006 'section 16 (3)' with acts named []; skipped
+2026-12-25 21:04:05,632 ambiguous: sc-4ac8e2ee879b7a76::0006 'section 9(2)' with acts named []; skipped
+2026-12-25 21:04:05,632 ambiguous: sc-4ac8e2ee879b7a76::0007 's. 9(2) of the Act' with acts named []; skipped
+2026-12-25 21:04:05,632 ambiguous: sc-4ac8e2ee879b7a76::0008 's. 9 of the Act' with acts named []; skipped
+2026-12-25 21:04:05,632 ambiguous: sc-4ac8e2ee879b7a76::0009 'section 9 of the Act' with acts named []; skipped
+2026-12-25 21:04:05,632 ambiguous: sc-4ac8e2ee879b7a76::0009 's. 9 of the Act' with acts named []; skipped
+2026-12-25 21:04:05,632 ambiguous: sc-4ac8e2ee879b7a76::0010 's. 9' with acts named []; skipped
+2026-12-25 21:04:05,632 ambiguous: sc-4ac8e2ee879b7a76::0010 's. 9' with acts named []; skipped
+2026-12-25 21:04:05,632 ambiguous: sc-4ac8e2ee879b7a76::0010 's. 16(3)' with acts named []; skipped
+2026-12-25 21:04:05,632 ambiguous: sc-4ac8e2ee879b7a76::0010 'Section 16(3)' with acts named []; skipped
+2026-12-25 21:04:05,632 ambiguous: sc-4ac8e2ee879b7a76::0011 's. 9 (4)' with acts named []; skipped
+2026-12-25 21:04:05,632 ambiguous: sc-4ac8e2ee879b7a76::0011 's. 9' with acts named []; skipped
+2026-12-25 21:04:05,632 ambiguous: sc-4ac8e2ee879b7a76::0011 's. 9' with acts named []; skipped
+2026-12-25 21:04:05,632 ambiguous: sc-4ac8e2ee879b7a76::0012 's. 9' with acts named []; skipped
+2026-12-25 21:04:05,632 ambiguous: sc-4ac8e2ee879b7a76::0012 's. 16 (3)' with acts named []; skipped
+2026-12-25 21:04:05,632 ambiguous: sc-4ac8e2ee879b7a76::0012 'Section 6 of the Act' with acts named []; skipped
+2026-12-25 21:04:05,632 ambiguous: sc-4ac8e2ee879b7a76::0012 'Section 3' with acts named []; skipped
+2026-12-25 21:04:05,632 ambiguous: sc-4ac8e2ee879b7a76::0012 's. 4' with acts named []; skipped
+2026-12-25 21:04:05,632 ambiguous: sc-4ac8e2ee879b7a76::0012 's. 2' with acts named []; skipped
+2026-12-25 21:04:05,632 ambiguous: sc-4ac8e2ee879b7a76::0012 's. 4' with acts named []; skipped
+2026-12-25 21:04:05,632 ambiguous: sc-4ac8e2ee879b7a76::0012 'Section 9' with acts named []; skipped
+2026-12-25 21:04:05,632 ambiguous: sc-4ac8e2ee879b7a76::0013 's. 9 (4)' with acts named []; skipped
+2026-12-25 21:04:05,632 ambiguous: sc-4ac8e2ee879b7a76::0013 's. 16 (3)' with acts named []; skipped
+2026-12-25 21:04:05,632 ambiguous: sc-4ac8e2ee879b7a76::0013 'S. 9' with acts named []; skipped
+2026-12-25 21:04:05,632 ambiguous: sc-4ac8e2ee879b7a76::0013 'Section 27' with acts named []; skipped
+2026-12-25 21:04:05,632 ambiguous: sc-4ac8e2ee879b7a76::0014 's. 9' with acts named []; skipped
+2026-12-25 21:04:05,632 ambiguous: sc-4ac8e2ee879b7a76::0015 'Section 27' with acts named []; skipped
+2026-12-25 21:04:05,632 ambiguous: sc-4ac8e2ee879b7a76::0015 's. 9(2)' with acts named []; skipped
+2026-12-25 21:04:05,632 ambiguous: sc-eca0bff456758075::0002 's. 2(9) of the Act' with acts named []; skipped
+2026-12-25 21:04:05,632 ambiguous: sc-eca0bff456758075::0003 'S. 2(5)' with acts named []; skipped
+2026-12-25 21:04:05,633 ambiguous: sc-eca0bff456758075::0004 's. 2(9) of the Act' with acts named []; skipped
+2026-12-25 21:04:05,633 ambiguous: sc-eca0bff456758075::0004 's. 2(5)' with acts named []; skipped
+2026-12-25 21:04:05,633 ambiguous: sc-eca0bff456758075::0005 'Sections 32' with acts named []; skipped
+2026-12-25 21:04:05,633 ambiguous: sc-eca0bff456758075::0005 'ss. 5 and 6' with acts named []; skipped
+2026-12-25 21:04:05,633 ambiguous: sc-eca0bff456758075::0006 's. 7' with acts named []; skipped
+2026-12-25 21:04:05,633 ambiguous: sc-eca0bff456758075::0006 's. 7' with acts named []; skipped
+2026-12-25 21:04:05,633 ambiguous: sc-eca0bff456758075::0009 'section 88D of the Act' with acts named []; skipped
+2026-12-25 21:04:05,633 ambiguous: sc-eca0bff456758075::0016 'ss. 5, 6, 7, 8, 9, 17A, 31A' with acts named []; skipped
+2026-12-25 21:04:05,633 ambiguous: sc-eca0bff456758075::0019 'S. 5' with acts named []; skipped
+2026-12-25 21:04:05,634 ambiguous: sc-eca0bff456758075::0030 's. 2(5)' with acts named []; skipped
+2026-12-25 21:04:05,634 ambiguous: sc-eca0bff456758075::0031 's. 2(00)' with acts named []; skipped
+2026-12-25 21:04:05,634 ambiguous: sc-eca0bff456758075::0035 's. 2(5)' with acts named []; skipped
+2026-12-25 21:04:05,634 ambiguous: sc-eca0bff456758075::0036 's. 2(5)' with acts named []; skipped
+2026-12-25 21:04:05,634 ambiguous: sc-eca0bff456758075::0036 's. 2(13)' with acts named []; skipped
+2026-12-25 21:04:05,634 ambiguous: sc-eca0bff456758075::0036 's. 2(20)' with acts named []; skipped
+2026-12-25 21:04:05,634 ambiguous: sc-eca0bff456758075::0036 's. 111' with acts named []; skipped
+2026-12-25 21:04:05,634 ambiguous: sc-eca0bff456758075::0039 's. 65' with acts named []; skipped
+2026-12-25 21:04:05,634 ambiguous: sc-eca0bff456758075::0039 's. 68' with acts named []; skipped
+2026-12-25 21:04:05,634 ambiguous: sc-eca0bff456758075::0039 's. 73' with acts named []; skipped
+2026-12-25 21:04:05,634 ambiguous: sc-eca0bff456758075::0039 'Section 73' with acts named []; skipped
+2026-12-25 21:04:05,634 ambiguous: sc-eca0bff456758075::0039 'section 56' with acts named []; skipped
+2026-12-25 21:04:05,634 ambiguous: sc-eca0bff456758075::0040 'section 56' with acts named []; skipped
+2026-12-25 21:04:05,634 ambiguous: sc-eca0bff456758075::0040 's. 73' with acts named []; skipped
+2026-12-25 21:04:05,634 ambiguous: sc-eca0bff456758075::0041 's. 2(10)' with acts named []; skipped
+2026-12-25 21:04:05,634 ambiguous: sc-eca0bff456758075::0044 's. 6' with acts named []; skipped
+2026-12-25 21:04:05,634 ambiguous: sc-eca0bff456758075::0044 'ss. 32' with acts named []; skipped
+2026-12-25 21:04:05,634 ambiguous: sc-eca0bff456758075::0044 'Section 34' with acts named []; skipped
+2026-12-25 21:04:05,634 ambiguous: sc-eca0bff456758075::0044 's. 31' with acts named []; skipped
+2026-12-25 21:04:05,634 ambiguous: sc-eca0bff456758075::0045 's. 36' with acts named []; skipped
+2026-12-25 21:04:05,634 ambiguous: sc-eca0bff456758075::0045 's. 7' with acts named []; skipped
+2026-12-25 21:04:05,634 ambiguous: sc-eca0bff456758075::0045 'ss. 5 and 6 of the Act' with acts named []; skipped
+2026-12-25 21:04:05,635 ambiguous: sc-eca0bff456758075::0052 'ss. 32' with acts named []; skipped
+2026-12-25 21:04:05,635 ambiguous: sc-eca0bff456758075::0054 's. 32E' with acts named []; skipped
+2026-12-25 21:04:05,635 ambiguous: sc-eca0bff456758075::0054 'S. 32G' with acts named []; skipped
+2026-12-25 21:04:05,635 ambiguous: sc-eca0bff456758075::0055 'ss. 32' with acts named []; skipped
+2026-12-25 21:04:05,635 ambiguous: sc-eca0bff456758075::0055 'S. 321' with acts named []; skipped
+2026-12-25 21:04:05,635 ambiguous: sc-eca0bff456758075::0055 'Section 32J' with acts named []; skipped
+2026-12-25 21:04:05,635 ambiguous: sc-eca0bff456758075::0055 'Section 32K' with acts named []; skipped
+2026-12-25 21:04:05,635 ambiguous: sc-eca0bff456758075::0055 'S. 32L' with acts named []; skipped
+2026-12-25 21:04:05,635 ambiguous: sc-eca0bff456758075::0055 's. 32M' with acts named []; skipped
+2026-12-25 21:04:05,635 ambiguous: sc-eca0bff456758075::0056 'Section 32N' with acts named []; skipped
+2026-12-25 21:04:05,635 ambiguous: sc-eca0bff456758075::0056 'Section 32P' with acts named []; skipped
+2026-12-25 21:04:05,635 ambiguous: sc-eca0bff456758075::0056 's. 320' with acts named []; skipped
+2026-12-25 21:04:05,635 ambiguous: sc-eca0bff456758075::0056 's. 32R' with acts named []; skipped
+2026-12-25 21:04:05,635 ambiguous: sc-eca0bff456758075::0060 's. 32M' with acts named []; skipped
+2026-12-25 21:04:05,635 ambiguous: sc-eca0bff456758075::0065 'Section 7' with acts named []; skipped
+2026-12-25 21:04:05,635 ambiguous: sc-eca0bff456758075::0065 'ss. 5 and 6 of the Act' with acts named []; skipped
+2026-12-25 21:04:05,635 ambiguous: sc-eca0bff456758075::0065 'Sections 5, 6 and 7 of the Act' with acts named []; skipped
+2026-12-25 21:04:05,636 ambiguous: sc-eca0bff456758075::0066 'section 5' with acts named []; skipped
+2026-12-25 21:04:05,636 ambiguous: sc-eca0bff456758075::0066 'sections 5 and 6' with acts named []; skipped
+2026-12-25 21:04:05,636 ambiguous: sc-eca0bff456758075::0066 'section 5' with acts named []; skipped
+2026-12-25 21:04:05,636 ambiguous: sc-eca0bff456758075::0067 's. 7' with acts named []; skipped
+2026-12-25 21:04:05,636 ambiguous: sc-eca0bff456758075::0069 'Sections 5 and 6' with acts named []; skipped
+2026-12-25 21:04:05,636 ambiguous: sc-eca0bff456758075::0070 'ss. 5 and 6 of the Act' with acts named []; skipped
+2026-12-25 21:04:05,636 ambiguous: sc-eca0bff456758075::0070 's. 7' with acts named []; skipped
+2026-12-25 21:04:05,636 ambiguous: sc-eca0bff456758075::0071 's. 7' with acts named []; skipped
+2026-12-25 21:04:05,636 ambiguous: sc-eca0bff456758075::0071 's. 7' with acts named []; skipped
+2026-12-25 21:04:05,636 ambiguous: sc-eca0bff456758075::0072 's. 7' with acts named []; skipped
+2026-12-25 21:04:05,636 ambiguous: sc-eca0bff456758075::0072 's. 7 of the Act' with acts named []; skipped
+2026-12-25 21:04:05,636 ambiguous: sc-eca0bff456758075::0073 's. 7' with acts named []; skipped
+2026-12-25 21:04:05,636 ambiguous: sc-eca0bff456758075::0075 'S. 552' with acts named []; skipped
+2026-12-25 21:04:05,636 ambiguous: sc-eca0bff456758075::0076 'S. 150' with acts named []; skipped
+2026-12-25 21:04:05,636 ambiguous: sc-eca0bff456758075::0077 's. 7 of the Act' with acts named []; skipped
+2026-12-25 21:04:05,646 11 records; nodes {'statute': 3, 'section': 72, 'statute_passage': 11, 'judgment': 8}; edges {'text_in': 14, 'mentions': 65}; saved artifacts/graph.json
+2026-12-25 21:04:09,556 graph retrieval for Q01
+2026-12-25 21:04:10,909 ambiguous: query 'Section 74' with acts named []; skipped
+2026-12-25 21:04:10,909 unsuccessful path: arbitration_conciliation_act:s34 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,909 unsuccessful path: evidence_act:s2 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,909 unsuccessful path: evidence_act:s18 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,909 unsuccessful path: evidence_act:s19 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,909 unsuccessful path: representation_of_the_people_act:s90 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,909 unsuccessful path: representation_of_the_people_act:s92 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,909 unsuccessful path: protocol_and_convention_act:s7 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,909 unsuccessful path: arbitration_conciliation_act:s28 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,909 unsuccessful path: arbitration_conciliation_act:s24 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,909 unsuccessful path: arbitration_conciliation_act:s68 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,909 unsuccessful path: arbitration_conciliation_act:s69 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,909 unsuccessful path: arbitration_conciliation_act:s70 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,909 unsuccessful path: arbitration_act_1940:s34 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,909 unsuccessful path: arbitration_act_1940:s23 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,909 unsuccessful path: arbitration_act_1940:s28 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,909 unsuccessful path: contract_act:s34 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,910 unsuccessful path: contract_act:s56 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,910 unsuccessful path: contract_act:s13 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,910 unsuccessful path: contract_act:s16 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,910 unsuccessful path: contract_act:s2 (from ['sc-796c056cd27c4167']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,910 ambiguous: query 'Section 74' with acts named []; skipped
+2026-12-25 21:04:10,910 unsuccessful path: arbitration_conciliation_act:s34 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,910 unsuccessful path: evidence_act:s2 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,910 unsuccessful path: evidence_act:s18 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,910 unsuccessful path: evidence_act:s19 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,910 unsuccessful path: representation_of_the_people_act:s90 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,910 unsuccessful path: representation_of_the_people_act:s92 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,910 unsuccessful path: protocol_and_convention_act:s7 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,910 unsuccessful path: arbitration_conciliation_act:s28 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,910 unsuccessful path: arbitration_conciliation_act:s24 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,910 unsuccessful path: arbitration_conciliation_act:s68 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,910 unsuccessful path: arbitration_conciliation_act:s69 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,910 unsuccessful path: arbitration_conciliation_act:s70 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,910 unsuccessful path: arbitration_act_1940:s34 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,910 unsuccessful path: arbitration_act_1940:s23 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,910 unsuccessful path: arbitration_act_1940:s28 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,910 unsuccessful path: contract_act:s34 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,910 unsuccessful path: contract_act:s56 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,910 unsuccessful path: contract_act:s13 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,910 unsuccessful path: contract_act:s16 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,910 unsuccessful path: contract_act:s2 (from ['sc-796c056cd27c4167']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 ambiguous: query 'Section 74' with acts named []; skipped
+2026-12-25 21:04:10,963 unsuccessful path: arbitration_conciliation_act:s34 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 unsuccessful path: evidence_act:s2 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 unsuccessful path: evidence_act:s18 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 unsuccessful path: evidence_act:s19 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 unsuccessful path: representation_of_the_people_act:s90 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 unsuccessful path: representation_of_the_people_act:s92 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 unsuccessful path: protocol_and_convention_act:s7 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 unsuccessful path: arbitration_conciliation_act:s28 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 unsuccessful path: arbitration_conciliation_act:s24 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 unsuccessful path: arbitration_conciliation_act:s68 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 unsuccessful path: arbitration_conciliation_act:s69 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 unsuccessful path: arbitration_conciliation_act:s70 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 unsuccessful path: arbitration_act_1940:s34 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 unsuccessful path: arbitration_act_1940:s23 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 unsuccessful path: arbitration_act_1940:s28 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 unsuccessful path: contract_act:s34 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 unsuccessful path: contract_act:s56 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 unsuccessful path: contract_act:s13 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 unsuccessful path: contract_act:s16 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 unsuccessful path: contract_act:s2 (from ['sc-796c056cd27c4167']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 ambiguous: query 'Section 74' with acts named []; skipped
+2026-12-25 21:04:10,963 unsuccessful path: arbitration_conciliation_act:s34 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 unsuccessful path: evidence_act:s2 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 unsuccessful path: evidence_act:s18 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 unsuccessful path: evidence_act:s19 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 unsuccessful path: representation_of_the_people_act:s90 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 unsuccessful path: representation_of_the_people_act:s92 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 unsuccessful path: protocol_and_convention_act:s7 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 unsuccessful path: arbitration_conciliation_act:s28 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 unsuccessful path: arbitration_conciliation_act:s24 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 unsuccessful path: arbitration_conciliation_act:s68 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 unsuccessful path: arbitration_conciliation_act:s69 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 unsuccessful path: arbitration_conciliation_act:s70 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 unsuccessful path: arbitration_act_1940:s34 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 unsuccessful path: arbitration_act_1940:s23 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 unsuccessful path: arbitration_act_1940:s28 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 unsuccessful path: contract_act:s34 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 unsuccessful path: contract_act:s56 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 unsuccessful path: contract_act:s13 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 unsuccessful path: contract_act:s16 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 unsuccessful path: contract_act:s2 (from ['sc-796c056cd27c4167']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:10,963 graph retrieval for Q07
+2026-12-25 21:04:11,014 ambiguous: query 'Section 56' with acts named []; skipped
+2026-12-25 21:04:11,014 unsuccessful path: contract_act:s56 (from ['sc-8fcec41b4f558d04']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: contract_act:s32 (from ['sc-8fcec41b4f558d04']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: specific_relief_act:s42 (from ['sc-8fcec41b4f558d04']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: transfer_of_property_act:s54 (from ['sc-8fcec41b4f558d04']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: income_tax_act:s276C (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: income_tax_act:s277 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: income_tax_act:s278 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: income_tax_act:s278B (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: foreign_exchange_regulation_act:s56 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: monopolies_and_restricted_trade_practices_act:s48A (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: foreign_exchange_regulation_act:s51 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: fera_act:s56 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: income_tax_act:s276 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: income_tax_act:s232 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: prevention_of_food_adulteration_act:s7 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: prevention_of_food_adulteration_act:s16 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: prevention_of_food_adulteration_act:s18 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: fera_act:s13 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: fera_act:s18 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: fera_act:s18A (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: fera_act:s19 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: fera_act:s44 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: employees_provident_fund_act:s56 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: general_clauses_act:s56 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: general_clauses_act:s11 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: general_clauses_act:s3 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: monopolies_and_restrictive_trade_practices_act:s48 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: income_tax_act:s56 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 ambiguous: query 'Section 56' with acts named []; skipped
+2026-12-25 21:04:11,014 unsuccessful path: contract_act:s56 (from ['sc-8fcec41b4f558d04']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: contract_act:s32 (from ['sc-8fcec41b4f558d04']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: specific_relief_act:s42 (from ['sc-8fcec41b4f558d04']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: transfer_of_property_act:s54 (from ['sc-8fcec41b4f558d04']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: income_tax_act:s276C (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: income_tax_act:s277 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: income_tax_act:s278 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: income_tax_act:s278B (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: foreign_exchange_regulation_act:s56 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: monopolies_and_restricted_trade_practices_act:s48A (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: foreign_exchange_regulation_act:s51 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: fera_act:s56 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,014 unsuccessful path: income_tax_act:s276 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,015 unsuccessful path: income_tax_act:s232 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,015 unsuccessful path: prevention_of_food_adulteration_act:s7 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,015 unsuccessful path: prevention_of_food_adulteration_act:s16 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,015 unsuccessful path: prevention_of_food_adulteration_act:s18 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,015 unsuccessful path: fera_act:s13 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,015 unsuccessful path: fera_act:s18 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,015 unsuccessful path: fera_act:s18A (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,015 unsuccessful path: fera_act:s19 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,015 unsuccessful path: fera_act:s44 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,015 unsuccessful path: employees_provident_fund_act:s56 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,015 unsuccessful path: general_clauses_act:s56 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,015 unsuccessful path: general_clauses_act:s11 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,015 unsuccessful path: general_clauses_act:s3 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,015 unsuccessful path: monopolies_and_restrictive_trade_practices_act:s48 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,015 unsuccessful path: income_tax_act:s56 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,065 ambiguous: query 'Section 56' with acts named []; skipped
+2026-12-25 21:04:11,065 unsuccessful path: contract_act:s56 (from ['sc-8fcec41b4f558d04']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,065 unsuccessful path: contract_act:s32 (from ['sc-8fcec41b4f558d04']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,065 unsuccessful path: specific_relief_act:s42 (from ['sc-8fcec41b4f558d04']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,065 unsuccessful path: transfer_of_property_act:s54 (from ['sc-8fcec41b4f558d04']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,065 unsuccessful path: income_tax_act:s276C (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,065 unsuccessful path: income_tax_act:s277 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,065 unsuccessful path: income_tax_act:s278 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,065 unsuccessful path: income_tax_act:s278B (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,065 unsuccessful path: foreign_exchange_regulation_act:s56 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,065 unsuccessful path: monopolies_and_restricted_trade_practices_act:s48A (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,065 unsuccessful path: foreign_exchange_regulation_act:s51 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,065 unsuccessful path: fera_act:s56 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,065 unsuccessful path: income_tax_act:s276 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,065 unsuccessful path: income_tax_act:s232 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,065 unsuccessful path: prevention_of_food_adulteration_act:s7 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,065 unsuccessful path: prevention_of_food_adulteration_act:s16 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,065 unsuccessful path: prevention_of_food_adulteration_act:s18 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,065 unsuccessful path: fera_act:s13 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,065 unsuccessful path: fera_act:s18 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,065 unsuccessful path: fera_act:s18A (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,065 unsuccessful path: fera_act:s19 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,065 unsuccessful path: fera_act:s44 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,065 unsuccessful path: employees_provident_fund_act:s56 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,065 unsuccessful path: general_clauses_act:s56 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,065 unsuccessful path: general_clauses_act:s11 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,065 unsuccessful path: general_clauses_act:s3 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,065 unsuccessful path: monopolies_and_restrictive_trade_practices_act:s48 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,065 unsuccessful path: income_tax_act:s56 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,065 ambiguous: query 'Section 56' with acts named []; skipped
+2026-12-25 21:04:11,065 unsuccessful path: contract_act:s56 (from ['sc-8fcec41b4f558d04']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,066 unsuccessful path: contract_act:s32 (from ['sc-8fcec41b4f558d04']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,066 unsuccessful path: specific_relief_act:s42 (from ['sc-8fcec41b4f558d04']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,066 unsuccessful path: transfer_of_property_act:s54 (from ['sc-8fcec41b4f558d04']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,066 unsuccessful path: income_tax_act:s276C (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,066 unsuccessful path: income_tax_act:s277 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,066 unsuccessful path: income_tax_act:s278 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,066 unsuccessful path: income_tax_act:s278B (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,066 unsuccessful path: foreign_exchange_regulation_act:s56 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,066 unsuccessful path: monopolies_and_restricted_trade_practices_act:s48A (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,066 unsuccessful path: foreign_exchange_regulation_act:s51 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,066 unsuccessful path: fera_act:s56 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,066 unsuccessful path: income_tax_act:s276 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,066 unsuccessful path: income_tax_act:s232 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,066 unsuccessful path: prevention_of_food_adulteration_act:s7 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,066 unsuccessful path: prevention_of_food_adulteration_act:s16 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,066 unsuccessful path: prevention_of_food_adulteration_act:s18 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,066 unsuccessful path: fera_act:s13 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,066 unsuccessful path: fera_act:s18 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,066 unsuccessful path: fera_act:s18A (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,066 unsuccessful path: fera_act:s19 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,066 unsuccessful path: fera_act:s44 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,066 unsuccessful path: employees_provident_fund_act:s56 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,066 unsuccessful path: general_clauses_act:s56 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,066 unsuccessful path: general_clauses_act:s11 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,066 unsuccessful path: general_clauses_act:s3 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,066 unsuccessful path: monopolies_and_restrictive_trade_practices_act:s48 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,066 unsuccessful path: income_tax_act:s56 (from ['sc-03d72be4fab2889e']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,066 graph retrieval for Q09
+2026-12-25 21:04:11,234 ambiguous: query 'Section 74' with acts named []; skipped
+2026-12-25 21:04:11,234 unsuccessful path: arbitration_conciliation_act:s34 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,234 unsuccessful path: evidence_act:s2 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,234 unsuccessful path: evidence_act:s18 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,234 unsuccessful path: evidence_act:s19 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,234 unsuccessful path: representation_of_the_people_act:s90 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,234 unsuccessful path: representation_of_the_people_act:s92 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,234 unsuccessful path: protocol_and_convention_act:s7 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,234 unsuccessful path: arbitration_conciliation_act:s28 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,234 unsuccessful path: arbitration_conciliation_act:s24 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,234 unsuccessful path: arbitration_conciliation_act:s68 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,234 unsuccessful path: arbitration_conciliation_act:s69 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,234 unsuccessful path: arbitration_conciliation_act:s70 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,234 unsuccessful path: arbitration_act_1940:s34 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,234 unsuccessful path: arbitration_act_1940:s23 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,234 unsuccessful path: arbitration_act_1940:s28 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,234 unsuccessful path: contract_act:s34 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,234 unsuccessful path: contract_act:s56 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,234 unsuccessful path: contract_act:s13 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
+2026-12-25 21:04:11,234 unsuccessful path: contract_act:s16 (from ['sc-2438a5933b0f5db1']) has no text_in edge; the section is not in any supplied statute extract
